@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="inema-course"/>
-<title>INEMA Agent Runtime — faça qualquer IA usar qualquer ferramenta | INEMA.CLUB</title>
-<meta content="Curso gratuito do INEMA.CLUB: use o kit INEMA Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras." name="description"/>
+<meta content="agrt" name="ARCKHÉ-course"/>
+<title>ARCKHÉ Agent Runtime â€” faÃ§a qualquer IA usar qualquer ferramenta | ARCKHÉ AI</title>
+<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-inema-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
-    .inema-appearance-pop { right: 0; }
+    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://inematds.github.io/curso-agent-runtime/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteÃºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="index.html">
-<span class="text-2xl">🔌</span>
+<span class="text-2xl">ðŸ”Œ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="curso/trilha1/index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="curso/trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Aparência" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Aparência</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparÃªncia" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
 </button>
-<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
-<div aria-label="Tema" class="inema-segment">
-<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
-<button data-inema-set-theme="claro" type="button">Claro</button>
-<button data-inema-set-theme="sepia" type="button">Sépia</button>
-<button data-inema-set-theme="foco" type="button">Foco</button>
-<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
+<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia" type="button">SÃ©pia</button>
+<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
+<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="inema-segment">
-<button data-inema-set-font="inter" type="button">Inter</button>
-<button data-inema-set-font="system" type="button">Sistema</button>
-<button data-inema-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
+<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="inema-segment">
-<button data-inema-set-fontscale="100" type="button">A</button>
-<button data-inema-set-fontscale="112" type="button">A+</button>
-<button data-inema-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
+<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="inema-segment">
-<button data-inema-set-linewidth="60" type="button">Estreito</button>
-<button data-inema-set-linewidth="68" type="button">Médio</button>
-<button data-inema-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
+<button data-ARCKHÉ-set-linewidth="68" type="button">MÃ©dio</button>
+<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="inema-segment">
-<button data-inema-set-leading="1.45" type="button">Compacto</button>
-<button data-inema-set-leading="1.7" type="button">Confortável</button>
+<div aria-label="Entrelinha" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortÃ¡vel</button>
 </div>
 </div>
 </div>
@@ -252,21 +252,21 @@
 <header class="bg-gradient-to-br from-emerald-900/20 via-dark-800 to-dark-900 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:grid lg:grid-cols-[1.1fr_1fr] lg:gap-12 lg:items-center">
 <div>
-<span class="inline-block px-3 py-1 bg-primary/10 text-primary border border-primary/30 text-xs font-semibold rounded-full mb-5">CURSO GRATUITO · 4 TRILHAS · 16 MÓDULOS</span>
-<h1 class="text-4xl sm:text-5xl font-bold mb-5 leading-tight">INEMA Agent Runtime<br/><span class="text-primary">faça qualquer IA usar qualquer ferramenta</span></h1>
-<p class="text-lg text-neutral-300 max-w-xl mb-8">Aprenda a usar o kit que faz o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que você já tem — pela via mais estável que existir, com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.</p>
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary border border-primary/30 text-xs font-semibold rounded-full mb-5">CURSO GRATUITO Â· 4 TRILHAS Â· 16 MÃ“DULOS</span>
+<h1 class="text-4xl sm:text-5xl font-bold mb-5 leading-tight">ARCKHÉ Agent Runtime<br/><span class="text-primary">faÃ§a qualquer IA usar qualquer ferramenta</span></h1>
+<p class="text-lg text-neutral-300 max-w-xl mb-8">Aprenda a usar o kit que faz o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem â€” pela via mais estÃ¡vel que existir, com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.</p>
 <div class="flex flex-col sm:flex-row justify-start gap-3">
-<a class="inline-flex items-center justify-start px-6 py-3 bg-primary text-black rounded-lg font-semibold hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html">Começar pela Trilha 1 →</a>
-<a class="hidden items-center justify-start px-6 py-3 bg-dark-700 text-neutral-100 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="#" id="continuar">↻ Continuar de onde parei</a>
-<button class="inline-flex items-center justify-start px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-inema-journey-open="" type="button">◷ Minha jornada</button>
+<a class="inline-flex items-center justify-start px-6 py-3 bg-primary text-black rounded-lg font-semibold hover:bg-yellow-300 transition-colors" href="curso/trilha1/index.html">ComeÃ§ar pela Trilha 1 â†’</a>
+<a class="hidden items-center justify-start px-6 py-3 bg-dark-700 text-neutral-100 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="#" id="continuar">â†» Continuar de onde parei</a>
+<button class="inline-flex items-center justify-start px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" data-ARCKHÉ-journey-open="" type="button">â—· Minha jornada</button>
 </div>
-<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="mt-8 max-w-md" data-inema-meter="curso" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 96</span><span data-inema-meter-pct="">0%</span></div>
-<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
+<div aria-label="Progresso do curso" aria-valuemax="100" aria-valuemin="0" class="mt-8 max-w-md" data-ARCKHÉ-meter="curso" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 96</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
 </div>
 <div class="mt-10 lg:mt-0 rounded-2xl border border-primary/30 bg-dark-900/40 p-3 overflow-hidden">
-<svg aria-label="No centro, a pasta runtime do kit. À esquerda, dois agentes, Claude Code e Codex, leem as mesmas regras. À direita, quatro ferramentas ligadas por pontes: Codex por CLI, a agenda e o ERP por uma ponte MCP, e um site pelo navegador. Embaixo, a política: prepara e pede." class="w-full h-auto" role="img" viewbox="0 0 460 340">
+<svg aria-label="No centro, a pasta runtime do kit. Ã€ esquerda, dois agentes, Claude Code e Codex, leem as mesmas regras. Ã€ direita, quatro ferramentas ligadas por pontes: Codex por CLI, a agenda e o ERP por uma ponte MCP, e um site pelo navegador. Embaixo, a polÃ­tica: prepara e pede." class="w-full h-auto" role="img" viewbox="0 0 460 340">
 <defs>
 <pattern height="30" id="lp-grid" patternunits="userSpaceOnUse" width="30"><circle cx="1.3" cy="1.3" fill="#FACC15" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="lp-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -281,14 +281,14 @@
 <text fill="#FACC15" font-size="14" font-weight="600" x="230" y="160">runtime/</text>
 <text fill="#fde68a" font-size="11" x="230" y="180">regras + pontes</text>
 <line class="wf-flow" stroke="#38bdf8" stroke-width="2" x1="285" x2="330" y1="140" y2="62"></line>
-<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="40"></rect><text fill="#bae6fd" x="382" y="60">⌨ CLI · Codex</text>
+<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="40"></rect><text fill="#bae6fd" x="382" y="60">âŒ¨ CLI Â· Codex</text>
 <line class="wf-flow" stroke="#38bdf8" stroke-width="2" x1="285" x2="330" y1="155" y2="122"></line>
-<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="105"></rect><text fill="#bae6fd" x="382" y="125">📅 agenda · MCP</text>
+<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="105"></rect><text fill="#bae6fd" x="382" y="125">ðŸ“… agenda Â· MCP</text>
 <line class="wf-flow" stroke="#38bdf8" stroke-width="2" x1="285" x2="330" y1="175" y2="185"></line>
-<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="170"></rect><text fill="#bae6fd" x="382" y="190">🧾 ERP · MCP</text>
+<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="170"></rect><text fill="#bae6fd" x="382" y="190">ðŸ§¾ ERP Â· MCP</text>
 <line class="wf-flow" stroke="#38bdf8" stroke-width="2" x1="285" x2="330" y1="195" y2="248"></line>
-<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="235"></rect><text fill="#bae6fd" x="382" y="255">🌐 site · navegador</text>
-<rect fill="#2a1d06" height="34" rx="10" stroke="#fbbf24" stroke-width="1.8" width="220" x="120" y="280"></rect><text fill="#fde68a" x="230" y="302">🚦 política: prepara e pede</text>
+<rect class="wf-a" fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="124" x="320" y="235"></rect><text fill="#bae6fd" x="382" y="255">ðŸŒ site Â· navegador</text>
+<rect fill="#2a1d06" height="34" rx="10" stroke="#fbbf24" stroke-width="1.8" width="220" x="120" y="280"></rect><text fill="#fde68a" x="230" y="302">ðŸš¦ polÃ­tica: prepara e pede</text>
 </g>
 </svg>
 </div>
@@ -299,84 +299,84 @@
 <section class="mb-16">
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
 <h2 class="text-2xl font-bold mb-4">A ideia que atravessa o curso</h2>
-<p class="text-xl text-neutral-100 mb-4">Engenharia reversa <strong class="text-emerald-400">não é produto, é técnica de descoberta.</strong></p>
-<p class="text-neutral-300 mb-4">Vídeos sobre "mods" do Claude Code mostraram o Claude usando o Codex e várias sessões trabalhando em paralelo, quase tudo por engenharia reversa. A ideia é ótima; o caminho quebra na próxima atualização. Hoje quase tudo aquilo tem via oficial: <code>codex exec</code>, <code>claude --bg</code> e <code>claude agents</code>, plugins oficiais do Claude Code.</p>
-<p class="text-neutral-300">Regra do kit: suba a escada e use sempre a via mais estável que existir — <strong>API → MCP → CLI → SDK → uso do computador → ponte local → engenharia reversa (só laboratório)</strong>.</p>
+<p class="text-xl text-neutral-100 mb-4">Engenharia reversa <strong class="text-emerald-400">nÃ£o Ã© produto, Ã© tÃ©cnica de descoberta.</strong></p>
+<p class="text-neutral-300 mb-4">VÃ­deos sobre "mods" do Claude Code mostraram o Claude usando o Codex e vÃ¡rias sessÃµes trabalhando em paralelo, quase tudo por engenharia reversa. A ideia Ã© Ã³tima; o caminho quebra na prÃ³xima atualizaÃ§Ã£o. Hoje quase tudo aquilo tem via oficial: <code>codex exec</code>, <code>claude --bg</code> e <code>claude agents</code>, plugins oficiais do Claude Code.</p>
+<p class="text-neutral-300">Regra do kit: suba a escada e use sempre a via mais estÃ¡vel que existir â€” <strong>API â†’ MCP â†’ CLI â†’ SDK â†’ uso do computador â†’ ponte local â†’ engenharia reversa (sÃ³ laboratÃ³rio)</strong>.</p>
 </div>
 </section>
 <!-- PARA QUEM -->
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">Para quem é</h2>
+<h2 class="text-2xl font-bold mb-6">Para quem Ã©</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">🩺</div>
-<h3 class="font-semibold text-lg mb-2">Clara, 47 — dona de clínica</h3>
-<p class="text-neutral-300 text-sm">A agenda é uma planilha. Ela quer que o agente diga os horários livres da Dra. Ana e do Dr. Bruno sem ninguém abrir o arquivo — e sem o agente marcar nada sozinho.</p>
+<div class="text-3xl mb-3">ðŸ©º</div>
+<h3 class="font-semibold text-lg mb-2">Clara, 47 â€” dona de clÃ­nica</h3>
+<p class="text-neutral-300 text-sm">A agenda Ã© uma planilha. Ela quer que o agente diga os horÃ¡rios livres da Dra. Ana e do Dr. Bruno sem ninguÃ©m abrir o arquivo â€” e sem o agente marcar nada sozinho.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">🧾</div>
-<h3 class="font-semibold text-lg mb-2">Sônia, 51 — contadora</h3>
-<p class="text-neutral-300 text-sm">O ERP do cliente não tem API, só exporta CSV. Ela quer o total de vendas por cliente conferido, sem montar planilha à mão todo mês.</p>
+<div class="text-3xl mb-3">ðŸ§¾</div>
+<h3 class="font-semibold text-lg mb-2">SÃ´nia, 51 â€” contadora</h3>
+<p class="text-neutral-300 text-sm">O ERP do cliente nÃ£o tem API, sÃ³ exporta CSV. Ela quer o total de vendas por cliente conferido, sem montar planilha Ã  mÃ£o todo mÃªs.</p>
 </div>
 </div>
-<p class="text-neutral-400 text-sm mt-4">Se você já usa um chat de IA, ouviu falar em Claude Code e Codex e quer que eles trabalhem com os sistemas do seu dia a dia, este curso é para você. Não precisa ser programador: cada termo técnico é explicado na primeira vez que aparece, e cada comando vem com o que você deve ver na tela.</p>
+<p class="text-neutral-400 text-sm mt-4">Se vocÃª jÃ¡ usa um chat de IA, ouviu falar em Claude Code e Codex e quer que eles trabalhem com os sistemas do seu dia a dia, este curso Ã© para vocÃª. NÃ£o precisa ser programador: cada termo tÃ©cnico Ã© explicado na primeira vez que aparece, e cada comando vem com o que vocÃª deve ver na tela.</p>
 </section>
 <!-- TRILHAS -->
 <section class="mb-16">
 <h2 class="text-2xl font-bold mb-6">As 4 trilhas</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-6 transition-all" href="curso/trilha1/index.html">
-<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">TRILHA 1</span><span class="text-xs text-neutral-500">4 módulos · ~2h20</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">🧭 Descobrir</h3>
-<p class="text-neutral-400 text-sm mb-4">Por que engenharia reversa não é produto, instalar o kit, rodar o diagnóstico, a escada das vias e o mapa de capacidades.</p>
-<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" data-inema-meter="trilha:1" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div><div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div></div>
+<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full">TRILHA 1</span><span class="text-xs text-neutral-500">4 mÃ³dulos Â· ~2h20</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">ðŸ§­ Descobrir</h3>
+<p class="text-neutral-400 text-sm mb-4">Por que engenharia reversa nÃ£o Ã© produto, instalar o kit, rodar o diagnÃ³stico, a escada das vias e o mapa de capacidades.</p>
+<div aria-label="Progresso da trilha 1" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="trilha:1" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div></div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-6 transition-all" href="curso/trilha2/index.html">
-<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">TRILHA 2</span><span class="text-xs text-neutral-500">4 módulos · ~2h20</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">🔌 Conectar</h3>
-<p class="text-neutral-400 text-sm mb-4">Claude usa o Codex, sua primeira ponte MCP, a ponte do seu sistema sem API e o navegador com política.</p>
-<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" data-inema-meter="trilha:2" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div><div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div></div>
+<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">TRILHA 2</span><span class="text-xs text-neutral-500">4 mÃ³dulos Â· ~2h20</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">ðŸ”Œ Conectar</h3>
+<p class="text-neutral-400 text-sm mb-4">Claude usa o Codex, sua primeira ponte MCP, a ponte do seu sistema sem API e o navegador com polÃ­tica.</p>
+<div aria-label="Progresso da trilha 2" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="trilha:2" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div></div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-6 transition-all" href="curso/trilha3/index.html">
-<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">TRILHA 3</span><span class="text-xs text-neutral-500">4 módulos · ~2h20</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">⚙️ Rotear e executar</h3>
-<p class="text-neutral-400 text-sm mb-4">Modelo certo para cada tarefa, time de três papéis, time em segundo plano e agente longo que só termina com prova.</p>
-<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" data-inema-meter="trilha:3" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div><div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div></div>
+<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full">TRILHA 3</span><span class="text-xs text-neutral-500">4 mÃ³dulos Â· ~2h20</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">âš™ï¸ Rotear e executar</h3>
+<p class="text-neutral-400 text-sm mb-4">Modelo certo para cada tarefa, time de trÃªs papÃ©is, time em segundo plano e agente longo que sÃ³ termina com prova.</p>
+<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="trilha:3" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div></div>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-6 transition-all" href="curso/trilha4/index.html">
-<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">TRILHA 4</span><span class="text-xs text-neutral-500">4 módulos · ~2h20</span></div>
-<h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">🛡️ Governar e aprender</h3>
-<p class="text-neutral-400 text-sm mb-4">Política de autonomia N0–N4, o agente propõe e você aprova, guarda e painel, laboratório e projeto final.</p>
-<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" data-inema-meter="trilha:4" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div><div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div></div>
+<div class="flex items-center justify-between mb-3"><span class="px-2 py-0.5 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full">TRILHA 4</span><span class="text-xs text-neutral-500">4 mÃ³dulos Â· ~2h20</span></div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">ðŸ›¡ï¸ Governar e aprender</h3>
+<p class="text-neutral-400 text-sm mb-4">PolÃ­tica de autonomia N0â€“N4, o agente propÃµe e vocÃª aprova, guarda e painel, laboratÃ³rio e projeto final.</p>
+<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="trilha:4" role="progressbar"><div class="flex justify-between text-xs text-neutral-500 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div><div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div></div>
 </a>
 </div>
 </section>
 <!-- PROJETO FINAL -->
 <section class="mb-16">
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-8">
-<h2 class="text-2xl font-bold mb-4 text-primary">🏁 Projeto final: sua ponte e seu time</h2>
-<p class="text-neutral-300 mb-4">Você escolhe um sistema do seu trabalho que não tem API, preenche o <code>CAPACIDADES.md</code>, escolhe a via mais alta possível, constrói a ponte, roda um time de três papéis com política "pede antes" e entrega a saída do <code>verificar.mjs</code> com todos os critérios OK, mais uma lição que você mesmo aprovou.</p>
-<p class="text-neutral-400 text-sm">O entregável é a pasta <code>runtime/</code> preenchida, não um vídeo nem uma apresentação. Detalhes no módulo 4.4.</p>
+<h2 class="text-2xl font-bold mb-4 text-primary">ðŸ Projeto final: sua ponte e seu time</h2>
+<p class="text-neutral-300 mb-4">VocÃª escolhe um sistema do seu trabalho que nÃ£o tem API, preenche o <code>CAPACIDADES.md</code>, escolhe a via mais alta possÃ­vel, constrÃ³i a ponte, roda um time de trÃªs papÃ©is com polÃ­tica "pede antes" e entrega a saÃ­da do <code>verificar.mjs</code> com todos os critÃ©rios OK, mais uma liÃ§Ã£o que vocÃª mesmo aprovou.</p>
+<p class="text-neutral-400 text-sm">O entregÃ¡vel Ã© a pasta <code>runtime/</code> preenchida, nÃ£o um vÃ­deo nem uma apresentaÃ§Ã£o. Detalhes no mÃ³dulo 4.4.</p>
 </div>
 </section>
 <!-- KIT E PRE-REQUISITOS -->
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6">O que você precisa</h2>
+<h2 class="text-2xl font-bold mb-6">O que vocÃª precisa</h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-2xl mb-2">🧰</div>
+<div class="text-2xl mb-2">ðŸ§°</div>
 <h3 class="font-semibold mb-2">O kit</h3>
-<p class="text-neutral-300 text-sm mb-3">Aberto (licença MIT): <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/inematds/inema-agent-runtime</a>. Você clona no módulo 1.2.</p>
+<p class="text-neutral-300 text-sm mb-3">Aberto (licenÃ§a MIT): <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a>. VocÃª clona no mÃ³dulo 1.2.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-2xl mb-2">💻</div>
-<h3 class="font-semibold mb-2">Na sua máquina</h3>
+<div class="text-2xl mb-2">ðŸ’»</div>
+<h3 class="font-semibold mb-2">Na sua mÃ¡quina</h3>
 <p class="text-neutral-300 text-sm">Node 18 ou mais novo e o Claude Code e/ou o Codex logados pela assinatura. Linux ou Mac; no Windows, use o WSL.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-2xl mb-2">📚</div>
+<div class="text-2xl mb-2">ðŸ“š</div>
 <h3 class="font-semibold mb-2">Antes, se puder</h3>
-<p class="text-neutral-300 text-sm">Os cursos <a class="text-sky-400 hover:text-sky-300" href="https://inematds.github.io/agenticos/" target="_blank">Agentic OS</a> (o conceito de sistema operacional de agentes) e <a class="text-sky-400 hover:text-sky-300" href="https://inematds.github.io/curso-7pa/" target="_blank">7 Princípios da gestão de agentes</a> (autonomia N0–N4). Ajudam, mas não são obrigatórios.</p>
+<p class="text-neutral-300 text-sm">Os cursos <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/ target="_blank">Agentic OS</a> (o conceito de sistema operacional de agentes) e <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/ target="_blank">7 PrincÃ­pios da gestÃ£o de agentes</a> (autonomia N0â€“N4). Ajudam, mas nÃ£o sÃ£o obrigatÃ³rios.</p>
 </div>
 </div>
 </section>
@@ -384,23 +384,23 @@
 <section class="mb-16">
 <h2 class="text-2xl font-bold mb-6">Como estudar aqui</h2>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">●</div><div class="font-semibold mb-1">Marque como lido</div><p class="text-xs text-neutral-400">Cada tópico tem um botão. O progresso aparece aqui, na trilha e no módulo.</p></div>
-<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">?</div><div class="font-semibold mb-1">Marque dúvidas</div><p class="text-xs text-neutral-400">"Tenho dúvida" guarda o tópico para você revisar depois.</p></div>
-<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">🖍️</div><div class="font-semibold mb-1">Grife e anote</div><p class="text-xs text-neutral-400">Selecione um trecho do texto para grifar ou escrever uma nota.</p></div>
-<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">◷</div><div class="font-semibold mb-1">Minha jornada</div><p class="text-xs text-neutral-400">Progresso, dúvidas e notas num lugar só. Exporte em arquivo para não perder.</p></div>
+<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">â—</div><div class="font-semibold mb-1">Marque como lido</div><p class="text-xs text-neutral-400">Cada tÃ³pico tem um botÃ£o. O progresso aparece aqui, na trilha e no mÃ³dulo.</p></div>
+<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">?</div><div class="font-semibold mb-1">Marque dÃºvidas</div><p class="text-xs text-neutral-400">"Tenho dÃºvida" guarda o tÃ³pico para vocÃª revisar depois.</p></div>
+<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">ðŸ–ï¸</div><div class="font-semibold mb-1">Grife e anote</div><p class="text-xs text-neutral-400">Selecione um trecho do texto para grifar ou escrever uma nota.</p></div>
+<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><div class="text-2xl mb-2">â—·</div><div class="font-semibold mb-1">Minha jornada</div><p class="text-xs text-neutral-400">Progresso, dÃºvidas e notas num lugar sÃ³. Exporte em arquivo para nÃ£o perder.</p></div>
 </div>
-<p class="text-neutral-500 text-xs mt-4">Tudo fica salvo só no seu navegador. Nada é enviado para servidor nenhum.</p>
+<p class="text-neutral-500 text-xs mt-4">Tudo fica salvo sÃ³ no seu navegador. Nada Ã© enviado para servidor nenhum.</p>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>INEMA Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://inema.pro" target="_blank">PRO</a></p>
-<p class="mt-2"><a class="underline" href="https://www.inema.club/aprender-inteligencia-artificial/">Guia: como aprender inteligência artificial</a> · <a class="underline" href="https://www.inema.club/cursos/">Todos os cursos</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/inematds/inema-agent-runtime</a></p>
+<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
+<p class="mt-2"><a class="underline" href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/">Guia: como aprender inteligÃªncia artificial</a> Â· <a class="underline" href="https://www.ARCKHÉ AI/cursos/">Todos os cursos</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
 </div>
-<!-- inema-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.inema.club/cursos/312-inema-agent-runtime-faca-qualquer-ia-usar-qualquer-ferramenta/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no INEMA.CLUB</a> · <a href="https://www.inema.club/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>
-<!-- /inema-backlink:v1 -->
+<!-- ARCKHÉ-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHÉ AI/cursos/312-ARCKHÉ-agent-runtime-faca-qualquer-ia-usar-qualquer-ferramenta/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no ARCKHÉ AI</a> Â· <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligÃªncia artificial</a></p>
+<!-- /ARCKHÉ-backlink:v1 -->
 </footer>
 <script>
     const themeToggle = document.getElementById('theme-toggle');
@@ -410,7 +410,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.INEMA && INEMA.setPref) { INEMA.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -430,10 +430,10 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
   </script>
 <script>
-    // "Continuar de onde parei": lê o último módulo visitado (gravado pelo learn.js)
+    // "Continuar de onde parei": lÃª o Ãºltimo mÃ³dulo visitado (gravado pelo learn.js)
     (function () {
       try {
-        var meta = JSON.parse(localStorage.getItem('inema.agrt.meta') || '{}');
+        var meta = JSON.parse(localStorage.getItem('ARCKHÉ.agrt.meta') || '{}');
         var href = meta && meta.lastModuleHref;
         var m = href && String(href).match(/curso\/trilha\d+\/modulo-\d+-\d+\.html/);
         if (!m) return;
@@ -446,7 +446,7 @@
   </script>
 <script src="assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

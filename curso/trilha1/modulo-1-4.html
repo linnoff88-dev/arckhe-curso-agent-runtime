@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="inema-course"/>
-<title>O mapa de capacidades | INEMA Agent Runtime</title>
-<meta content="Curso gratuito do INEMA.CLUB: use o kit INEMA Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras." name="description"/>
+<meta content="agrt" name="ARCKHÉ-course"/>
+<title>O mapa de capacidades | ARCKHÉ Agent Runtime</title>
+<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-inema-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
-    .inema-appearance-pop { right: 0; }
+    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://inematds.github.io/curso-agent-runtime/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteÃºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🔌</span>
+<span class="text-2xl">ðŸ”Œ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Aparência" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Aparência</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparÃªncia" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
 </button>
-<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
-<div aria-label="Tema" class="inema-segment">
-<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
-<button data-inema-set-theme="claro" type="button">Claro</button>
-<button data-inema-set-theme="sepia" type="button">Sépia</button>
-<button data-inema-set-theme="foco" type="button">Foco</button>
-<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
+<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia" type="button">SÃ©pia</button>
+<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
+<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="inema-segment">
-<button data-inema-set-font="inter" type="button">Inter</button>
-<button data-inema-set-font="system" type="button">Sistema</button>
-<button data-inema-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
+<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="inema-segment">
-<button data-inema-set-fontscale="100" type="button">A</button>
-<button data-inema-set-fontscale="112" type="button">A+</button>
-<button data-inema-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
+<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="inema-segment">
-<button data-inema-set-linewidth="60" type="button">Estreito</button>
-<button data-inema-set-linewidth="68" type="button">Médio</button>
-<button data-inema-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
+<button data-ARCKHÉ-set-linewidth="68" type="button">MÃ©dio</button>
+<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="inema-segment">
-<button data-inema-set-leading="1.45" type="button">Compacto</button>
-<button data-inema-set-leading="1.7" type="button">Confortável</button>
+<div aria-label="Entrelinha" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortÃ¡vel</button>
 </div>
 </div>
 </div>
@@ -248,43 +248,43 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-emerald-400" href="../../index.html">Início</a><span>/</span>
+<a class="hover:text-emerald-400" href="../../index.html">InÃ­cio</a><span>/</span>
 <a class="hover:text-emerald-400" href="index.html">Trilha 1</a><span>/</span>
-<span class="text-emerald-400">Módulo 1.4</span>
+<span class="text-emerald-400">MÃ³dulo 1.4</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="1-4" data-inema-track="1">
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.4</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🗺️ O mapa de capacidades</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">O <code>runtime/CAPACIDADES.md</code> é a lista do que o agente pode usar: uma linha por sistema, com via, nível, como chamar, política e data do teste. Sistema sem linha não é usado.</p>
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 1.4</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ—ºï¸ O mapa de capacidades</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">O <code>runtime/CAPACIDADES.md</code> Ã© a lista do que o agente pode usar: uma linha por sistema, com via, nÃ­vel, como chamar, polÃ­tica e data do teste. Sistema sem linha nÃ£o Ã© usado.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">Nível</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Prático</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do módulo 1.4" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="modulo:1-4" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
-<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
+<div aria-label="Progresso do mÃ³dulo 1.4" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:1-4" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-inema-module="1-4" data-inema-track="1" id="conteudo">
+<main class="min-w-0" data-ARCKHÉ-module="1-4" data-ARCKHÉ-track="1" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold flex-1">Leia as colunas do CAPACIDADES.md</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t1-p1">No módulo 1.3 você descobriu a via de cada sistema. O <strong class="text-emerald-400">mapa de capacidades</strong> é onde essa descoberta fica escrita, num formato que o agente lê antes de agir. O <code>AGENTS.md</code> manda: só use sistemas listados ali, pela via indicada.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t1-p2">Cada linha tem seis colunas. Cada coluna responde uma pergunta que você faria antes de deixar alguém usar o seu sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">No mÃ³dulo 1.3 vocÃª descobriu a via de cada sistema. O <strong class="text-emerald-400">mapa de capacidades</strong> Ã© onde essa descoberta fica escrita, num formato que o agente lÃª antes de agir. O <code>AGENTS.md</code> manda: sÃ³ use sistemas listados ali, pela via indicada.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2">Cada linha tem seis colunas. Cada coluna responde uma pergunta que vocÃª faria antes de deixar alguÃ©m usar o seu sistema.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Anatomia de uma linha do mapa de capacidades. Seis caixas lado a lado: Sistema responde o quê; Via responde por onde; Nível responde em que degrau; Como o agente chama responde com que comando; Política responde pode sozinho; Testado em responde quando foi conferido. A última caixa está em destaque." class="w-full h-auto" role="img" viewbox="0 0 800 220">
+<svg aria-label="Anatomia de uma linha do mapa de capacidades. Seis caixas lado a lado: Sistema responde o quÃª; Via responde por onde; NÃ­vel responde em que degrau; Como o agente chama responde com que comando; PolÃ­tica responde pode sozinho; Testado em responde quando foi conferido. A Ãºltima caixa estÃ¡ em destaque." class="w-full h-auto" role="img" viewbox="0 0 800 220">
 <defs>
 <pattern height="32" id="m14-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m14-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -292,217 +292,217 @@
 <rect fill="url(#m14-grid)" height="220" width="800" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <rect class="wf-a" fill="#0b1f2e" height="60" rx="10" stroke="#38bdf8" stroke-width="2" width="115" x="20" y="60"></rect>
-<text fill="#bae6fd" font-size="13" font-weight="600" x="77" y="87">Sistema</text><text fill="#7dd3fc" font-size="11" x="77" y="106">o quê?</text>
+<text fill="#bae6fd" font-size="13" font-weight="600" x="77" y="87">Sistema</text><text fill="#7dd3fc" font-size="11" x="77" y="106">o quÃª?</text>
 <rect class="wf-a" fill="#0b1f2e" height="60" rx="10" stroke="#38bdf8" stroke-width="2" width="115" x="145" y="60"></rect>
 <text fill="#bae6fd" font-size="13" font-weight="600" x="202" y="87">Via</text><text fill="#7dd3fc" font-size="11" x="202" y="106">por onde?</text>
 <rect class="wf-a" fill="#0b1f2e" height="60" rx="10" stroke="#38bdf8" stroke-width="2" width="115" x="270" y="60"></rect>
-<text fill="#bae6fd" font-size="13" font-weight="600" x="327" y="87">Nível</text><text fill="#7dd3fc" font-size="11" x="327" y="106">qual degrau?</text>
+<text fill="#bae6fd" font-size="13" font-weight="600" x="327" y="87">NÃ­vel</text><text fill="#7dd3fc" font-size="11" x="327" y="106">qual degrau?</text>
 <rect class="wf-a" fill="#0b1f2e" height="60" rx="10" stroke="#38bdf8" stroke-width="2" width="130" x="395" y="60"></rect>
 <text fill="#bae6fd" font-size="12" font-weight="600" x="460" y="87">Como chama</text><text fill="#7dd3fc" font-size="11" x="460" y="106">que comando?</text>
 <rect class="wf-a" fill="#0b1f2e" height="60" rx="10" stroke="#38bdf8" stroke-width="2" width="115" x="535" y="60"></rect>
-<text fill="#bae6fd" font-size="13" font-weight="600" x="592" y="87">Política</text><text fill="#7dd3fc" font-size="11" x="592" y="106">pode sozinho?</text>
+<text fill="#bae6fd" font-size="13" font-weight="600" x="592" y="87">PolÃ­tica</text><text fill="#7dd3fc" font-size="11" x="592" y="106">pode sozinho?</text>
 <g filter="url(#m14-glow)"><rect fill="#0e2018" height="60" rx="10" stroke="#34d399" stroke-width="2" width="120" x="660" y="60"></rect></g>
 <text fill="#34d399" font-size="13" font-weight="600" x="720" y="87">Testado em</text><text fill="#a7f3d0" font-size="11" x="720" y="106">quando?</text>
 </g>
 <line class="wf-flow" opacity="0.5" stroke="#38bdf8" stroke-width="1.5" x1="20" x2="780" y1="150" y2="150"></line>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="178">uma linha = um sistema que o agente pode usar</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="720" y="45">sem data, não vale</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="720" y="45">sem data, nÃ£o vale</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> leia da esquerda para a direita como uma frase: "o sistema X, pela via Y, no degrau N, é chamado assim, com esta política, e foi testado nesta data". A caixa verde é a que mais pesa: sem ela, a linha não vale.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> leia da esquerda para a direita como uma frase: "o sistema X, pela via Y, no degrau N, Ã© chamado assim, com esta polÃ­tica, e foi testado nesta data". A caixa verde Ã© a que mais pesa: sem ela, a linha nÃ£o vale.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Coluna</th><th class="px-4 py-3 font-semibold">Pergunta</th><th class="px-4 py-3 font-semibold">De onde vem</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Sistema</td><td class="px-4 py-3 text-neutral-300">Qual ferramenta do seu trabalho?</td><td class="px-4 py-3 text-neutral-300">você</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Sistema</td><td class="px-4 py-3 text-neutral-300">Qual ferramenta do seu trabalho?</td><td class="px-4 py-3 text-neutral-300">vocÃª</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Via</td><td class="px-4 py-3 text-neutral-300">Por onde o agente chega nela?</td><td class="px-4 py-3 text-neutral-300">a escada (1.3)</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Nível</td><td class="px-4 py-3 text-neutral-300">Em que degrau essa via fica?</td><td class="px-4 py-3 text-neutral-300">tabela do <code>LEIA-ME.md</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">NÃ­vel</td><td class="px-4 py-3 text-neutral-300">Em que degrau essa via fica?</td><td class="px-4 py-3 text-neutral-300">tabela do <code>LEIA-ME.md</code></td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Como o agente chama</td><td class="px-4 py-3 text-neutral-300">Com que comando ou caminho?</td><td class="px-4 py-3 text-neutral-300">o teste que funcionou</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Política</td><td class="px-4 py-3 text-neutral-300">Faz sozinho ou pede antes?</td><td class="px-4 py-3 text-neutral-300"><code>POLITICA.md</code> (ler, alterar, enviar…)</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Testado em</td><td class="px-4 py-3 text-neutral-300">Quando alguém conferiu?</td><td class="px-4 py-3 text-neutral-300">a data do teste, ou "pendente"</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">PolÃ­tica</td><td class="px-4 py-3 text-neutral-300">Faz sozinho ou pede antes?</td><td class="px-4 py-3 text-neutral-300"><code>POLITICA.md</code> (ler, alterar, enviarâ€¦)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Testado em</td><td class="px-4 py-3 text-neutral-300">Quando alguÃ©m conferiu?</td><td class="px-4 py-3 text-neutral-300">a data do teste, ou "pendente"</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> só a primeira coluna depende só de você. As outras saem da escada, da política e de um teste rodado.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> sÃ³ a primeira coluna depende sÃ³ de vocÃª. As outras saem da escada, da polÃ­tica e de um teste rodado.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🗺️</div><div class="text-sm font-semibold text-emerald-400">Mapa</div><p class="text-xs text-neutral-400 mt-1">o que o agente pode usar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🛣️</div><div class="text-sm font-semibold text-emerald-400">Via e nível</div><p class="text-xs text-neutral-400 mt-1">vêm da escada</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🚦</div><div class="text-sm font-semibold text-emerald-400">Política</div><p class="text-xs text-neutral-400 mt-1">vem da POLITICA.md</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📅</div><div class="text-sm font-semibold text-emerald-400">Data do teste</div><p class="text-xs text-neutral-400 mt-1">ou "pendente"</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ—ºï¸</div><div class="text-sm font-semibold text-emerald-400">Mapa</div><p class="text-xs text-neutral-400 mt-1">o que o agente pode usar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ›£ï¸</div><div class="text-sm font-semibold text-emerald-400">Via e nÃ­vel</div><p class="text-xs text-neutral-400 mt-1">vÃªm da escada</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸš¦</div><div class="text-sm font-semibold text-emerald-400">PolÃ­tica</div><p class="text-xs text-neutral-400 mt-1">vem da POLITICA.md</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“…</div><div class="text-sm font-semibold text-emerald-400">Data do teste</div><p class="text-xs text-neutral-400 mt-1">ou "pendente"</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold flex-1">Entenda as duas linhas que já vêm prontas</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Entenda as duas linhas que jÃ¡ vÃªm prontas</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t2-p1">O arquivo não chega vazio. Ele traz duas linhas já testadas: os próprios agentes. Um pode chamar o outro, e o mapa precisa dizer como.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t2-p2">Use estas duas como <strong class="text-emerald-400">modelo de linha boa</strong>: via clara, nível da escada, comando exato, política e data.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">O arquivo nÃ£o chega vazio. Ele traz duas linhas jÃ¡ testadas: os prÃ³prios agentes. Um pode chamar o outro, e o mapa precisa dizer como.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p2">Use estas duas como <strong class="text-emerald-400">modelo de linha boa</strong>: via clara, nÃ­vel da escada, comando exato, polÃ­tica e data.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">📄 A tabela do runtime/CAPACIDADES.md (conteúdo real do kit)</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ“„ A tabela do runtime/CAPACIDADES.md (conteÃºdo real do kit)</span></div>
 <div class="p-5">
-<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| Sistema | Via | Nível | Como o agente chama | Política | Testado em |
+<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| Sistema | Via | NÃ­vel | Como o agente chama | PolÃ­tica | Testado em |
 |---|---|---|---|---|---|
 | Codex CLI | CLI | 3 | `runtime/pontes/codex-exec.sh` | ler (N4) | 2026-10-05 ok |
 | Claude Code | CLI | 3 | `claude -p --permission-mode plan` | ler (N4) | 2026-10-05 ok |</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Repare:</strong> as duas estão no nível 3 (CLI), com política de leitura (N4) e data de teste. Nenhuma delas deixa o outro agente alterar arquivos por padrão.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Repare:</strong> as duas estÃ£o no nÃ­vel 3 (CLI), com polÃ­tica de leitura (N4) e data de teste. Nenhuma delas deixa o outro agente alterar arquivos por padrÃ£o.</div>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">🆕</span> Novo aqui? Ponte e modo de planejamento</h3>
-<p class="text-neutral-300 text-sm"><strong>Ponte</strong> é o que transforma uma via em algo que o agente chama. O <code>codex-exec.sh</code> é uma ponte: embrulha o <code>codex exec</code> com as regras do kit (módulo 2.1). <strong>Modo de planejamento</strong> (<code>--permission-mode plan</code>) é o jeito de rodar o Claude Code em que ele só lê e planeja, sem alterar nada. É por isso que a linha do Claude cabe em "ler".</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Ponte e modo de planejamento</h3>
+<p class="text-neutral-300 text-sm"><strong>Ponte</strong> Ã© o que transforma uma via em algo que o agente chama. O <code>codex-exec.sh</code> Ã© uma ponte: embrulha o <code>codex exec</code> com as regras do kit (mÃ³dulo 2.1). <strong>Modo de planejamento</strong> (<code>--permission-mode plan</code>) Ã© o jeito de rodar o Claude Code em que ele sÃ³ lÃª e planeja, sem alterar nada. Ã‰ por isso que a linha do Claude cabe em "ler".</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t2-p3">Na linha do Codex, o Claude pede uma segunda opinião pela ponte; alterar arquivos pelo Codex é outra política, que você liga só quando pedir (receita R1). Na linha do Claude, ele é chamado sem abrir a tela, em modo de planejamento: lê e responde, sem mexer em nada.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p3">Na linha do Codex, o Claude pede uma segunda opiniÃ£o pela ponte; alterar arquivos pelo Codex Ã© outra polÃ­tica, que vocÃª liga sÃ³ quando pedir (receita R1). Na linha do Claude, ele Ã© chamado sem abrir a tela, em modo de planejamento: lÃª e responde, sem mexer em nada.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-<h3 class="font-semibold text-emerald-400 mb-3">✓ O que faz delas um bom modelo</h3>
+<h3 class="font-semibold text-emerald-400 mb-3">âœ“ O que faz delas um bom modelo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✓ Comando exato, que dá para copiar</li>
-<li>✓ Nível conferido na escada</li>
-<li>✓ Política só de leitura</li>
-<li>✓ Data com "ok" de um teste real</li>
+<li>âœ“ Comando exato, que dÃ¡ para copiar</li>
+<li>âœ“ NÃ­vel conferido na escada</li>
+<li>âœ“ PolÃ­tica sÃ³ de leitura</li>
+<li>âœ“ Data com "ok" de um teste real</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">✗ O que uma linha ruim teria</h3>
+<h3 class="font-semibold text-red-400 mb-3">âœ— O que uma linha ruim teria</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✗ "usar o Codex" sem dizer como</li>
-<li>✗ Nível chutado</li>
-<li>✗ Política "tudo liberado"</li>
-<li>✗ Nenhuma data</li>
+<li>âœ— "usar o Codex" sem dizer como</li>
+<li>âœ— NÃ­vel chutado</li>
+<li>âœ— PolÃ­tica "tudo liberado"</li>
+<li>âœ— Nenhuma data</li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">3️⃣</div><div class="text-sm font-semibold text-emerald-400">Nível 3</div><p class="text-xs text-neutral-400 mt-1">CLI, estabilidade alta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👁️</div><div class="text-sm font-semibold text-emerald-400">ler (N4)</div><p class="text-xs text-neutral-400 mt-1">sem pedir, sem alterar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🌉</div><div class="text-sm font-semibold text-emerald-400">Ponte</div><p class="text-xs text-neutral-400 mt-1">codex-exec.sh</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✅</div><div class="text-sm font-semibold text-emerald-400">Linha testada</div><p class="text-xs text-neutral-400 mt-1">2026-10-05 ok</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">3ï¸âƒ£</div><div class="text-sm font-semibold text-emerald-400">NÃ­vel 3</div><p class="text-xs text-neutral-400 mt-1">CLI, estabilidade alta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘ï¸</div><div class="text-sm font-semibold text-emerald-400">ler (N4)</div><p class="text-xs text-neutral-400 mt-1">sem pedir, sem alterar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŒ‰</div><div class="text-sm font-semibold text-emerald-400">Ponte</div><p class="text-xs text-neutral-400 mt-1">codex-exec.sh</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ…</div><div class="text-sm font-semibold text-emerald-400">Linha testada</div><p class="text-xs text-neutral-400 mt-1">2026-10-05 ok</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold flex-1">Use os exemplos para copiar</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t3-p1">Abaixo da tabela, o arquivo traz uma seção "Exemplos para copiar": quatro linhas para casos comuns. Repare na última coluna de todas: <strong class="text-emerald-400">pendente</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t3-p2">Pendente quer dizer que a linha descreve o plano, mas ninguém testou ainda na sua máquina. Começar de um exemplo parecido com o seu caso economiza metade do trabalho.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">Abaixo da tabela, o arquivo traz uma seÃ§Ã£o "Exemplos para copiar": quatro linhas para casos comuns. Repare na Ãºltima coluna de todas: <strong class="text-emerald-400">pendente</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p2">Pendente quer dizer que a linha descreve o plano, mas ninguÃ©m testou ainda na sua mÃ¡quina. ComeÃ§ar de um exemplo parecido com o seu caso economiza metade do trabalho.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">📄 Exemplos para copiar (conteúdo real do CAPACIDADES.md)</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ“„ Exemplos para copiar (conteÃºdo real do CAPACIDADES.md)</span></div>
 <div class="p-5">
 <pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| Planilha de estoque (.xlsx)  | Ponte local (arquivo)   | 6 | ler ~/estoque/estoque.xlsx      | ler (N4)        | pendente |
-| ERP sem API                  | Exportação CSV diária   | 6 | ler ~/erp/export/*.csv          | ler (N4)        | pendente |
-| Agenda da clínica (planilha) | Ponte local (arquivo)   | 6 | ler/escrever agenda.csv         | alterar (N2)    | pendente |
+| ERP sem API                  | ExportaÃ§Ã£o CSV diÃ¡ria   | 6 | ler ~/erp/export/*.csv          | ler (N4)        | pendente |
+| Agenda da clÃ­nica (planilha) | Ponte local (arquivo)   | 6 | ler/escrever agenda.csv         | alterar (N2)    | pendente |
 | Site do fornecedor           | Uso do computador       | 5 | navegador automatizado          | enviar (N2)     | pendente |</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como usar:</strong> copie a linha mais parecida para a tabela de cima, troque o nome e o caminho pelos seus, e deixe "pendente" até testar.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como usar:</strong> copie a linha mais parecida para a tabela de cima, troque o nome e o caminho pelos seus, e deixe "pendente" atÃ© testar.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Exemplo</th><th class="px-4 py-3 font-semibold">Quem tem esse caso</th><th class="px-4 py-3 font-semibold">Onde o curso testa</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Planilha de estoque</td><td class="px-4 py-3 text-neutral-300">loja, depósito</td><td class="px-4 py-3 text-neutral-300">2.3 (ponte do seu sistema)</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">ERP sem API</td><td class="px-4 py-3 text-neutral-300">a Sônia</td><td class="px-4 py-3 text-neutral-300">2.2 e 2.3 (receita R3)</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Agenda da clínica</td><td class="px-4 py-3 text-neutral-300">a Clara</td><td class="px-4 py-3 text-neutral-300">2.2 (receita R3)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Planilha de estoque</td><td class="px-4 py-3 text-neutral-300">loja, depÃ³sito</td><td class="px-4 py-3 text-neutral-300">2.3 (ponte do seu sistema)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">ERP sem API</td><td class="px-4 py-3 text-neutral-300">a SÃ´nia</td><td class="px-4 py-3 text-neutral-300">2.2 e 2.3 (receita R3)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Agenda da clÃ­nica</td><td class="px-4 py-3 text-neutral-300">a Clara</td><td class="px-4 py-3 text-neutral-300">2.2 (receita R3)</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Site do fornecedor</td><td class="px-4 py-3 text-neutral-300">quem compra por portal</td><td class="px-4 py-3 text-neutral-300">2.4 (receita R5)</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> três exemplos param no degrau 6 e um no 5. O do site fica no 5 porque site de fornecedor costuma não ter exportação, e a política dele é "enviar" (N2), porque preencher formulário manda dados para fora.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> trÃªs exemplos param no degrau 6 e um no 5. O do site fica no 5 porque site de fornecedor costuma nÃ£o ter exportaÃ§Ã£o, e a polÃ­tica dele Ã© "enviar" (N2), porque preencher formulÃ¡rio manda dados para fora.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> A política acompanha a ação mais arriscada</h3>
-<p class="text-neutral-300 text-sm">Estoque e ERP só leem: N4. A agenda lê e escreve: vale a mais alta, "alterar" (N2). O site pode enviar: "enviar" (N2). Ao copiar uma linha, pergunte "o que de pior o agente faz por aqui?" e ajuste a política.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> A polÃ­tica acompanha a aÃ§Ã£o mais arriscada</h3>
+<p class="text-neutral-300 text-sm">Estoque e ERP sÃ³ leem: N4. A agenda lÃª e escreve: vale a mais alta, "alterar" (N2). O site pode enviar: "enviar" (N2). Ao copiar uma linha, pergunte "o que de pior o agente faz por aqui?" e ajuste a polÃ­tica.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">⏳</div><div class="text-sm font-semibold text-emerald-400">Pendente</div><p class="text-xs text-neutral-400 mt-1">plano sem teste</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🌉</div><div class="text-sm font-semibold text-emerald-400">Ponte local</div><p class="text-xs text-neutral-400 mt-1">três dos quatro</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🖱️</div><div class="text-sm font-semibold text-emerald-400">Computador</div><p class="text-xs text-neutral-400 mt-1">só o site</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✋</div><div class="text-sm font-semibold text-emerald-400">N2</div><p class="text-xs text-neutral-400 mt-1">alterar e enviar pedem</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â³</div><div class="text-sm font-semibold text-emerald-400">Pendente</div><p class="text-xs text-neutral-400 mt-1">plano sem teste</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŒ‰</div><div class="text-sm font-semibold text-emerald-400">Ponte local</div><p class="text-xs text-neutral-400 mt-1">trÃªs dos quatro</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ–±ï¸</div><div class="text-sm font-semibold text-emerald-400">Computador</div><p class="text-xs text-neutral-400 mt-1">sÃ³ o site</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ‹</div><div class="text-sm font-semibold text-emerald-400">N2</div><p class="text-xs text-neutral-400 mt-1">alterar e enviar pedem</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold flex-1">Preencha o mapa com o agente</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t4-p1">O agente conhece a escada; você conhece o seu trabalho. Juntos, o mapa sai em minutos. O README traz o pedido pronto, o mesmo que você usou no módulo 1.2.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t4-p2">O <code>LEIA-ME.md</code> dá a dica de como conduzir: peça ao agente para preencher <strong class="text-emerald-400">"comigo, nível por nível"</strong>. É uma entrevista guiada, com você aprovando cada linha.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">O agente conhece a escada; vocÃª conhece o seu trabalho. Juntos, o mapa sai em minutos. O README traz o pedido pronto, o mesmo que vocÃª usou no mÃ³dulo 1.2.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p2">O <code>LEIA-ME.md</code> dÃ¡ a dica de como conduzir: peÃ§a ao agente para preencher <strong class="text-emerald-400">"comigo, nÃ­vel por nÃ­vel"</strong>. Ã‰ uma entrevista guiada, com vocÃª aprovando cada linha.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">🎯 Objetivo: ter uma linha nova no CAPACIDADES.md para um sistema seu</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸŽ¯ Objetivo: ter uma linha nova no CAPACIDADES.md para um sistema seu</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abra <code>claude</code> na pasta do kit e cole:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Leia runtime/LEIA-ME.md e me ajude a preencher o CAPACIDADES.md para o meu trabalho.</pre>
 <p class="text-sm text-neutral-400 mt-4 mb-3">Se ele tentar fazer tudo de uma vez, complemente com:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Preencha comigo, nível por nível: um sistema por vez, uma pergunta por vez. Use os exemplos do CAPACIDADES.md como modelo e marque "pendente" em toda linha que ainda não testamos.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Preencha comigo, nÃ­vel por nÃ­vel: um sistema por vez, uma pergunta por vez. Use os exemplos do CAPACIDADES.md como modelo e marque "pendente" em toda linha que ainda nÃ£o testamos.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra o <code>runtime/CAPACIDADES.md</code>. A linha nova tem as seis colunas preenchidas e, na última, "pendente" ou uma data com o resultado de um teste que você viu rodar.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Como verificar:</strong> abra o <code>runtime/CAPACIDADES.md</code>. A linha nova tem as seis colunas preenchidas e, na Ãºltima, "pendente" ou uma data com o resultado de um teste que vocÃª viu rodar.</div>
 </div>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Você diz o sistema</h4><p class="text-neutral-300 text-sm">Com suas palavras: "a planilha da agenda", "o ERP que exporta vendas".</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">VocÃª diz o sistema</h4><p class="text-neutral-300 text-sm">Com suas palavras: "a planilha da agenda", "o ERP que exporta vendas".</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O agente sobe a escada</h4><p class="text-neutral-300 text-sm">Pergunta e testa nível por nível, como no módulo 1.3, até achar a via mais estável.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O agente sobe a escada</h4><p class="text-neutral-300 text-sm">Pergunta e testa nÃ­vel por nÃ­vel, como no mÃ³dulo 1.3, atÃ© achar a via mais estÃ¡vel.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ele propõe a linha</h4><p class="text-neutral-300 text-sm">Via, nível, como chamar e política, com "pendente" no fim.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ele propÃµe a linha</h4><p class="text-neutral-300 text-sm">Via, nÃ­vel, como chamar e polÃ­tica, com "pendente" no fim.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Você revisa e aprova</h4><p class="text-neutral-300 text-sm">Confira principalmente a política. Na dúvida, escolha a mais restrita.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">VocÃª revisa e aprova</h4><p class="text-neutral-300 text-sm">Confira principalmente a polÃ­tica. Na dÃºvida, escolha a mais restrita.</p></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> A Sônia em dez minutos</h3>
-<p class="text-neutral-300 text-sm">A Sônia diz "ERP da distribuidora, só exporta CSV de vendas". O agente percorre a escada, para no degrau 6 e propõe uma linha a partir do exemplo "ERP sem API", com o caminho da pasta de exportação dela e política "ler (N4)". Ela aprova. Fica "pendente" até a ponte rodar, no módulo 2.3.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> A SÃ´nia em dez minutos</h3>
+<p class="text-neutral-300 text-sm">A SÃ´nia diz "ERP da distribuidora, sÃ³ exporta CSV de vendas". O agente percorre a escada, para no degrau 6 e propÃµe uma linha a partir do exemplo "ERP sem API", com o caminho da pasta de exportaÃ§Ã£o dela e polÃ­tica "ler (N4)". Ela aprova. Fica "pendente" atÃ© a ponte rodar, no mÃ³dulo 2.3.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎤</div><div class="text-sm font-semibold text-emerald-400">Entrevista</div><p class="text-xs text-neutral-400 mt-1">guiada pelo agente</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">1️⃣</div><div class="text-sm font-semibold text-emerald-400">Uma por vez</div><p class="text-xs text-neutral-400 mt-1">sistema e pergunta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📎</div><div class="text-sm font-semibold text-emerald-400">Exemplo</div><p class="text-xs text-neutral-400 mt-1">ponto de partida</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👤</div><div class="text-sm font-semibold text-emerald-400">Revisão humana</div><p class="text-xs text-neutral-400 mt-1">você aprova</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¤</div><div class="text-sm font-semibold text-emerald-400">Entrevista</div><p class="text-xs text-neutral-400 mt-1">guiada pelo agente</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">1ï¸âƒ£</div><div class="text-sm font-semibold text-emerald-400">Uma por vez</div><p class="text-xs text-neutral-400 mt-1">sistema e pergunta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“Ž</div><div class="text-sm font-semibold text-emerald-400">Exemplo</div><p class="text-xs text-neutral-400 mt-1">ponto de partida</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘¤</div><div class="text-sm font-semibold text-emerald-400">RevisÃ£o humana</div><p class="text-xs text-neutral-400 mt-1">vocÃª aprova</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold flex-1">Só deixe entrar linha testada</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<h2 class="text-2xl font-bold flex-1">SÃ³ deixe entrar linha testada</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t5-p1">O arquivo abre e fecha com a mesma regra. No topo: "só entra linha com <strong>teste</strong> feito". No fim: "sistema sem linha aqui <strong>não</strong> é usado pelo agente".</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t5-p2">Funciona como uma <strong class="text-emerald-400">lista branca</strong>: o que não está na lista fica de fora. Isso impede o agente de inventar acesso a um sistema que ninguém conferiu.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">O arquivo abre e fecha com a mesma regra. No topo: "sÃ³ entra linha com <strong>teste</strong> feito". No fim: "sistema sem linha aqui <strong>nÃ£o</strong> Ã© usado pelo agente".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p2">Funciona como uma <strong class="text-emerald-400">lista branca</strong>: o que nÃ£o estÃ¡ na lista fica de fora. Isso impede o agente de inventar acesso a um sistema que ninguÃ©m conferiu.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Fluxo de decisão do mapa. O agente quer usar um sistema. Primeira pergunta: tem linha no CAPACIDADES.md? Se não, não usa. Se sim, segunda pergunta: a linha tem data de teste? Se está pendente, ainda não usa e propõe o teste. Se tem data, usa pela via e pela política da linha." class="w-full h-auto" role="img" viewbox="0 0 800 240">
+<svg aria-label="Fluxo de decisÃ£o do mapa. O agente quer usar um sistema. Primeira pergunta: tem linha no CAPACIDADES.md? Se nÃ£o, nÃ£o usa. Se sim, segunda pergunta: a linha tem data de teste? Se estÃ¡ pendente, ainda nÃ£o usa e propÃµe o teste. Se tem data, usa pela via e pela polÃ­tica da linha." class="w-full h-auto" role="img" viewbox="0 0 800 240">
 <defs>
 <pattern height="32" id="m14b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m14b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -518,7 +518,7 @@
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="277" y="127">CAPACIDADES?</text>
 <line stroke="#f87171" stroke-dasharray="4 4" stroke-width="2" x1="277" x2="277" y1="143" y2="180"></line>
 <rect fill="#2a0f0f" height="40" rx="10" stroke="#f87171" stroke-width="2" width="150" x="202" y="182"></rect>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="277" y="207">não → não usa</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="277" y="207">nÃ£o â†’ nÃ£o usa</text>
 <line class="wf-flow" marker-end="url(#m14b-arrow)" stroke="#38bdf8" stroke-width="2" x1="354" x2="410" y1="113" y2="113"></line>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="382" y="104">sim</text>
 <rect class="wf-a" fill="#0b1f2e" height="56" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="414" y="85"></rect>
@@ -526,142 +526,142 @@
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="489" y="127">de teste?</text>
 <line stroke="#f87171" stroke-dasharray="4 4" stroke-width="2" x1="489" x2="489" y1="143" y2="180"></line>
 <rect fill="#2a0f0f" height="40" rx="10" stroke="#f87171" stroke-width="2" width="170" x="404" y="182"></rect>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="489" y="207">pendente → propõe teste</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="489" y="207">pendente â†’ propÃµe teste</text>
 <line class="wf-flow" marker-end="url(#m14b-arrow)" stroke="#38bdf8" stroke-width="2" x1="566" x2="606" y1="113" y2="113"></line>
 <g filter="url(#m14b-glow)"><rect fill="#0e2018" height="76" rx="14" stroke="#34d399" stroke-width="2" width="170" x="610" y="75"></rect></g>
 <text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="695" y="105">usa</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="695" y="125">pela via e política</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="695" y="125">pela via e polÃ­tica</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="695" y="141">da linha</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> são duas portas em sequência. Só chega na caixa verde quem passa pelas duas. As caixas vermelhas não são erro: são o agente obedecendo a regra e devolvendo a decisão para você.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> sÃ£o duas portas em sequÃªncia. SÃ³ chega na caixa verde quem passa pelas duas. As caixas vermelhas nÃ£o sÃ£o erro: sÃ£o o agente obedecendo a regra e devolvendo a decisÃ£o para vocÃª.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-<h3 class="font-semibold text-emerald-400 mb-3">✓ Linha que pode entrar</h3>
+<h3 class="font-semibold text-emerald-400 mb-3">âœ“ Linha que pode entrar</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✓ Seis colunas preenchidas</li>
-<li>✓ Comando ou caminho exato em "como chama"</li>
-<li>✓ Política conferida na <code>POLITICA.md</code></li>
-<li>✓ Data de um teste que você viu rodar</li>
+<li>âœ“ Seis colunas preenchidas</li>
+<li>âœ“ Comando ou caminho exato em "como chama"</li>
+<li>âœ“ PolÃ­tica conferida na <code>POLITICA.md</code></li>
+<li>âœ“ Data de um teste que vocÃª viu rodar</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">✗ Linha que fica de fora (ou pendente)</h3>
+<h3 class="font-semibold text-red-400 mb-3">âœ— Linha que fica de fora (ou pendente)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✗ "Acho que tem API" sem teste</li>
-<li>✗ Comando que ninguém rodou</li>
-<li>✗ Política em branco</li>
-<li>✗ Data copiada de outra linha</li>
+<li>âœ— "Acho que tem API" sem teste</li>
+<li>âœ— Comando que ninguÃ©m rodou</li>
+<li>âœ— PolÃ­tica em branco</li>
+<li>âœ— Data copiada de outra linha</li>
 </ul>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> O agente não testa a si mesmo por palavra</h3>
-<p class="text-neutral-300 text-sm">Se o agente escrever "testado" na linha, peça para ver o comando e a saída. Data no mapa é de teste que aconteceu na tela, não de teste que ele "acha" que passaria. É a mesma ideia de prova das receitas: comando → saída esperada.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> O agente nÃ£o testa a si mesmo por palavra</h3>
+<p class="text-neutral-300 text-sm">Se o agente escrever "testado" na linha, peÃ§a para ver o comando e a saÃ­da. Data no mapa Ã© de teste que aconteceu na tela, nÃ£o de teste que ele "acha" que passaria. Ã‰ a mesma ideia de prova das receitas: comando â†’ saÃ­da esperada.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📋</div><div class="text-sm font-semibold text-emerald-400">Lista branca</div><p class="text-xs text-neutral-400 mt-1">fora da lista, fora</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧪</div><div class="text-sm font-semibold text-emerald-400">Teste</div><p class="text-xs text-neutral-400 mt-1">visto na tela</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📅</div><div class="text-sm font-semibold text-emerald-400">Data</div><p class="text-xs text-neutral-400 mt-1">de quando passou</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">⏳</div><div class="text-sm font-semibold text-emerald-400">Pendente</div><p class="text-xs text-neutral-400 mt-1">ainda não usa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“‹</div><div class="text-sm font-semibold text-emerald-400">Lista branca</div><p class="text-xs text-neutral-400 mt-1">fora da lista, fora</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§ª</div><div class="text-sm font-semibold text-emerald-400">Teste</div><p class="text-xs text-neutral-400 mt-1">visto na tela</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“…</div><div class="text-sm font-semibold text-emerald-400">Data</div><p class="text-xs text-neutral-400 mt-1">de quando passou</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â³</div><div class="text-sm font-semibold text-emerald-400">Pendente</div><p class="text-xs text-neutral-400 mt-1">ainda nÃ£o usa</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold flex-1">Olhe o software antes de dizer impossível</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dúvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Olhe o software antes de dizer impossÃ­vel</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t6-p1">Antes de marcar um sistema como "sem via", <strong class="text-emerald-400">observe o que o programa já oferece</strong>. Muita exportação mora num menu que ninguém abre. Muita integração está numa página de configurações esquecida.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t6-p2">Olhar é o lado bom da engenharia reversa: você descobre a via observando, sem ligar fio improvisado nenhum. E se depois de olhar não houver via, isso também vira registro.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">Antes de marcar um sistema como "sem via", <strong class="text-emerald-400">observe o que o programa jÃ¡ oferece</strong>. Muita exportaÃ§Ã£o mora num menu que ninguÃ©m abre. Muita integraÃ§Ã£o estÃ¡ numa pÃ¡gina de configuraÃ§Ãµes esquecida.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p2">Olhar Ã© o lado bom da engenharia reversa: vocÃª descobre a via observando, sem ligar fio improvisado nenhum. E se depois de olhar nÃ£o houver via, isso tambÃ©m vira registro.</p>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Menus de exportar e relatórios</h4><p class="text-neutral-300 text-sm">Procure "Exportar", "Salvar como", "Relatórios". Um CSV já é ponte local (degrau 6).</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Menus de exportar e relatÃ³rios</h4><p class="text-neutral-300 text-sm">Procure "Exportar", "Salvar como", "RelatÃ³rios". Um CSV jÃ¡ Ã© ponte local (degrau 6).</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Configurações e integrações</h4><p class="text-neutral-300 text-sm">Telas com "Integrações", "API", "Desenvolvedores" ou "Webhooks" apontam para os degraus 1 a 3.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">ConfiguraÃ§Ãµes e integraÃ§Ãµes</h4><p class="text-neutral-300 text-sm">Telas com "IntegraÃ§Ãµes", "API", "Desenvolvedores" ou "Webhooks" apontam para os degraus 1 a 3.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ajuda e site do fabricante</h4><p class="text-neutral-300 text-sm">A documentação costuma listar o que o programa troca com outros. Mostre ao agente e peça para ele testar.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ajuda e site do fabricante</h4><p class="text-neutral-300 text-sm">A documentaÃ§Ã£o costuma listar o que o programa troca com outros. Mostre ao agente e peÃ§a para ele testar.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Não achou? Anote no LIMITES.md</h4><p class="text-neutral-300 text-sm">O que você tentou, o que barrou e o contorno. Esse registro evita repetir a busca e mostra o que pedir ao fornecedor.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">NÃ£o achou? Anote no LIMITES.md</h4><p class="text-neutral-300 text-sm">O que vocÃª tentou, o que barrou e o contorno. Esse registro evita repetir a busca e mostra o que pedir ao fornecedor.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">📄 As colunas do runtime/LIMITES.md (conteúdo real do kit)</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ“„ As colunas do runtime/LIMITES.md (conteÃºdo real do kit)</span></div>
 <div class="p-5">
 <pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| data | o que tentei | o que barrou | contorno | status |
 |---|---|---|---|---|</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Repare:</strong> o arquivo chega vazio. A primeira linha é sua. A <code>POLITICA.md</code> manda anotar aqui também todo experimento de engenharia reversa, que é só laboratório (módulo 4.4).</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">Repare:</strong> o arquivo chega vazio. A primeira linha Ã© sua. A <code>POLITICA.md</code> manda anotar aqui tambÃ©m todo experimento de engenharia reversa, que Ã© sÃ³ laboratÃ³rio (mÃ³dulo 4.4).</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> A Clara olhou antes</h3>
-<p class="text-neutral-300 text-sm">Ela achava que a agenda "não conversava com nada". Olhando a própria planilha, viu que podia salvá-la como CSV, no mesmo formato do <code>agenda.csv</code> do kit. Pronto: degrau 6, sem gambiarra.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> A Clara olhou antes</h3>
+<p class="text-neutral-300 text-sm">Ela achava que a agenda "nÃ£o conversava com nada". Olhando a prÃ³pria planilha, viu que podia salvÃ¡-la como CSV, no mesmo formato do <code>agenda.csv</code> do kit. Pronto: degrau 6, sem gambiarra.</p>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-inema-check="modulo-1-4#q1">
-<p class="font-medium mb-4">Teste rápido (opcional): o agente quer ler um sistema que tem linha no CAPACIDADES.md, mas com "pendente" na última coluna. O que acontece?</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-1-4#q1">
+<p class="font-medium mb-4">Teste rÃ¡pido (opcional): o agente quer ler um sistema que tem linha no CAPACIDADES.md, mas com "pendente" na Ãºltima coluna. O que acontece?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Ele ainda não usa: primeiro o teste roda e a data entra na linha.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Ele usa normalmente, porque a linha existe.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Ele apaga a linha e tenta por engenharia reversa.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ele ainda nÃ£o usa: primeiro o teste roda e a data entra na linha.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Ele usa normalmente, porque a linha existe.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Ele apaga a linha e tenta por engenharia reversa.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👀</div><div class="text-sm font-semibold text-emerald-400">Observar</div><p class="text-xs text-neutral-400 mt-1">o que já existe</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📤</div><div class="text-sm font-semibold text-emerald-400">Exportação</div><p class="text-xs text-neutral-400 mt-1">menu esquecido</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔗</div><div class="text-sm font-semibold text-emerald-400">Integração</div><p class="text-xs text-neutral-400 mt-1">tela de configurações</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧱</div><div class="text-sm font-semibold text-emerald-400">LIMITES.md</div><p class="text-xs text-neutral-400 mt-1">o que barrou</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘€</div><div class="text-sm font-semibold text-emerald-400">Observar</div><p class="text-xs text-neutral-400 mt-1">o que jÃ¡ existe</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“¤</div><div class="text-sm font-semibold text-emerald-400">ExportaÃ§Ã£o</div><p class="text-xs text-neutral-400 mt-1">menu esquecido</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”—</div><div class="text-sm font-semibold text-emerald-400">IntegraÃ§Ã£o</div><p class="text-xs text-neutral-400 mt-1">tela de configuraÃ§Ãµes</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§±</div><div class="text-sm font-semibold text-emerald-400">LIMITES.md</div><p class="text-xs text-neutral-400 mt-1">o que barrou</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumo do módulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Seis colunas, uma frase</strong><span class="text-neutral-400"> — sistema, via, nível, como chama, política, data.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Duas linhas prontas</strong><span class="text-neutral-400"> — Codex e Claude, nível 3, ler (N4).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Exemplos começam pendentes</strong><span class="text-neutral-400"> — copie o mais parecido e ajuste.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Sem linha, sem uso</strong><span class="text-neutral-400"> — e linha sem teste fica pendente.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Olhe antes do "impossível"</strong><span class="text-neutral-400"> — e anote no LIMITES.md o que barrou.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Seis colunas, uma frase</strong><span class="text-neutral-400"> â€” sistema, via, nÃ­vel, como chama, polÃ­tica, data.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Duas linhas prontas</strong><span class="text-neutral-400"> â€” Codex e Claude, nÃ­vel 3, ler (N4).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Exemplos comeÃ§am pendentes</strong><span class="text-neutral-400"> â€” copie o mais parecido e ajuste.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Sem linha, sem uso</strong><span class="text-neutral-400"> â€” e linha sem teste fica pendente.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Olhe antes do "impossÃ­vel"</strong><span class="text-neutral-400"> â€” e anote no LIMITES.md o que barrou.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-emerald-400 mb-2">Próxima trilha:</h3>
-<p class="text-neutral-300">Trilha 2 — Conectar: o mapa vira ponte, começando pelo Claude usando o Codex (2.1).</p>
+<h3 class="font-semibold text-emerald-400 mb-2">PrÃ³xima trilha:</h3>
+<p class="text-neutral-300">Trilha 2 â€” Conectar: o mapa vira ponte, comeÃ§ando pelo Claude usando o Codex (2.1).</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para a trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/index.html">Próxima trilha: Conectar →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para a trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/index.html">PrÃ³xima trilha: Conectar â†’</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="Índice da página" class="sticky top-24" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-inema-section-counter="">Seção 1 de 6</span></p>
+<nav aria-label="Ãndice da pÃ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-1">1. As seis colunas</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Linhas prontas</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-3">3. Exemplos</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-4">4. Com o agente</a></li>
-<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-5">5. Só linha testada</a></li>
+<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-5">5. SÃ³ linha testada</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Olhe o software</a></li>
 </ol>
 </nav>
@@ -669,8 +669,8 @@
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>INEMA Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://inema.pro" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/inematds/inema-agent-runtime</a></p>
+<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -681,7 +681,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.INEMA && INEMA.setPref) { INEMA.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -702,16 +702,16 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && INEMA.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        INEMA.registerCheck('modulo-1-4#q1', { answer: 0, explain: {
-          '0': 'Isso. "Pendente" quer dizer que ninguém testou ainda. Primeiro roda o teste, aí a data entra e o agente pode usar.',
-          '1': 'Não. Ter linha é a primeira porta; a segunda é a data do teste. Linha pendente ainda não vale.',
-          '2': 'Não. O agente não muda as regras sozinho, e engenharia reversa é só laboratório. O caminho é testar a via da linha.'
+        ARCKHÉ.registerCheck('modulo-1-4#q1', { answer: 0, explain: {
+          '0': 'Isso. "Pendente" quer dizer que ninguÃ©m testou ainda. Primeiro roda o teste, aÃ­ a data entra e o agente pode usar.',
+          '1': 'NÃ£o. Ter linha Ã© a primeira porta; a segunda Ã© a data do teste. Linha pendente ainda nÃ£o vale.',
+          '2': 'NÃ£o. O agente nÃ£o muda as regras sozinho, e engenharia reversa Ã© sÃ³ laboratÃ³rio. O caminho Ã© testar a via da linha.'
         } });
       }
     });

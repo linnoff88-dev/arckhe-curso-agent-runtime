@@ -1,4 +1,4 @@
-﻿# INEMA Agent Runtime â€” faÃ§a qualquer IA usar qualquer ferramenta
+# ARCKHÉ Agent Runtime â€” faÃ§a qualquer IA usar qualquer ferramenta
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,9 +6,9 @@
 </div>
 
 
-Curso gratuito do [INEMA.CLUB](https://inema.club) que ensina a usar o kit [inema-agent-runtime](https://github.com/inematds/inema-agent-runtime): fazer o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel que existir e com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.
+Curso gratuito do [ARCKHÉ AI](https://ARCKHÉ AI) que ensina a usar o kit [ARCKHÉ-agent-runtime](https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime): fazer o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel que existir e com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.
 
-**Abrir o curso:** https://inematds.github.io/curso-agent-runtime/ Â· [English](https://inematds.github.io/curso-agent-runtime/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-agent-runtime/es/)
+**Abrir o curso:** https://linnoff88-dev.github.io/ Â· [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
 | Trilha | MÃ³dulos |
 |---|---|
@@ -23,11 +23,11 @@ Formato `formato-curso-v2` (HTML + Tailwind CDN + JS, sem build). Progresso, dÃ
 
 ManutenÃ§Ã£o: edite `context/corpos/`, rode `python3 scripts/montar.py` e `python3 scripts/lint.py`.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/312-inema-agent-runtime-faca-qualquer-ia-usar-qualquer-ferramenta/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/312-ARCKHÉ-agent-runtime-faca-qualquer-ia-usar-qualquer-ferramenta/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
 ---
 

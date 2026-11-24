@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="inema-course"/>
-<title>El puente de tu sistema | INEMA Agent Runtime</title>
-<meta content="Curso gratuito de INEMA.CLUB: usa el kit INEMA Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma más estable y con reglas claras." name="description"/>
+<meta content="agrt" name="ARCKHÉ-course"/>
+<title>El puente de tu sistema | ARCKHÉ Agent Runtime</title>
+<meta content="Curso gratuito de ARCKHÉ AI: usa el kit ARCKHÉ Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma mÃ¡s estable y con reglas claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-inema-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
-    .inema-appearance-pop { right: 0; }
+    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://inematds.github.io/curso-agent-runtime/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🔌</span>
+<span class="text-2xl">ðŸ”Œ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://inema.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Gobernar y aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Mi recorrido" type="button">
-<span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span>
-<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
+<span aria-hidden="true">â—·</span><span class="hidden md:inline">Recorrido</span>
+<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Apariencia" type="button">
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="Apariencia" type="button">
 <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Apariencia</span>
 </button>
-<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
-<div aria-label="Tema" class="inema-segment">
-<button data-inema-set-theme="inema-dark" type="button">Oscuro</button>
-<button data-inema-set-theme="claro" type="button">Claro</button>
-<button data-inema-set-theme="sepia" type="button">Sepia</button>
-<button data-inema-set-theme="foco" type="button">Enfoque</button>
-<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button>
+<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button>
+<button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button>
+<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fuente" class="inema-segment">
-<button data-inema-set-font="inter" type="button">Inter</button>
-<button data-inema-set-font="system" type="button">Sistema</button>
-<button data-inema-set-font="leitura" type="button">Lectura</button>
+<div aria-label="Fuente" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
+<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button>
 </div>
-<div aria-label="Tamaño del texto" class="inema-segment">
-<button data-inema-set-fontscale="100" type="button">A</button>
-<button data-inema-set-fontscale="112" type="button">A+</button>
-<button data-inema-set-fontscale="125" type="button">A++</button>
+<div aria-label="TamaÃ±o del texto" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
+<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Ancho de línea" class="inema-segment">
-<button data-inema-set-linewidth="60" type="button">Estrecho</button>
-<button data-inema-set-linewidth="68" type="button">Medio</button>
-<button data-inema-set-linewidth="75" type="button">Ancho</button>
+<div aria-label="Ancho de lÃ­nea" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button>
+<button data-ARCKHÉ-set-linewidth="68" type="button">Medio</button>
+<button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button>
 </div>
-<div aria-label="Entre líneas" class="inema-segment">
-<button data-inema-set-leading="1.45" type="button">Compacto</button>
-<button data-inema-set-leading="1.7" type="button">Cómodo</button>
+<div aria-label="Entre lÃ­neas" class="ARCKHÉ-segment">
+<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7" type="button">CÃ³modo</button>
 </div>
 </div>
 </div>
@@ -248,51 +248,51 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Ruta de navegaciÃ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Ruta de aprendizaje 2</a><span>/</span>
-<span class="text-blue-400">Módulo 2.3</span>
+<span class="text-blue-400">MÃ³dulo 2.3</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="2-3" data-inema-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="2-3" data-ARCKHÉ-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🏗️ El puente de tu sistema</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">El puente de ejemplo funciona con los archivos de muestra. Ahora pasa a leer la exportación de tu sistema. Cambias el CSV y los nombres de las columnas, y mantienes la regla: el puente solo lee.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ—ï¸ El puente de tu sistema</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">El puente de ejemplo funciona con los archivos de muestra. Ahora pasa a leer la exportaciÃ³n de tu sistema. Cambias el CSV y los nombres de las columnas, y mantienes la regla: el puente solo lee.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Medio</div><div class="text-xs text-neutral-400">Nivel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Práctico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">PrÃ¡ctico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progreso del módulo 2.3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="modulo:2-3" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
-<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
+<div aria-label="Progreso del mÃ³dulo 2.3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:2-3" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-inema-module="2-3" data-inema-track="2" id="conteudo">
+<main class="min-w-0" data-ARCKHÉ-module="2-3" data-ARCKHÉ-track="2" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold flex-1">Encuentra la exportación de tu sistema</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Encuentra la exportaciÃ³n de tu sistema</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t1-p1">En el módulo 2.2, el puente leyó <code>runtime/exemplos/agenda.csv</code> e <code>runtime/exemplos/erp-vendas.csv</code>. Estos archivos imitan lo que entrega un sistema sin API: una <strong class="text-blue-400">exportación</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p2">El primer paso es encontrar ese archivo en tu sistema. Busca en los menús opciones como «Exportar», «Informes» o «Guardar como CSV». En el ERP del cliente de Sônia, es el informe de ventas del mes, guardado en una carpeta fija.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">En el mÃ³dulo 2.2, el puente leyÃ³ <code>runtime/exemplos/agenda.csv</code> e <code>runtime/exemplos/erp-vendas.csv</code>. Estos archivos imitan lo que entrega un sistema sin API: una <strong class="text-blue-400">exportaciÃ³n</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p2">El primer paso es encontrar ese archivo en tu sistema. Busca en los menÃºs opciones como Â«ExportarÂ», Â«InformesÂ» o Â«Guardar como CSVÂ». En el ERP del cliente de SÃ´nia, es el informe de ventas del mes, guardado en una carpeta fija.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🆕</span> ¿Eres nuevo aquí? Tres palabras de este módulo</h3>
+<h3 class="text-base font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Â¿Eres nuevo aquÃ­? Tres palabras de este mÃ³dulo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Exportación</strong> — el archivo que el sistema genera para que saques los datos de él (CSV, hoja de cálculo).</li>
-<li><strong>Encabezado</strong> — la primera línea del CSV, con el nombre de cada columna. El puente usa esos nombres para encontrar los valores.</li>
-<li><strong>Variable de entorno</strong> — un valor con nombre (como <code>PONTE_DADOS</code>) que un programa lee al iniciarse. Sirve para cambiar la configuración sin modificar el código.</li>
+<li><strong>ExportaciÃ³n</strong> â€” el archivo que el sistema genera para que saques los datos de Ã©l (CSV, hoja de cÃ¡lculo).</li>
+<li><strong>Encabezado</strong> â€” la primera lÃ­nea del CSV, con el nombre de cada columna. El puente usa esos nombres para encontrar los valores.</li>
+<li><strong>Variable de entorno</strong> â€” un valor con nombre (como <code>PONTE_DADOS</code>) que un programa lee al iniciarse. Sirve para cambiar la configuraciÃ³n sin modificar el cÃ³digo.</li>
 </ul>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Recorrido de los datos de izquierda a derecha. El sistema sin API genera una exportación CSV, que se guarda en una carpeta. El ponte-modelo, resaltado, lee la carpeta y ofrece herramientas al agente. Abajo, un aviso: el puente solo lee, nunca escribe en el sistema." class="w-full h-auto" role="img" viewbox="0 0 800 240">
+<svg aria-label="Recorrido de los datos de izquierda a derecha. El sistema sin API genera una exportaciÃ³n CSV, que se guarda en una carpeta. El ponte-modelo, resaltado, lee la carpeta y ofrece herramientas al agente. Abajo, un aviso: el puente solo lee, nunca escribe en el sistema." class="w-full h-auto" role="img" viewbox="0 0 800 240">
 <defs>
 <pattern height="32" id="m23-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#60a5fa" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m23-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -300,15 +300,15 @@
 </defs>
 <rect fill="url(#m23-grid)" height="240" width="800" x="0" y="0"></rect>
 <rect fill="#1f2937" height="70" rx="14" stroke="#6b7280" stroke-width="2" width="150" x="20" y="70"></rect>
-<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="95" y="100">🏢 ERP / agenda</text>
+<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="95" y="100">ðŸ¢ ERP / agenda</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="95" y="120">sin API</text>
 <line marker-end="url(#m23-arrow)" stroke="#38bdf8" stroke-width="2" x1="172" x2="222" y1="105" y2="105"></line>
 <rect class="wf-a" fill="#0b1f2e" height="70" rx="14" stroke="#38bdf8" stroke-width="2" width="140" x="226" y="70"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="296" y="100">📄 exportación</text>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="296" y="100">ðŸ“„ exportaciÃ³n</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="296" y="120">vendas.csv</text>
 <line class="wf-flow" marker-end="url(#m23-arrow)" stroke="#38bdf8" stroke-width="2" x1="368" x2="418" y1="105" y2="105"></line>
 <rect fill="#0b1f2e" height="70" rx="14" stroke="#38bdf8" stroke-width="2" width="110" x="422" y="70"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="477" y="100">📁 carpeta</text>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="477" y="100">ðŸ“ carpeta</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="477" y="120">PONTE_DADOS</text>
 <line class="wf-flow" marker-end="url(#m23-arrow)" stroke="#38bdf8" stroke-width="2" x1="534" x2="584" y1="105" y2="105"></line>
 <g filter="url(#m23-glow)"><rect fill="#0f1b33" height="90" rx="14" stroke="#60a5fa" stroke-width="2" width="190" x="588" y="60"></rect></g>
@@ -319,54 +319,54 @@
 <text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="205">ninguna flecha vuelve al sistema: el puente solo lee</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Cómo leer el diagrama:</strong> las flechas azules siempre van de izquierda a derecha. El sistema genera el archivo, el archivo cae en una carpeta y el puente (caja resaltada) lee esa carpeta. Nada vuelve al ERP: eso es lo que mantiene bajo el riesgo.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> las flechas azules siempre van de izquierda a derecha. El sistema genera el archivo, el archivo cae en una carpeta y el puente (caja resaltada) lee esa carpeta. Nada vuelve al ERP: eso es lo que mantiene bajo el riesgo.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-blue-500/30">
-<h3 class="font-semibold text-blue-400 mb-3">✓ Exportación que el puente puede leer fácilmente</h3>
+<h3 class="font-semibold text-blue-400 mb-3">âœ“ ExportaciÃ³n que el puente puede leer fÃ¡cilmente</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✓ Primera fila con el nombre de las columnas</li>
-<li>✓ Columnas separadas por comas, como en los ejemplos del kit</li>
-<li>✓ Siempre se guarda en la misma carpeta, con el mismo nombre</li>
-<li>✓ Números con punto decimal (<code>18.50</code>)</li>
+<li>âœ“ Primera fila con el nombre de las columnas</li>
+<li>âœ“ Columnas separadas por comas, como en los ejemplos del kit</li>
+<li>âœ“ Siempre se guarda en la misma carpeta, con el mismo nombre</li>
+<li>âœ“ NÃºmeros con punto decimal (<code>18.50</code>)</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">✗ Exportación que requiere ajustes</h3>
+<h3 class="font-semibold text-red-400 mb-3">âœ— ExportaciÃ³n que requiere ajustes</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✗ Separada por punto y coma (común en las hojas de cálculo brasileñas)</li>
-<li>✗ Valores con coma dentro de un campo</li>
-<li>✗ Filas de título o total antes del encabezado</li>
-<li>✗ Nombre del archivo que cambia todos los días</li>
+<li>âœ— Separada por punto y coma (comÃºn en las hojas de cÃ¡lculo brasileÃ±as)</li>
+<li>âœ— Valores con coma dentro de un campo</li>
+<li>âœ— Filas de tÃ­tulo o total antes del encabezado</li>
+<li>âœ— Nombre del archivo que cambia todos los dÃ­as</li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Por qué importa la columna de la derecha</h3>
-<p class="text-neutral-300 text-sm">El puente de ejemplo separa las columnas dividiendo cada línea por las comas. Si tu archivo usa punto y coma o contiene una coma dentro de un nombre, la lectura queda desordenada. No es un defecto: es un modelo sencillo. En el tema 3 le pides al agente que lo ajuste.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Por quÃ© importa la columna de la derecha</h3>
+<p class="text-neutral-300 text-sm">El puente de ejemplo separa las columnas dividiendo cada lÃ­nea por las comas. Si tu archivo usa punto y coma o contiene una coma dentro de un nombre, la lectura queda desordenada. No es un defecto: es un modelo sencillo. En el tema 3 le pides al agente que lo ajuste.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📤</div><div class="text-sm font-semibold text-blue-400">Exportación</div><p class="text-xs text-neutral-400 mt-1">el archivo que sale del sistema</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🏷️</div><div class="text-sm font-semibold text-blue-400">Encabezado</div><p class="text-xs text-neutral-400 mt-1">nombres de las columnas</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📁</div><div class="text-sm font-semibold text-blue-400">Carpeta fija</div><p class="text-xs text-neutral-400 mt-1">el mismo lugar, el mismo nombre</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">➡️</div><div class="text-sm font-semibold text-blue-400">Sentido único</div><p class="text-xs text-neutral-400 mt-1">del sistema al agente</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“¤</div><div class="text-sm font-semibold text-blue-400">ExportaciÃ³n</div><p class="text-xs text-neutral-400 mt-1">el archivo que sale del sistema</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ·ï¸</div><div class="text-sm font-semibold text-blue-400">Encabezado</div><p class="text-xs text-neutral-400 mt-1">nombres de las columnas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-blue-400">Carpeta fija</div><p class="text-xs text-neutral-400 mt-1">el mismo lugar, el mismo nombre</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âž¡ï¸</div><div class="text-sm font-semibold text-blue-400">Sentido Ãºnico</div><p class="text-xs text-neutral-400 mt-1">del sistema al agente</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold flex-1">Apunta la conexión a tus archivos</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Apunta la conexiÃ³n a tus archivos</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t2-p1">El puente no tiene fijada de antemano la ruta de los archivos. Al principio del <code>server.mjs</code> ella pregunta: ¿existe <code>PONTE_DADOS</code>? Si existe, lo lee de ahí. Si no, usa la carpeta <code>runtime/exemplos/</code>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t2-p2">Esta es la línea real del archivo del kit:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p1">El puente no tiene fijada de antemano la ruta de los archivos. Al principio del <code>server.mjs</code> ella pregunta: Â¿existe <code>PONTE_DADOS</code>? Si existe, lo lee de ahÃ­. Si no, usa la carpeta <code>runtime/exemplos/</code>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p2">Esta es la lÃ­nea real del archivo del kit:</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">📄 runtime/pontes/mcp-modelo/server.mjs (fragmento real)</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸ“„ runtime/pontes/mcp-modelo/server.mjs (fragmento real)</span></div>
 <div class="p-5">
 <pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">const pastaExemplos = process.env.PONTE_DADOS || join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'exemplos');
 
@@ -376,13 +376,13 @@ function lerCsv(nome) {
   return linhas.map(l =&gt; Object.fromEntries(l.split(',').map((v, i) =&gt; [campos[i], v])));
 }</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Qué revisar:</strong> o <code>||</code> quiere decir "si no". Y la función <code>lerCsv</code> combina la carpeta con el <strong>nombre</strong> del archivo (<code>agenda.csv</code>, <code>erp-vendas.csv</code>). O tu exportación tiene ese nombre, o cambias el nombre en el código (tema 3).</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">QuÃ© revisar:</strong> o <code>||</code> quiere decir "si no". Y la funciÃ³n <code>lerCsv</code> combina la carpeta con el <strong>nombre</strong> del archivo (<code>agenda.csv</code>, <code>erp-vendas.csv</code>). O tu exportaciÃ³n tiene ese nombre, o cambias el nombre en el cÃ³digo (tema 3).</div>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t2-p3">La receta R3 indica que pongas la variable en el <code>.mcp.json</code>, en el campo <code>env</code>. Así, cada vez que Claude Code activa el puente, este ya se inicia mirando tu carpeta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p3">La receta R3 indica que pongas la variable en el <code>.mcp.json</code>, en el campo <code>env</code>. AsÃ­, cada vez que Claude Code activa el puente, este ya se inicia mirando tu carpeta.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">🎯 Objetivo: que el puente lea la carpeta de exportación, no los ejemplos</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸŽ¯ Objetivo: que el puente lea la carpeta de exportaciÃ³n, no los ejemplos</span></div>
 <div class="p-5">
-<p class="text-sm text-neutral-400 mb-3">Edita el <code>.mcp.json</code> de la raíz del kit. Hoy solo tiene <code>command</code> e <code>args</code>; agrega el campo <code>env</code> con la ruta de tu carpeta:</p>
+<p class="text-sm text-neutral-400 mb-3">Edita el <code>.mcp.json</code> de la raÃ­z del kit. Hoy solo tiene <code>command</code> e <code>args</code>; agrega el campo <code>env</code> con la ruta de tu carpeta:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">{
   "mcpServers": {
     "ponte-modelo": {
@@ -394,48 +394,48 @@ function lerCsv(nome) {
 }</pre>
 <p class="text-sm text-neutral-400 mt-4 mb-3">Cierra el <code>claude</code>, vuelve a abrirlo en la carpeta del kit y comprueba si el puente sigue conectado:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude mcp list</pre>
-<p class="text-xs text-neutral-500 mt-4 mb-2">Salida real (05/10/2026, Linux), línea del puente:</p>
-<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">ponte-modelo: node runtime/pontes/mcp-modelo/server.mjs - ✔ Connected</pre>
+<p class="text-xs text-neutral-500 mt-4 mb-2">Salida real (05/10/2026, Linux), lÃ­nea del puente:</p>
+<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">ponte-modelo: node runtime/pontes/mcp-modelo/server.mjs - âœ” Connected</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Cómo verificar:</strong> la línea termina en <code>✔ Connected</code>. Cambia <code>/caminho/da/exportacao</code> por la ruta completa de tu carpeta, entre comillas y sin barra al final.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">CÃ³mo verificar:</strong> la lÃ­nea termina en <code>âœ” Connected</code>. Cambia <code>/caminho/da/exportacao</code> por la ruta completa de tu carpeta, entre comillas y sin barra al final.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-blue-400"><tr><th class="px-4 py-3 font-semibold">Situación</th><th class="px-4 py-3 font-semibold">De dónde lee el puente</th></tr></thead>
+<thead class="bg-dark-700/60 text-blue-400"><tr><th class="px-4 py-3 font-semibold">SituaciÃ³n</th><th class="px-4 py-3 font-semibold">De dÃ³nde lee el puente</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Sin <code>PONTE_DADOS</code></td><td class="px-4 py-3 text-neutral-300"><code>runtime/exemplos/</code> (Clara y Sônia inventadas)</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Con <code>PONTE_DADOS</code> en el <code>env</code> del <code>.mcp.json</code></td><td class="px-4 py-3 text-neutral-300">la carpeta que escribiste ahí</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">En ejecución <code>--selftest</code> directamente en la terminal</td><td class="px-4 py-3 text-neutral-300">los ejemplos (el <code>.mcp.json</code> solo aplica cuando el agente activa el puente)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Sin <code>PONTE_DADOS</code></td><td class="px-4 py-3 text-neutral-300"><code>runtime/exemplos/</code> (Clara y SÃ´nia inventadas)</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Con <code>PONTE_DADOS</code> en el <code>env</code> del <code>.mcp.json</code></td><td class="px-4 py-3 text-neutral-300">la carpeta que escribiste ahÃ­</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">En ejecuciÃ³n <code>--selftest</code> directamente en la terminal</td><td class="px-4 py-3 text-neutral-300">los ejemplos (el <code>.mcp.json</code> solo aplica cuando el agente activa el puente)</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Qué revisar en la tabla:</strong> la última línea evita confusiones. El <code>--selftest</code> sigue probando el modelo con los ejemplos; quien lee tu carpeta es el puente conectado por el agente.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuÃ© revisar en la tabla:</strong> la Ãºltima lÃ­nea evita confusiones. El <code>--selftest</code> sigue probando el modelo con los ejemplos; quien lee tu carpeta es el puente conectado por el agente.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> No renombres el puente por ahora</h3>
-<p class="text-neutral-300 text-sm">O <code>.claude/settings.json</code> del kit habilita el puente por nombre, en <code>"enabledMcpjsonServers": ["ponte-modelo"]</code>. Si cambias el nombre en <code>.mcp.json</code>, cámbialo allí también, o Claude Code volverá a pedir aprobación.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> No renombres el puente por ahora</h3>
+<p class="text-neutral-300 text-sm">O <code>.claude/settings.json</code> del kit habilita el puente por nombre, en <code>"enabledMcpjsonServers": ["ponte-modelo"]</code>. Si cambias el nombre en <code>.mcp.json</code>, cÃ¡mbialo allÃ­ tambiÃ©n, o Claude Code volverÃ¡ a pedir aprobaciÃ³n.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔀</div><div class="text-sm font-semibold text-blue-400">PONTE_DADOS</div><p class="text-xs text-neutral-400 mt-1">cambia la carpeta leída</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧾</div><div class="text-sm font-semibold text-blue-400">.mcp.json</div><p class="text-xs text-neutral-400 mt-1">campo env</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📛</div><div class="text-sm font-semibold text-blue-400">Nombre del archivo</div><p class="text-xs text-neutral-400 mt-1">fijo dentro del código</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✔</div><div class="text-sm font-semibold text-blue-400">Connected</div><p class="text-xs text-neutral-400 mt-1">claude mcp list</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”€</div><div class="text-sm font-semibold text-blue-400">PONTE_DADOS</div><p class="text-xs text-neutral-400 mt-1">cambia la carpeta leÃ­da</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§¾</div><div class="text-sm font-semibold text-blue-400">.mcp.json</div><p class="text-xs text-neutral-400 mt-1">campo env</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“›</div><div class="text-sm font-semibold text-blue-400">Nombre del archivo</div><p class="text-xs text-neutral-400 mt-1">fijo dentro del cÃ³digo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ”</div><div class="text-sm font-semibold text-blue-400">Connected</div><p class="text-xs text-neutral-400 mt-1">claude mcp list</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold flex-1">Cambia las columnas con ayuda del agente</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t3-p1">Cada herramienta del puente tiene una función <code>run()</code>: ahí se hacen los cálculos. Y ahí están los nombres de las columnas del CSV de ejemplo. Este es el <code>run()</code> real de la herramienta <code>resumo_vendas</code>:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">Cada herramienta del puente tiene una funciÃ³n <code>run()</code>: ahÃ­ se hacen los cÃ¡lculos. Y ahÃ­ estÃ¡n los nombres de las columnas del CSV de ejemplo. Este es el <code>run()</code> real de la herramienta <code>resumo_vendas</code>:</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">📄 server.mjs — run() de resumo_vendas (fragmento real)</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸ“„ server.mjs â€” run() de resumo_vendas (fragmento real)</span></div>
 <div class="p-5">
 <pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">run({ agrupar_por = 'cliente' } = {}) {
   const grupos = {};
@@ -449,10 +449,10 @@ function lerCsv(nome) {
   return [...linhas, `TOTAL: R$ ${total.toFixed(2)}`].join('\n');
 },</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Qué revisar:</strong> <code>r.quantidade</code> e <code>r.valor_unitario</code> son nombres de columna del encabezado de ejemplo (<code>data,cliente,produto,quantidade,valor_unitario</code>). Si tu ERP lo llama de otra manera, eso es lo único que cambia.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">QuÃ© revisar:</strong> <code>r.quantidade</code> e <code>r.valor_unitario</code> son nombres de columna del encabezado de ejemplo (<code>data,cliente,produto,quantidade,valor_unitario</code>). Si tu ERP lo llama de otra manera, eso es lo Ãºnico que cambia.</div>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Dos columnas conectadas por flechas. A la izquierda, el encabezado de un ERP cualquiera con las columnas emissao, cliente, item, qtd y preco. A la derecha, los nombres que usa la ejecución de la herramienta: data, cliente, produto, quantidade y valor_unitario. El recuadro de la ejecución, destacado, muestra que basta con cambiar los nombres para que el cálculo siga siendo el mismo." class="w-full h-auto" role="img" viewbox="0 0 800 250">
+<svg aria-label="Dos columnas conectadas por flechas. A la izquierda, el encabezado de un ERP cualquiera con las columnas emissao, cliente, item, qtd y preco. A la derecha, los nombres que usa la ejecuciÃ³n de la herramienta: data, cliente, produto, quantidade y valor_unitario. El recuadro de la ejecuciÃ³n, destacado, muestra que basta con cambiar los nombres para que el cÃ¡lculo siga siendo el mismo." class="w-full h-auto" role="img" viewbox="0 0 800 250">
 <defs>
 <pattern height="32" id="m23b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#60a5fa" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m23b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -462,7 +462,7 @@ function lerCsv(nome) {
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="140" y="26">encabezado de tu ERP (ejemplo)</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="560" y="26">lo que usa run() hoy</text>
 <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-<rect fill="#1f2937" height="30" rx="8" stroke="#6b7280" stroke-width="1.5" width="160" x="60" y="40"></rect><text fill="#e5e7eb" x="140" y="60">emisión</text>
+<rect fill="#1f2937" height="30" rx="8" stroke="#6b7280" stroke-width="1.5" width="160" x="60" y="40"></rect><text fill="#e5e7eb" x="140" y="60">emisiÃ³n</text>
 <rect fill="#1f2937" height="30" rx="8" stroke="#6b7280" stroke-width="1.5" width="160" x="60" y="80"></rect><text fill="#e5e7eb" x="140" y="100">cliente</text>
 <rect fill="#1f2937" height="30" rx="8" stroke="#6b7280" stroke-width="1.5" width="160" x="60" y="120"></rect><text fill="#e5e7eb" x="140" y="140">elemento</text>
 <rect fill="#0b1f2e" height="30" rx="8" stroke="#38bdf8" stroke-width="1.8" width="160" x="60" y="160"></rect><text fill="#bae6fd" x="140" y="180">cant.</text>
@@ -482,188 +482,188 @@ function lerCsv(nome) {
 </g>
 <g filter="url(#m23b-glow)"><rect fill="#0f1b33" height="90" rx="14" stroke="#60a5fa" stroke-width="2" width="125" x="660" y="150"></rect></g>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="722" y="182">run()</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="722" y="202">cant. × precio</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="722" y="202">cant. Ã— precio</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="722" y="220">cuenta igual</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Cómo leer el diagrama:</strong> a la izquierda, un encabezado inventado de cualquier ERP; a la derecha, los nombres que espera el código. Las dos flechas iluminadas son las que se tienen en cuenta. Cambiar el nombre en el código es conectar la flecha correcta: la regla (cantidad por precio) no cambia.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p2">No tienes que editar el código a mano. Pídele al agente, con un límite por escrito: cambiar nombres solo dentro del <code>run()</code>, sin crear una herramienta que escriba.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> a la izquierda, un encabezado inventado de cualquier ERP; a la derecha, los nombres que espera el cÃ³digo. Las dos flechas iluminadas son las que se tienen en cuenta. Cambiar el nombre en el cÃ³digo es conectar la flecha correcta: la regla (cantidad por precio) no cambia.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p2">No tienes que editar el cÃ³digo a mano. PÃ­dele al agente, con un lÃ­mite por escrito: cambiar nombres solo dentro del <code>run()</code>, sin crear una herramienta que escriba.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">🎯 Objetivo: que la herramienta resumo_vendas lea las columnas de tu archivo</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸŽ¯ Objetivo: que la herramienta resumo_vendas lea las columnas de tu archivo</span></div>
 <div class="p-5">
-<p class="text-sm text-neutral-400 mb-3">Abre <code>claude</code> en la carpeta del kit y pega (cambia lo que está entre &lt; &gt;):</p>
+<p class="text-sm text-neutral-400 mb-3">Abre <code>claude</code> en la carpeta del kit y pega (cambia lo que estÃ¡ entre &lt; &gt;):</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Leia runtime/pontes/mcp-modelo/server.mjs e a primeira linha do meu arquivo &lt;/caminho/da/exportacao/vendas.csv&gt;.
-Na ferramenta resumo_vendas, troque só os nomes de colunas usados em run() e o nome do arquivo em lerCsv pelos do meu arquivo.
-Se o meu arquivo usar ponto e vírgula, ajuste a separação em lerCsv.
-Não crie ferramenta que escreve e não mexa em listar_horarios_livres.
+Na ferramenta resumo_vendas, troque sÃ³ os nomes de colunas usados em run() e o nome do arquivo em lerCsv pelos do meu arquivo.
+Se o meu arquivo usar ponto e vÃ­rgula, ajuste a separaÃ§Ã£o em lerCsv.
+NÃ£o crie ferramenta que escreve e nÃ£o mexa em listar_horarios_livres.
 Antes de salvar, me mostre o antes e o depois de cada linha alterada.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Cómo verificar:</strong> el agente muestra solo líneas de <code>run()</code> y de <code>lerCsv</code> cambiando. Si aparece una herramienta nueva o alguna escritura en un archivo, recházalo y vuelve a pedirlo.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">CÃ³mo verificar:</strong> el agente muestra solo lÃ­neas de <code>run()</code> y de <code>lerCsv</code> cambiando. Si aparece una herramienta nueva o alguna escritura en un archivo, rechÃ¡zalo y vuelve a pedirlo.</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Guarda la prueba anterior antes de hacer cambios</h3>
-<p class="text-neutral-300 text-sm">Ejecuta el <code>--selftest</code> una vez antes del cambio y anota el <code>TOTAL: R$ 856.00</code>. Después del cambio, el selftest sigue leyendo los ejemplos, que tienen los nombres antiguos, así que su total deja de ser válido. La prueba pasa a ser el cálculo manual con tus datos (tema 5).</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Guarda la prueba anterior antes de hacer cambios</h3>
+<p class="text-neutral-300 text-sm">Ejecuta el <code>--selftest</code> una vez antes del cambio y anota el <code>TOTAL: R$ 856.00</code>. DespuÃ©s del cambio, el selftest sigue leyendo los ejemplos, que tienen los nombres antiguos, asÃ­ que su total deja de ser vÃ¡lido. La prueba pasa a ser el cÃ¡lculo manual con tus datos (tema 5).</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">⚙️</div><div class="text-sm font-semibold text-blue-400">run()</div><p class="text-xs text-neutral-400 mt-1">dónde se realiza el cálculo de la cuenta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔤</div><div class="text-sm font-semibold text-blue-400">Nombre de la columna</div><p class="text-xs text-neutral-400 mt-1">lo que cambias</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📏</div><div class="text-sm font-semibold text-blue-400">La regla</div><p class="text-xs text-neutral-400 mt-1">lo que permanece igual</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👀</div><div class="text-sm font-semibold text-blue-400">Antes y después</div><p class="text-xs text-neutral-400 mt-1">tú verificas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âš™ï¸</div><div class="text-sm font-semibold text-blue-400">run()</div><p class="text-xs text-neutral-400 mt-1">dÃ³nde se realiza el cÃ¡lculo de la cuenta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”¤</div><div class="text-sm font-semibold text-blue-400">Nombre de la columna</div><p class="text-xs text-neutral-400 mt-1">lo que cambias</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-blue-400">La regla</div><p class="text-xs text-neutral-400 mt-1">lo que permanece igual</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘€</div><div class="text-sm font-semibold text-blue-400">Antes y despuÃ©s</div><p class="text-xs text-neutral-400 mt-1">tÃº verificas</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold flex-1">Mantén el puente en modo de solo lectura</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">MantÃ©n el puente en modo de solo lectura</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t4-p1">El propio <code>server.mjs</code> incluye la regla en un comentario: <em>"POLITICA: las dos tools solo LEEN (N4). Una tool que escribe necesita otro nivel y confirmación."</em></p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t4-p2">Leer es N4: el agente lo hace por su cuenta, sin avisar, porque nada cambia en el mundo. La tentación aparece enseguida. Clara querrá que el agente <strong>marca</strong> consulta, no solo enumeres horarios. Eso ya es escribir, y la receta R3 es clara: una herramienta que escribe sube a «modificar» en la <code>POLITICA.md</code>, N2, lo pide antes.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p1">El propio <code>server.mjs</code> incluye la regla en un comentario: <em>"POLITICA: las dos tools solo LEEN (N4). Una tool que escribe necesita otro nivel y confirmaciÃ³n."</em></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p2">Leer es N4: el agente lo hace por su cuenta, sin avisar, porque nada cambia en el mundo. La tentaciÃ³n aparece enseguida. Clara querrÃ¡ que el agente <strong>marca</strong> consulta, no solo enumeres horarios. Eso ya es escribir, y la receta R3 es clara: una herramienta que escribe sube a Â«modificarÂ» en la <code>POLITICA.md</code>, N2, lo pide antes.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-blue-500/30">
-<h3 class="font-semibold text-blue-400 mb-3">✓ Herramienta de lectura (N4)</h3>
+<h3 class="font-semibold text-blue-400 mb-3">âœ“ Herramienta de lectura (N4)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✓ <code>listar_horarios_livres</code>: muestra qué está disponible</li>
-<li>✓ <code>resumo_vendas</code>: suma y agrupa</li>
-<li>✓ Equivocarse aquí cuesta una respuesta incorrecta, no un dato dañado</li>
-<li>✓ El agente usa sin pedir permiso</li>
+<li>âœ“ <code>listar_horarios_livres</code>: muestra quÃ© estÃ¡ disponible</li>
+<li>âœ“ <code>resumo_vendas</code>: suma y agrupa</li>
+<li>âœ“ Equivocarse aquÃ­ cuesta una respuesta incorrecta, no un dato daÃ±ado</li>
+<li>âœ“ El agente usa sin pedir permiso</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">✗ Herramienta que escribe (sube a N2)</h3>
+<h3 class="font-semibold text-red-400 mb-3">âœ— Herramienta que escribe (sube a N2)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>✗ Agendar un horario para el paciente</li>
-<li>✗ Registrar o corregir una venta en el archivo del ERP</li>
-<li>✗ Equivocarse aquí daña los datos que usan otras personas</li>
-<li>✗ Solo con pedido y «sí» cada vez</li>
+<li>âœ— Agendar un horario para el paciente</li>
+<li>âœ— Registrar o corregir una venta en el archivo del ERP</li>
+<li>âœ— Equivocarse aquÃ­ daÃ±a los datos que usan otras personas</li>
+<li>âœ— Solo con pedido y Â«sÃ­Â» cada vez</li>
 </ul>
 </div>
 </div>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Empieza solo leyendo</h4><p class="text-neutral-300 text-sm">Usa el puente durante algunas semanas solo para consultar. Aprenderás dónde falla sin correr riesgos.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Empieza solo leyendo</h4><p class="text-neutral-300 text-sm">Usa el puente durante algunas semanas solo para consultar. AprenderÃ¡s dÃ³nde falla sin correr riesgos.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Si necesitas escribir, cambia primero el nivel</h4><p class="text-neutral-300 text-sm">Antes del código, la fila en <code>CAPACIDADES.md</code> pasa a decir «cambiar (N2)», como en el ejemplo de la agenda que viene en el archivo.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Si necesitas escribir, cambia primero el nivel</h4><p class="text-neutral-300 text-sm">Antes del cÃ³digo, la fila en <code>CAPACIDADES.md</code> pasa a decir Â«cambiar (N2)Â», como en el ejemplo de la agenda que viene en el archivo.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Herramienta de escritura separada</h4><p class="text-neutral-300 text-sm">Nunca conviertas una herramienta de lectura en una que «lee y escribe». Una nueva, con un nombre que indique lo que hace, deja claro cuándo el agente va a pedirla.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Herramienta de escritura separada</h4><p class="text-neutral-300 text-sm">Nunca conviertas una herramienta de lectura en una que Â«lee y escribeÂ». Una nueva, con un nombre que indique lo que hace, deja claro cuÃ¡ndo el agente va a pedirla.</p></div>
 </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> Lee lo que el agente escribió en el puente</h3>
-<p class="text-neutral-300 text-sm">Cuando el agente modifica el <code>server.mjs</code>, modifica el programa que se ejecutará cada vez que pidas algo. Busca en el antes y el después palabras como <code>writeFileSync</code> o <code>appendFileSync</code>: escriben en un archivo. En un puente de solo lectura, solo <code>readFileSync</code> debe aparecer.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Lee lo que el agente escribiÃ³ en el puente</h3>
+<p class="text-neutral-300 text-sm">Cuando el agente modifica el <code>server.mjs</code>, modifica el programa que se ejecutarÃ¡ cada vez que pidas algo. Busca en el antes y el despuÃ©s palabras como <code>writeFileSync</code> o <code>appendFileSync</code>: escriben en un archivo. En un puente de solo lectura, solo <code>readFileSync</code> debe aparecer.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👁️</div><div class="text-sm font-semibold text-blue-400">Leer = N4</div><p class="text-xs text-neutral-400 mt-1">solo, sin aviso</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✍️</div><div class="text-sm font-semibold text-blue-400">Escribir = N2</div><p class="text-xs text-neutral-400 mt-1">pide cada vez</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧩</div><div class="text-sm font-semibold text-blue-400">Herramienta separada</div><p class="text-xs text-neutral-400 mt-1">un nombre, una acción</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔍</div><div class="text-sm font-semibold text-blue-400">readFileSync</div><p class="text-xs text-neutral-400 mt-1">el único que lee sin escribir</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘ï¸</div><div class="text-sm font-semibold text-blue-400">Leer = N4</div><p class="text-xs text-neutral-400 mt-1">solo, sin aviso</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœï¸</div><div class="text-sm font-semibold text-blue-400">Escribir = N2</div><p class="text-xs text-neutral-400 mt-1">pide cada vez</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§©</div><div class="text-sm font-semibold text-blue-400">Herramienta separada</div><p class="text-xs text-neutral-400 mt-1">un nombre, una acciÃ³n</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”</div><div class="text-sm font-semibold text-blue-400">readFileSync</div><p class="text-xs text-neutral-400 mt-1">el Ãºnico que lee sin escribir</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold flex-1">Verifica el resumen de Sônia en persona</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Verifica el resumen de SÃ´nia en persona</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t5-p1">Un puente nuevo solo sirve después de que tú mismo hayas hecho una cuenta. No porque el código se equivoque mucho, sino porque cambiar el nombre de una columna por error no genera un error: da un número equivocado que parece correcto.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t5-p2">Practica con los datos de Sônia, que ya conoces. Ejecuta el selftest y vuelve a calcular el total con una calculadora.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">Un puente nuevo solo sirve despuÃ©s de que tÃº mismo hayas hecho una cuenta. No porque el cÃ³digo se equivoque mucho, sino porque cambiar el nombre de una columna por error no genera un error: da un nÃºmero equivocado que parece correcto.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p2">Practica con los datos de SÃ´nia, que ya conoces. Ejecuta el selftest y vuelve a calcular el total con una calculadora.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">🎯 Objetivo: ver el total que calcula el puente</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸŽ¯ Objetivo: ver el total que calcula el puente</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">En la terminal, dentro de la carpeta del kit:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">node runtime/pontes/mcp-modelo/server.mjs --selftest</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Salida real (05/10/2026, Linux):</p>
 <pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">tools: 2 (listar_horarios_livres, resumo_vendas)
-2026-10-06 09:00 · Dra. Ana
-2026-10-06 10:00 · Dra. Ana
-2026-10-06 15:00 · Dr. Bruno
+2026-10-06 09:00 Â· Dra. Ana
+2026-10-06 10:00 Â· Dra. Ana
+2026-10-06 15:00 Â· Dr. Bruno
 TOTAL: R$ 856.00</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Cómo verificar:</strong> la última línea es <code>TOTAL: R$ 856.00</code>. Ahora cierra la terminal y haz el cálculo de la tabla de abajo.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">CÃ³mo verificar:</strong> la Ãºltima lÃ­nea es <code>TOTAL: R$ 856.00</code>. Ahora cierra la terminal y haz el cÃ¡lculo de la tabla de abajo.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-blue-400"><tr><th class="px-4 py-3 font-semibold">Línea de erp-vendas.csv</th><th class="px-4 py-3 font-semibold">Cuenta</th><th class="px-4 py-3 font-semibold">Valor</th></tr></thead>
+<thead class="bg-dark-700/60 text-blue-400"><tr><th class="px-4 py-3 font-semibold">LÃ­nea de erp-vendas.csv</th><th class="px-4 py-3 font-semibold">Cuenta</th><th class="px-4 py-3 font-semibold">Valor</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">01/10 · Mercado Sol · Café 500g</td><td class="px-4 py-3 text-neutral-300">10 × 18,50</td><td class="px-4 py-3 text-neutral-300">185,00</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">01/10 · Padaria Lua · Azúcar 1kg</td><td class="px-4 py-3 text-neutral-300">25 × 5,20</td><td class="px-4 py-3 text-neutral-300">130,00</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">02/10 · Mercado Sol · Azúcar 1kg</td><td class="px-4 py-3 text-neutral-300">40 × 5,20</td><td class="px-4 py-3 text-neutral-300">208,00</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">03/10 · Empório Mar · Café 500g</td><td class="px-4 py-3 text-neutral-300">6 × 18,50</td><td class="px-4 py-3 text-neutral-300">111,00</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">03/10 · Padaria Lua · Café 500g</td><td class="px-4 py-3 text-neutral-300">12 × 18,50</td><td class="px-4 py-3 text-neutral-300">222,00</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">01/10 Â· Mercado Sol Â· CafÃ© 500g</td><td class="px-4 py-3 text-neutral-300">10 Ã— 18,50</td><td class="px-4 py-3 text-neutral-300">185,00</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">01/10 Â· Padaria Lua Â· AzÃºcar 1kg</td><td class="px-4 py-3 text-neutral-300">25 Ã— 5,20</td><td class="px-4 py-3 text-neutral-300">130,00</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">02/10 Â· Mercado Sol Â· AzÃºcar 1kg</td><td class="px-4 py-3 text-neutral-300">40 Ã— 5,20</td><td class="px-4 py-3 text-neutral-300">208,00</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">03/10 Â· EmpÃ³rio Mar Â· CafÃ© 500g</td><td class="px-4 py-3 text-neutral-300">6 Ã— 18,50</td><td class="px-4 py-3 text-neutral-300">111,00</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">03/10 Â· Padaria Lua Â· CafÃ© 500g</td><td class="px-4 py-3 text-neutral-300">12 Ã— 18,50</td><td class="px-4 py-3 text-neutral-300">222,00</td></tr>
 <tr class="bg-dark-700/40"><td class="px-4 py-3 text-blue-400 font-semibold">Total</td><td class="px-4 py-3 text-neutral-300">185 + 130 + 208 + 111 + 222</td><td class="px-4 py-3 text-blue-400 font-semibold">856,00</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Qué revisar en la tabla:</strong> por cliente, la misma cuenta da Mercado Sol 393,00 (185 + 208), Padaria Lua 352,00 (130 + 222) y Empório Mar 111,00. Al sumar los tres, 856,00 de nuevo. Cuando el puente lea los datos reales, haz lo mismo con tres o cuatro filas que puedas sumar.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuÃ© revisar en la tabla:</strong> por cliente, la misma cuenta da Mercado Sol 393,00 (185 + 208), Padaria Lua 352,00 (130 + 222) y EmpÃ³rio Mar 111,00. Al sumar los tres, 856,00 de nuevo. Cuando el puente lea los datos reales, haz lo mismo con tres o cuatro filas que puedas sumar.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">🎯 Objetivo: comparar la respuesta del agente con tu cuenta</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸŽ¯ Objetivo: comparar la respuesta del agente con tu cuenta</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abre <code>claude</code> en la carpeta del kit y pega:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use a tool resumo_vendas da ponte-modelo agrupando por cliente. Mostre a resposta da ferramenta sem arredondar e sem comentar.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Cómo verificar:</strong> cada cliente coincide con su cuenta y la última línea muestra el total. Si un valor no coincide, la primera sospecha es que se haya cambiado por error el nombre de una columna.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">CÃ³mo verificar:</strong> cada cliente coincide con su cuenta y la Ãºltima lÃ­nea muestra el total. Si un valor no coincide, la primera sospecha es que se haya cambiado por error el nombre de una columna.</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> El cálculo a mano se convierte en tu prueba</h3>
-<p class="text-neutral-300 text-sm">Anota: "archivo de tal día, cliente X, valor Y". Eso es una prueba en el formato del kit, <strong>comando → salida esperada</strong>. En el módulo 3.4 entra en el goal y pasa a comprobarse automáticamente.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> El cÃ¡lculo a mano se convierte en tu prueba</h3>
+<p class="text-neutral-300 text-sm">Anota: "archivo de tal dÃ­a, cliente X, valor Y". Eso es una prueba en el formato del kit, <strong>comando â†’ salida esperada</strong>. En el mÃ³dulo 3.4 entra en el goal y pasa a comprobarse automÃ¡ticamente.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧮</div><div class="text-sm font-semibold text-blue-400">Calculadora</div><p class="text-xs text-neutral-400 mt-1">bastan tres líneas</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎯</div><div class="text-sm font-semibold text-blue-400">R$ 856,00</div><p class="text-xs text-neutral-400 mt-1">el total de Sônia</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔤</div><div class="text-sm font-semibold text-blue-400">Columna intercambiada</div><p class="text-xs text-neutral-400 mt-1">número incorrecto sin error</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✅</div><div class="text-sm font-semibold text-blue-400">Evidencia</div><p class="text-xs text-neutral-400 mt-1">comando → salida</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§®</div><div class="text-sm font-semibold text-blue-400">Calculadora</div><p class="text-xs text-neutral-400 mt-1">bastan tres lÃ­neas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¯</div><div class="text-sm font-semibold text-blue-400">R$ 856,00</div><p class="text-xs text-neutral-400 mt-1">el total de SÃ´nia</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”¤</div><div class="text-sm font-semibold text-blue-400">Columna intercambiada</div><p class="text-xs text-neutral-400 mt-1">nÃºmero incorrecto sin error</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ…</div><div class="text-sm font-semibold text-blue-400">Evidencia</div><p class="text-xs text-neutral-400 mt-1">comando â†’ salida</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-inema-topic="modulo-2-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-3#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold flex-1">Registra el puente en CAPACIDADES.md</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-3-t6-p1">La regla de <code>runtime/CAPACIDADES.md</code> aquí se aplica: <strong class="text-blue-400">el sistema sin línea no lo usa el agente</strong>. El puente solo se agrega al mapa después de tener el cálculo a mano y la fecha de la prueba.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p2">El archivo ya incluye un ejemplo para el caso de Sônia, marcado como pendiente:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">La regla de <code>runtime/CAPACIDADES.md</code> aquÃ­ se aplica: <strong class="text-blue-400">el sistema sin lÃ­nea no lo usa el agente</strong>. El puente solo se agrega al mapa despuÃ©s de tener el cÃ¡lculo a mano y la fecha de la prueba.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p2">El archivo ya incluye un ejemplo para el caso de SÃ´nia, marcado como pendiente:</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">📄 runtime/CAPACIDADES.md — ejemplo para copiar (real)</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸ“„ runtime/CAPACIDADES.md â€” ejemplo para copiar (real)</span></div>
 <div class="p-5">
-<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| ERP sem API                  | Exportação CSV diária   | 6 | ler ~/erp/export/*.csv          | ler (N4)        | pendente |</pre>
-<p class="text-sm text-neutral-400 mt-4 mb-3">Después de verificar la cuenta, la línea de Sônia queda así (sustituye los datos por los de tu prueba):</p>
-<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| ERP da distribuidora | Exportação CSV + ponte MCP | 6 | tool resumo_vendas da ponte-modelo | ler (N4) | &lt;AAAA-MM-DD&gt; ok |</pre>
+<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| ERP sem API                  | ExportaÃ§Ã£o CSV diÃ¡ria   | 6 | ler ~/erp/export/*.csv          | ler (N4)        | pendente |</pre>
+<p class="text-sm text-neutral-400 mt-4 mb-3">DespuÃ©s de verificar la cuenta, la lÃ­nea de SÃ´nia queda asÃ­ (sustituye los datos por los de tu prueba):</p>
+<pre class="font-mono text-xs text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">| ERP da distribuidora | ExportaÃ§Ã£o CSV + ponte MCP | 6 | tool resumo_vendas da ponte-modelo | ler (N4) | &lt;AAAA-MM-DD&gt; ok |</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Qué cambió:</strong> la columna «Cómo lo llama el agente» ahora indica la herramienta, y «Probado en» reemplaza <code>pendente</code> por la fecha con <code>ok</code>.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">QuÃ© cambiÃ³:</strong> la columna Â«CÃ³mo lo llama el agenteÂ» ahora indica la herramienta, y Â«Probado enÂ» reemplaza <code>pendente</code> por la fecha con <code>ok</code>.</div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">🎯 Objetivo: que el agente registre el puente mientras tú lo revisas</span></div>
+<div class="px-5 py-3 bg-blue-900/20 border-b border-blue-500/30"><span class="text-blue-400 font-semibold text-sm">ðŸŽ¯ Objetivo: que el agente registre el puente mientras tÃº lo revisas</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abre <code>claude</code> en la carpeta del kit y pega:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Acrescente uma linha na tabela de runtime/CAPACIDADES.md para a ponte-modelo lendo a minha exportação: via ponte local por MCP, nível 6, política ler (N4), testado em &lt;data de hoje&gt; ok. Não mude as outras linhas. Mostre a linha antes de salvar.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Acrescente uma linha na tabela de runtime/CAPACIDADES.md para a ponte-modelo lendo a minha exportaÃ§Ã£o: via ponte local por MCP, nÃ­vel 6, polÃ­tica ler (N4), testado em &lt;data de hoje&gt; ok. NÃ£o mude as outras linhas. Mostre a linha antes de salvar.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">Cómo verificar:</strong> abre el <code>runtime/CAPACIDADES.md</code> y mira la nueva fila en la tabla principal, con las seis columnas completas.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-blue-400">CÃ³mo verificar:</strong> abre el <code>runtime/CAPACIDADES.md</code> y mira la nueva fila en la tabla principal, con las seis columnas completas.</div>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Cuatro pasos en línea para poner en uso el puente: exportación encontrada, PONTE_DADOS indicada, cuenta verificada manualmente y, destacado, línea en CAPACIDADES.md con fecha. Solo después del cuarto paso el agente usa el puente." class="w-full h-auto" role="img" viewbox="0 0 800 180">
+<svg aria-label="Cuatro pasos en lÃ­nea para poner en uso el puente: exportaciÃ³n encontrada, PONTE_DADOS indicada, cuenta verificada manualmente y, destacado, lÃ­nea en CAPACIDADES.md con fecha. Solo despuÃ©s del cuarto paso el agente usa el puente." class="w-full h-auto" role="img" viewbox="0 0 800 180">
 <defs>
 <pattern height="32" id="m23c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#60a5fa" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m23c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -671,9 +671,9 @@ TOTAL: R$ 856.00</pre>
 </defs>
 <rect fill="url(#m23c-grid)" height="180" width="800" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="20" y="60"></rect><text fill="#bae6fd" x="95" y="86">1 · exportación</text><text fill="#7dd3fc" font-size="11" x="95" y="104">encontrada</text>
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="210" y="60"></rect><text fill="#bae6fd" x="285" y="86">2 · PONTE_DADOS</text><text fill="#7dd3fc" font-size="11" x="285" y="104">señalada</text>
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="400" y="60"></rect><text fill="#bae6fd" x="475" y="86">3 · cuenta</text><text fill="#7dd3fc" font-size="11" x="475" y="104">verificada a mano</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="20" y="60"></rect><text fill="#bae6fd" x="95" y="86">1 Â· exportaciÃ³n</text><text fill="#7dd3fc" font-size="11" x="95" y="104">encontrada</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="210" y="60"></rect><text fill="#bae6fd" x="285" y="86">2 Â· PONTE_DADOS</text><text fill="#7dd3fc" font-size="11" x="285" y="104">seÃ±alada</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="400" y="60"></rect><text fill="#bae6fd" x="475" y="86">3 Â· cuenta</text><text fill="#7dd3fc" font-size="11" x="475" y="104">verificada a mano</text>
 </g>
 <g stroke="#38bdf8" stroke-width="2">
 <line class="wf-flow" marker-end="url(#m23c-arrow)" x1="172" x2="206" y1="90" y2="90"></line>
@@ -681,60 +681,60 @@ TOTAL: R$ 856.00</pre>
 <line class="wf-flow" marker-end="url(#m23c-arrow)" x1="552" x2="586" y1="90" y2="90"></line>
 </g>
 <g filter="url(#m23c-glow)"><rect fill="#0f1b33" height="80" rx="14" stroke="#60a5fa" stroke-width="2" width="190" x="590" y="50"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="685" y="82">4 · CAPACIDADES.md</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="685" y="102">línea con fecha y ok</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="685" y="155">solo a partir de aquí lo usa el agente</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="685" y="82">4 Â· CAPACIDADES.md</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="685" y="102">lÃ­nea con fecha y ok</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="685" y="155">solo a partir de aquÃ­ lo usa el agente</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Cómo leer el diagrama:</strong> los tres primeros pasos son técnicos; el cuarto (resaltado) es el que habilita el uso. Saltarte esa línea en el mapa es dejar que el agente use un sistema que nadie registró.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-inema-check="modulo-2-3#q1">
-<p class="font-medium mb-4">Prueba rápida (opcional): apuntaste el puente a la exportación del ERP y cambiaste las columnas. ¿Qué permite que el agente use el puente en el día a día?</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> los tres primeros pasos son tÃ©cnicos; el cuarto (resaltado) es el que habilita el uso. Saltarte esa lÃ­nea en el mapa es dejar que el agente use un sistema que nadie registrÃ³.</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-2-3#q1">
+<p class="font-medium mb-4">Prueba rÃ¡pida (opcional): apuntaste el puente a la exportaciÃ³n del ERP y cambiaste las columnas. Â¿QuÃ© permite que el agente use el puente en el dÃ­a a dÃ­a?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">O <code>claude mcp list</code> mostrar <code>✔ Connected</code>.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Agregar una herramienta que también escriba en el archivo para ahorrar trabajo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">El cálculo comprobado a mano y la fila en CAPACIDADES.md con la fecha de la prueba.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">O <code>claude mcp list</code> mostrar <code>âœ” Connected</code>.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Agregar una herramienta que tambiÃ©n escriba en el archivo para ahorrar trabajo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">El cÃ¡lculo comprobado a mano y la fila en CAPACIDADES.md con la fecha de la prueba.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🗺️</div><div class="text-sm font-semibold text-blue-400">Mapa</div><p class="text-xs text-neutral-400 mt-1">sin línea, no se usa</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📅</div><div class="text-sm font-semibold text-blue-400">Fecha de la prueba</div><p class="text-xs text-neutral-400 mt-1">pendiente pasa a ok</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧰</div><div class="text-sm font-semibold text-blue-400">Nombre de la tool</div><p class="text-xs text-neutral-400 mt-1">cómo llama el agente</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔒</div><div class="text-sm font-semibold text-blue-400">leer (N4)</div><p class="text-xs text-neutral-400 mt-1">la política de la fila</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ—ºï¸</div><div class="text-sm font-semibold text-blue-400">Mapa</div><p class="text-xs text-neutral-400 mt-1">sin lÃ­nea, no se usa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“…</div><div class="text-sm font-semibold text-blue-400">Fecha de la prueba</div><p class="text-xs text-neutral-400 mt-1">pendiente pasa a ok</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§°</div><div class="text-sm font-semibold text-blue-400">Nombre de la tool</div><p class="text-xs text-neutral-400 mt-1">cÃ³mo llama el agente</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”’</div><div class="text-sm font-semibold text-blue-400">leer (N4)</div><p class="text-xs text-neutral-400 mt-1">la polÃ­tica de la fila</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumen del módulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumen del mÃ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">La exportación es la materia prima</strong><span class="text-neutral-400"> — encabezado, coma, carpeta fija.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">PONTE_DADOS intercambia la carpeta</strong><span class="text-neutral-400"> — en el campo env de .mcp.json.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Cambia los nombres, no la regla</strong><span class="text-neutral-400"> — solo dentro de run(), con el agente mostrando antes y después.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">El puente solo lee</strong><span class="text-neutral-400"> — escribir sube a N2 y se convierte en otra herramienta.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Cuenta a mano y después el mapa</strong><span class="text-neutral-400"> — R$ 856,00 verificado y una línea con fecha.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">La exportaciÃ³n es la materia prima</strong><span class="text-neutral-400"> â€” encabezado, coma, carpeta fija.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">PONTE_DADOS intercambia la carpeta</strong><span class="text-neutral-400"> â€” en el campo env de .mcp.json.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cambia los nombres, no la regla</strong><span class="text-neutral-400"> â€” solo dentro de run(), con el agente mostrando antes y despuÃ©s.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">El puente solo lee</strong><span class="text-neutral-400"> â€” escribir sube a N2 y se convierte en otra herramienta.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cuenta a mano y despuÃ©s el mapa</strong><span class="text-neutral-400"> â€” R$ 856,00 verificado y una lÃ­nea con fecha.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
-<p class="text-neutral-300">2.4 — Navegador con política</p>
+<h3 class="font-semibold text-blue-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
+<p class="text-neutral-300">2.4 â€” Navegador con polÃ­tica</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">Módulo 2.4 →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">MÃ³dulo 2.4 â†’</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="Índice de la página" class="sticky top-24" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-inema-section-counter="">Sección 1 de 6</span></p>
+<nav aria-label="Ãndice de la pÃ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SecciÃ³n 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
-<li><a class="text-neutral-400 hover:text-blue-400" href="#topico-1">1. La exportación</a></li>
+<li><a class="text-neutral-400 hover:text-blue-400" href="#topico-1">1. La exportaciÃ³n</a></li>
 <li><a class="text-neutral-400 hover:text-blue-400" href="#topico-2">2. PONTE_DADOS</a></li>
 <li><a class="text-neutral-400 hover:text-blue-400" href="#topico-3">3. Cambiar columnas</a></li>
 <li><a class="text-neutral-400 hover:text-blue-400" href="#topico-4">4. Solo lectura</a></li>
@@ -746,8 +746,8 @@ TOTAL: R$ 856.00</pre>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>INEMA Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://inema.pro" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/inematds/inema-agent-runtime</a></p>
+<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -758,7 +758,7 @@ TOTAL: R$ 856.00</pre>
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.INEMA && INEMA.setPref) { INEMA.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -779,16 +779,16 @@ TOTAL: R$ 856.00</pre>
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && INEMA.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        INEMA.registerCheck('modulo-2-3#q1', { answer: 2, explain: {
-          '0': 'Não basta. Connected só diz que a ponte liga. Uma coluna trocada errado continua dando número errado com a ponte conectada.',
-          '1': 'Não. Ferramenta que grava sobe para N2 na POLITICA.md e precisa de pedido a cada vez. Aqui a ponte fica só de leitura.',
-          '2': 'Isso. A conta na mão prova que os números batem, e a linha com data no CAPACIDADES.md é o que autoriza o uso.'
+        ARCKHÉ.registerCheck('modulo-2-3#q1', { answer: 2, explain: {
+          '0': 'NÃ£o basta. Connected sÃ³ diz que a ponte liga. Uma coluna trocada errado continua dando nÃºmero errado com a ponte conectada.',
+          '1': 'NÃ£o. Ferramenta que grava sobe para N2 na POLITICA.md e precisa de pedido a cada vez. Aqui a ponte fica sÃ³ de leitura.',
+          '2': 'Isso. A conta na mÃ£o prova que os nÃºmeros batem, e a linha com data no CAPACIDADES.md Ã© o que autoriza o uso.'
         } });
       }
     });

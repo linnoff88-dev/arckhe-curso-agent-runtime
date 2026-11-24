@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Monta as páginas PT do curso a partir de context/partes (cabeça, nav, scripts) e context/corpos.
+"""Monta as pÃ¡ginas PT do curso a partir de context/partes (cabeÃ§a, nav, scripts) e context/corpos.
 
 Uso: python3 scripts/montar.py            # monta tudo que tiver corpo
-Não chama rede nem modelo. A landing (index.html da raiz) é escrita à mão e só recebe o manifesto.
+NÃ£o chama rede nem modelo. A landing (index.html da raiz) Ã© escrita Ã  mÃ£o e sÃ³ recebe o manifesto.
 """
 import json, re, sys
 from pathlib import Path
@@ -10,35 +10,35 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 PARTES = RAIZ / 'context' / 'partes'
 CORPOS = RAIZ / 'context' / 'corpos'
-NOME = 'INEMA Agent Runtime'
+NOME = 'ARCKHÉ Agent Runtime'
 
 TRILHAS = [
     ('1', 'Descobrir', 'emerald', [
-        ('1-1', 'Engenharia reversa não é produto'), ('1-2', 'Instalar e diagnosticar'),
+        ('1-1', 'Engenharia reversa nÃ£o Ã© produto'), ('1-2', 'Instalar e diagnosticar'),
         ('1-3', 'A escada das vias'), ('1-4', 'O mapa de capacidades')]),
     ('2', 'Conectar', 'blue', [
         ('2-1', 'Claude usa o Codex'), ('2-2', 'Sua primeira ponte MCP'),
-        ('2-3', 'A ponte do seu sistema'), ('2-4', 'Navegador com política')]),
+        ('2-3', 'A ponte do seu sistema'), ('2-4', 'Navegador com polÃ­tica')]),
     ('3', 'Rotear e executar', 'purple', [
-        ('3-1', 'Modelo certo, cota rende'), ('3-2', 'Time de três papéis'),
-        ('3-3', 'Time em segundo plano'), ('3-4', 'Agente longo com verificação')]),
+        ('3-1', 'Modelo certo, cota rende'), ('3-2', 'Time de trÃªs papÃ©is'),
+        ('3-3', 'Time em segundo plano'), ('3-4', 'Agente longo com verificaÃ§Ã£o')]),
     ('4', 'Governar e aprender', 'amber', [
-        ('4-1', 'Política de autonomia'), ('4-2', 'O agente propõe, você aprova'),
-        ('4-3', 'Guarda e painel'), ('4-4', 'Laboratório e projeto final')]),
+        ('4-1', 'PolÃ­tica de autonomia'), ('4-2', 'O agente propÃµe, vocÃª aprova'),
+        ('4-3', 'Guarda e painel'), ('4-4', 'LaboratÃ³rio e projeto final')]),
 ]
 
-DESC = ('Curso gratuito do INEMA.CLUB: use o kit INEMA Agent Runtime para fazer Claude Code e Codex '
-        'descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras.')
+DESC = ('Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex '
+        'descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel e com regras claras.')
 
 
-BACKLINKS = ('<p class="mt-2"><a href="https://www.inema.club/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
-             ' · <a href="https://www.inema.club/cursos/" class="underline">Todos os cursos</a></p>\n      ')
+BACKLINKS = ('<p class="mt-2"><a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligÃªncia artificial</a>'
+             ' Â· <a href="https://www.ARCKHÉ AI/cursos/" class="underline">Todos os cursos</a></p>\n      ')
 
 CONTINUAR = '''  <script>
-    // "Continuar de onde parei": lê o último módulo visitado (gravado pelo learn.js)
+    // "Continuar de onde parei": lÃª o Ãºltimo mÃ³dulo visitado (gravado pelo learn.js)
     (function () {
       try {
-        var meta = JSON.parse(localStorage.getItem('inema.agrt.meta') || '{}');
+        var meta = JSON.parse(localStorage.getItem('ARCKHÉ.agrt.meta') || '{}');
         var href = meta && meta.lastModuleHref;
         var m = href && String(href).match(/curso\\/trilha\\d+\\/modulo-\\d+-\\d+\\.html/);
         if (!m) return;
@@ -66,7 +66,7 @@ def head(titulo, root):
 
 
 def nav(root, ativa):
-    """root = prefixo até a raiz ('' na landing, '../../' nas páginas de curso). ativa = '1'..'4' ou None."""
+    """root = prefixo atÃ© a raiz ('' na landing, '../../' nas pÃ¡ginas de curso). ativa = '1'..'4' ou None."""
     links = []
     for n, t, cor, _ in TRILHAS:
         if ativa is None:
@@ -81,20 +81,20 @@ def nav(root, ativa):
             <span class="xl:hidden">T{n}</span><span class="hidden xl:inline">{t}</span>
           </a>''')
     return f'''<body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteúdo</a>
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg">Pular para o conteÃºdo</a>
 
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-1.5 sm:space-x-3">
           <a href="{root}index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">🔌</span>
+            <span class="text-2xl">ðŸ”Œ</span>
             <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
 ''' + '\n'.join(links) + '\n' + (PARTES / 'nav-direita.html').read_text(encoding='utf-8')
@@ -104,8 +104,8 @@ def cauda(root, checks='', landing=False):
     footer = f'''
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>{NOME} · 2026 | <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a> - <a href="https://inema.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
-      {BACKLINKS if landing else ''}<p class="mt-2 text-xs">Kit usado no curso: <a href="https://github.com/inematds/inema-agent-runtime" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/inematds/inema-agent-runtime</a></p>
+      <p>{NOME} Â· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      {BACKLINKS if landing else ''}<p class="mt-2 text-xs">Kit usado no curso: <a href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
     </div>
   </footer>
 
@@ -115,13 +115,13 @@ def cauda(root, checks='', landing=False):
         s += CONTINUAR
     s += f'''  <script src="{root}assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {{ window.INEMA.init(); }}
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {{ window.ARCKHÉ.init(); }}
   </script>
 '''
     if checks.strip():
         s += f'''  <script>
     window.addEventListener('DOMContentLoaded', function () {{
-      if (window.INEMA && INEMA.registerCheck) {{
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {{
 {checks.rstrip()}
       }}
     }});
@@ -160,12 +160,12 @@ def montar():
         html = head(titulo, '') + nav('', None) + '\n' + corpo + cauda('', '', landing=True)
         (RAIZ / 'index.html').write_text(html, encoding='utf-8')
         feitos += 1
-    print(f'montadas: {feitos} páginas')
+    print(f'montadas: {feitos} pÃ¡ginas')
 
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'partes-landing':
-        # imprime cabeça e nav da landing para colar ao escrever a landing à mão
-        print(head(f'{NOME} — faça qualquer IA usar qualquer ferramenta | INEMA.CLUB', '') + nav('', None))
+        # imprime cabeÃ§a e nav da landing para colar ao escrever a landing Ã  mÃ£o
+        print(head(f'{NOME} â€” faÃ§a qualquer IA usar qualquer ferramenta | ARCKHÉ AI', '') + nav('', None))
     else:
         montar()
