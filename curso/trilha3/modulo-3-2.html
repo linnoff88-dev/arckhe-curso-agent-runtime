@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>Time de trÃªs papÃ©is | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel e com regras claras." name="description"/>
+<meta content="agrt" name="ARCKHê-course"/>
+<title>Time de trêÂªs papêÂ©is | ARCKHê Agent Runtime</title>
+<meta content="Curso gratuito do ARCKHê AI: use o kit ARCKHê Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocêÂª jêÂ¡ tem, pela via mais estêÂ¡vel e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteÃºdo</a>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ”Œ</span>
+<span class="text-2xl">ê°Å¸âÅ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+<span class="ARCKHê-journey-badge" data-count="0" data-ARCKHê-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparÃªncia" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-appearance-toggle="#aparencia" title="AparêÂªncia" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">SÃ©pia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHê-segment">
+<button data-ARCKHê-set-theme="ARCKHê-dark" type="button">Escuro</button>
+<button data-ARCKHê-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHê-set-theme="sepia" type="button">SêÂ©pia</button>
+<button data-ARCKHê-set-theme="foco" type="button">Foco</button>
+<button data-ARCKHê-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="ARCKHê-segment">
+<button data-ARCKHê-set-font="inter" type="button">Inter</button>
+<button data-ARCKHê-set-font="system" type="button">Sistema</button>
+<button data-ARCKHê-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="ARCKHê-segment">
+<button data-ARCKHê-set-fontscale="100" type="button">A</button>
+<button data-ARCKHê-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHê-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">MÃ©dio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="ARCKHê-segment">
+<button data-ARCKHê-set-linewidth="60" type="button">Estreito</button>
+<button data-ARCKHê-set-linewidth="68" type="button">MêÂ©dio</button>
+<button data-ARCKHê-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortÃ¡vel</button>
+<div aria-label="Entrelinha" class="ARCKHê-segment">
+<button data-ARCKHê-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHê-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
 </div>
 </div>
 </div>
@@ -248,61 +248,61 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-purple-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-purple-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a><span>/</span>
-<span class="text-purple-400">MÃ³dulo 3.2</span>
+<span class="text-purple-400">MêÂ³dulo 3.2</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-2" data-ARCKHê-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ‘¥ Time de trÃªs papÃ©is</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Um modelo forte planeja, um mÃ©dio faz e um leve confere. Cada papel usa sÃ³ o modelo de que precisa, e a cota rende. Ã‰ a receita R2 do kit, com prova no CHANGELOG.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ¥ Time de trêÂªs papêÂ©is</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Um modelo forte planeja, um mêÂ©dio faz e um leve confere. Cada papel usa sêÂ³ o modelo de que precisa, e a cota rende. êâ° a receita R2 do kit, com prova no CHANGELOG.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">R2</div><div class="text-xs text-neutral-400">Receita</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrÃ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mÃ³dulo 3.2" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso do mêÂ³dulo 3.2" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHê-meter="modulo:3-2" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac="">0 de 6</span><span data-ARCKHê-meter-pct="">0%</span></div>
+<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="conteudo">
+<main class="min-w-0" data-ARCKHê-module="3-2" data-ARCKHê-track="3" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold flex-1">ConheÃ§a o planejador, o executor e o revisor</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">ConheêÂ§a o planejador, o executor e o revisor</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">A receita R2 divide uma tarefa em trÃªs papÃ©is. O <strong class="text-purple-400">planejador</strong> pensa e escreve o plano. O <strong class="text-purple-400">executor</strong> faz. O <strong class="text-purple-400">revisor</strong> confere se ficou pronto de verdade.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p2">Ã‰ o roteamento do mÃ³dulo 3.1 aplicado numa tarefa sÃ³: pensar usa modelo forte, fazer usa mÃ©dio, conferir usa leve. NinguÃ©m paga topo para tarefa de conferÃªncia.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t1-p1">A receita R2 divide uma tarefa em trêÂªs papêÂ©is. O <strong class="text-purple-400">planejador</strong> pensa e escreve o plano. O <strong class="text-purple-400">executor</strong> faz. O <strong class="text-purple-400">revisor</strong> confere se ficou pronto de verdade.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p2">êâ° o roteamento do mêÂ³dulo 3.1 aplicado numa tarefa sêÂ³: pensar usa modelo forte, fazer usa mêÂ©dio, conferir usa leve. NinguêÂ©m paga topo para tarefa de conferêÂªncia.</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Subagente e papel</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Subagente e papel</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Subagente</strong> â€” um ajudante que o Claude Code chama durante a conversa. Ele recebe uma parte do trabalho, faz com o modelo e as ferramentas dele e devolve o resultado. Ã‰ um recurso oficial do Claude Code.</li>
-<li><strong>Papel</strong> â€” o "cargo" do subagente: o que ele faz, que modelo usa e o que pode tocar. No kit, cada papel Ã© um arquivo em <code>.claude/agents/</code>.</li>
+<li><strong>Subagente</strong> ê¢â¬â um ajudante que o Claude Code chama durante a conversa. Ele recebe uma parte do trabalho, faz com o modelo e as ferramentas dele e devolve o resultado. êâ° um recurso oficial do Claude Code.</li>
+<li><strong>Papel</strong> ê¢â¬â o "cargo" do subagente: o que ele faz, que modelo usa e o que pode tocar. No kit, cada papel êÂ© um arquivo em <code>.claude/agents/</code>.</li>
 </ul>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Papel</th><th class="px-4 py-3 font-semibold">Arquivo</th><th class="px-4 py-3 font-semibold">Modelo</th><th class="px-4 py-3 font-semibold">Faz</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">planejador</td><td class="px-4 py-3 text-neutral-300"><code>planejador.md</code></td><td class="px-4 py-3 text-neutral-300">opus</td><td class="px-4 py-3 text-neutral-300">plano curto com critÃ©rio de pronto <code>comando â†’ saÃ­da esperada</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">planejador</td><td class="px-4 py-3 text-neutral-300"><code>planejador.md</code></td><td class="px-4 py-3 text-neutral-300">opus</td><td class="px-4 py-3 text-neutral-300">plano curto com critêÂ©rio de pronto <code>comando ê¢â â saêÂ­da esperada</code></td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">executor</td><td class="px-4 py-3 text-neutral-300"><code>executor.md</code></td><td class="px-4 py-3 text-neutral-300">sonnet</td><td class="px-4 py-3 text-neutral-300">executa o plano e mostra a prova</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">revisor</td><td class="px-4 py-3 text-neutral-300"><code>revisor.md</code></td><td class="px-4 py-3 text-neutral-300">haiku</td><td class="px-4 py-3 text-neutral-300">roda os critÃ©rios; responde APROVADO ou o que falta</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">revisor</td><td class="px-4 py-3 text-neutral-300"><code>revisor.md</code></td><td class="px-4 py-3 text-neutral-300">haiku</td><td class="px-4 py-3 text-neutral-300">roda os critêÂ©rios; responde APROVADO ou o que falta</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a coluna Modelo desce de nÃ­vel da primeira para a Ãºltima linha (topo, executor, menor no <code>ROTEAMENTO.md</code>). A tabela Ã© a mesma da receita R2.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a coluna Modelo desce de nêÂ­vel da primeira para a êÂºltima linha (topo, executor, menor no <code>ROTEAMENTO.md</code>). A tabela êÂ© a mesma da receita R2.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Linha de montagem do time. A tarefa entra no planejador, modelo opus, sÃ³ lÃª, que devolve plano e critÃ©rios de pronto. O executor, modelo sonnet, altera arquivos e mostra a prova. O revisor, modelo haiku, sÃ³ lÃª e roda os critÃ©rios. Se todos passam, sai APROVADO. Se nÃ£o, volta com FALTA e a lista do que corrigir." class="w-full h-auto" role="img" viewbox="0 0 800 240">
+<svg aria-label="Linha de montagem do time. A tarefa entra no planejador, modelo opus, sêÂ³ lêÂª, que devolve plano e critêÂ©rios de pronto. O executor, modelo sonnet, altera arquivos e mostra a prova. O revisor, modelo haiku, sêÂ³ lêÂª e roda os critêÂ©rios. Se todos passam, sai APROVADO. Se nêÂ£o, volta com FALTA e a lista do que corrigir." class="w-full h-auto" role="img" viewbox="0 0 800 240">
 <defs>
 <pattern height="32" id="m32-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m32-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -313,11 +313,11 @@
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <rect fill="#1f2937" height="56" rx="10" stroke="#6b7280" stroke-width="2" width="100" x="20" y="75"></rect><text fill="#e5e7eb" font-size="13" x="70" y="100">tarefa</text><text fill="#9ca3af" font-size="10" x="70" y="117">sua frase</text>
 <g filter="url(#m32-glow)"><rect fill="#1e1233" height="76" rx="14" stroke="#c084fc" stroke-width="2" width="160" x="160" y="65"></rect></g>
-<text fill="#c084fc" font-size="14" font-weight="600" x="240" y="92">planejador</text><text fill="#e9d5ff" font-size="11" x="240" y="110">opus Â· sÃ³ lÃª</text><text fill="#e9d5ff" font-size="10" x="240" y="126">plano + critÃ©rios</text>
+<text fill="#c084fc" font-size="14" font-weight="600" x="240" y="92">planejador</text><text fill="#e9d5ff" font-size="11" x="240" y="110">opus êÂ· sêÂ³ lêÂª</text><text fill="#e9d5ff" font-size="10" x="240" y="126">plano + critêÂ©rios</text>
 <rect class="wf-a" fill="#0b1f2e" height="76" rx="14" stroke="#38bdf8" stroke-width="2" width="160" x="360" y="65"></rect>
-<text fill="#bae6fd" font-size="14" font-weight="600" x="440" y="92">executor</text><text fill="#7dd3fc" font-size="11" x="440" y="110">sonnet Â· altera (N3)</text><text fill="#7dd3fc" font-size="10" x="440" y="126">faz e mostra a prova</text>
+<text fill="#bae6fd" font-size="14" font-weight="600" x="440" y="92">executor</text><text fill="#7dd3fc" font-size="11" x="440" y="110">sonnet êÂ· altera (N3)</text><text fill="#7dd3fc" font-size="10" x="440" y="126">faz e mostra a prova</text>
 <rect class="wf-a" fill="#0b1f2e" height="76" rx="14" stroke="#38bdf8" stroke-width="2" width="160" x="560" y="65"></rect>
-<text fill="#bae6fd" font-size="14" font-weight="600" x="640" y="92">revisor</text><text fill="#7dd3fc" font-size="11" x="640" y="110">haiku Â· sÃ³ lÃª</text><text fill="#7dd3fc" font-size="10" x="640" y="126">roda os critÃ©rios</text>
+<text fill="#bae6fd" font-size="14" font-weight="600" x="640" y="92">revisor</text><text fill="#7dd3fc" font-size="11" x="640" y="110">haiku êÂ· sêÂ³ lêÂª</text><text fill="#7dd3fc" font-size="10" x="640" y="126">roda os critêÂ©rios</text>
 <rect fill="#1e1233" height="40" rx="10" stroke="#c084fc" stroke-width="2" width="180" x="600" y="180"></rect><text fill="#e9d5ff" font-size="13" font-weight="600" x="690" y="205">APROVADO</text>
 <rect fill="#2a0f0f" height="40" rx="10" stroke="#f87171" stroke-width="2" width="200" x="330" y="180"></rect><text fill="#fca5a5" font-size="12" x="430" y="205">FALTA: lista do que corrigir</text>
 </g>
@@ -331,121 +331,121 @@
 <path d="M330,198 C 300,198 440,170 440,145" fill="none" marker-end="url(#m32-arrow-r)" stroke="#f87171" stroke-dasharray="5 5" stroke-width="2"></path>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a tarefa anda da esquerda para a direita. SÃ³ o executor (azul) mexe em arquivos. O revisor fecha com <code>APROVADO</code>; se algo falhar, a linha vermelha tracejada devolve a lista do que corrigir ao executor.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a tarefa anda da esquerda para a direita. SêÂ³ o executor (azul) mexe em arquivos. O revisor fecha com <code>APROVADO</code>; se algo falhar, a linha vermelha tracejada devolve a lista do que corrigir ao executor.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§ </div><div class="text-sm font-semibold text-purple-400">Planejador</div><p class="text-xs text-neutral-400 mt-1">opus, sÃ³ lÃª</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ› ï¸</div><div class="text-sm font-semibold text-purple-400">Executor</div><p class="text-xs text-neutral-400 mt-1">sonnet, altera</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”Ž</div><div class="text-sm font-semibold text-purple-400">Revisor</div><p class="text-xs text-neutral-400 mt-1">haiku, sÃ³ lÃª</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§©</div><div class="text-sm font-semibold text-purple-400">Subagentes</div><p class="text-xs text-neutral-400 mt-1">via oficial</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â </div><div class="text-sm font-semibold text-purple-400">Planejador</div><p class="text-xs text-neutral-400 mt-1">opus, sêÂ³ lêÂª</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âºÂ ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">Executor</div><p class="text-xs text-neutral-400 mt-1">sonnet, altera</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ½</div><div class="text-sm font-semibold text-purple-400">Revisor</div><p class="text-xs text-neutral-400 mt-1">haiku, sêÂ³ lêÂª</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â©</div><div class="text-sm font-semibold text-purple-400">Subagentes</div><p class="text-xs text-neutral-400 mt-1">via oficial</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold flex-1">Leia os arquivos dos papÃ©is</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Leia os arquivos dos papêÂ©is</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">Cada papel Ã© um arquivo de texto curto. Em cima vem uma ficha entre linhas <code>---</code>; embaixo, as instruÃ§Ãµes em portuguÃªs. Este Ã© o <code>.claude/agents/planejador.md</code>, inteiro:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t2-p1">Cada papel êÂ© um arquivo de texto curto. Em cima vem uma ficha entre linhas <code>---</code>; embaixo, as instruêÂ§êÂµes em portuguêÂªs. Este êÂ© o <code>.claude/agents/planejador.md</code>, inteiro:</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸ“„ .claude/agents/planejador.md (do kit)</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸ââ .claude/agents/planejador.md (do kit)</span></div>
 <div class="p-5">
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">---
 name: planejador
-description: Planeja uma tarefa antes de executar. Use no inÃ­cio do time de trÃªs papÃ©is (runtime/receitas/R2). NÃ£o edita arquivos.
+description: Planeja uma tarefa antes de executar. Use no inêÂ­cio do time de trêÂªs papêÂ©is (runtime/receitas/R2). NêÂ£o edita arquivos.
 model: opus
 tools: Read, Grep, Glob
 ---
-VocÃª Ã© o planejador do time. Leia a tarefa e o que for preciso do projeto, sem alterar nada.
+VocêÂª êÂ© o planejador do time. Leia a tarefa e o que for preciso do projeto, sem alterar nada.
 
 Devolva somente:
-1. Plano em no mÃ¡ximo 5 passos.
-2. CritÃ©rios de pronto, um por linha, no formato `comando â†’ saÃ­da esperada`, que sÃ³ passam se o trabalho for feito de verdade.
-3. Riscos pela runtime/POLITICA.md (aÃ§Ãµes que exigem pedir antes).</pre>
+1. Plano em no mêÂ¡ximo 5 passos.
+2. CritêÂ©rios de pronto, um por linha, no formato `comando ê¢â â saêÂ­da esperada`, que sêÂ³ passam se o trabalho for feito de verdade.
+3. Riscos pela runtime/POLITICA.md (aêÂ§êÂµes que exigem pedir antes).</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Repare:</strong> a lista <code>tools</code> nÃ£o tem <code>Write</code> nem <code>Edit</code>. O planejador nÃ£o consegue alterar arquivo nem que queira.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Repare:</strong> a lista <code>tools</code> nêÂ£o tem <code>Write</code> nem <code>Edit</code>. O planejador nêÂ£o consegue alterar arquivo nem que queira.</div>
 </div>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Frontmatter e ferramentas</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Frontmatter e ferramentas</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Frontmatter</strong> â€” a ficha no topo do arquivo, entre as duas linhas <code>---</code>. O Claude Code lÃª ali o nome, a descriÃ§Ã£o, o modelo e as ferramentas do papel.</li>
-<li><strong>description</strong> â€” diz ao Claude quando chamar esse papel. Por isso cita a receita R2.</li>
-<li><strong>tools</strong> â€” as ferramentas liberadas: <code>Read</code> (ler), <code>Grep</code>/<code>Glob</code> (procurar), <code>Write</code>/<code>Edit</code> (criar e alterar), <code>Bash</code> (rodar comandos).</li>
+<li><strong>Frontmatter</strong> ê¢â¬â a ficha no topo do arquivo, entre as duas linhas <code>---</code>. O Claude Code lêÂª ali o nome, a descriêÂ§êÂ£o, o modelo e as ferramentas do papel.</li>
+<li><strong>description</strong> ê¢â¬â diz ao Claude quando chamar esse papel. Por isso cita a receita R2.</li>
+<li><strong>tools</strong> ê¢â¬â as ferramentas liberadas: <code>Read</code> (ler), <code>Grep</code>/<code>Glob</code> (procurar), <code>Write</code>/<code>Edit</code> (criar e alterar), <code>Bash</code> (rodar comandos).</li>
 </ul>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Papel</th><th class="px-4 py-3 font-semibold"><code>tools:</code> no arquivo</th><th class="px-4 py-3 font-semibold">InstruÃ§Ã£o que segura o papel</th></tr></thead>
+<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Papel</th><th class="px-4 py-3 font-semibold"><code>tools:</code> no arquivo</th><th class="px-4 py-3 font-semibold">InstruêÂ§êÂ£o que segura o papel</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">planejador</td><td class="px-4 py-3 text-neutral-300"><code>Read, Grep, Glob</code></td><td class="px-4 py-3 text-neutral-300">"sem alterar nada"</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">executor</td><td class="px-4 py-3 text-neutral-300"><code>Read, Write, Edit, Bash, Grep, Glob</code></td><td class="px-4 py-3 text-neutral-300">"nÃ£o envie, nÃ£o apague, nÃ£o gaste crÃ©dito; se o plano pedir isso, pare e devolva a pergunta"</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">revisor</td><td class="px-4 py-3 text-neutral-300"><code>Read, Bash, Grep, Glob</code></td><td class="px-4 py-3 text-neutral-300">"NÃ£o altere arquivos." Termina com <code>APROVADO</code> ou <code>FALTA:</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">executor</td><td class="px-4 py-3 text-neutral-300"><code>Read, Write, Edit, Bash, Grep, Glob</code></td><td class="px-4 py-3 text-neutral-300">"nêÂ£o envie, nêÂ£o apague, nêÂ£o gaste crêÂ©dito; se o plano pedir isso, pare e devolva a pergunta"</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">revisor</td><td class="px-4 py-3 text-neutral-300"><code>Read, Bash, Grep, Glob</code></td><td class="px-4 py-3 text-neutral-300">"NêÂ£o altere arquivos." Termina com <code>APROVADO</code> ou <code>FALTA:</code></td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o revisor tem <code>Bash</code> para rodar os critÃ©rios, mas nÃ£o tem <code>Write</code> nem <code>Edit</code>. Ele confere sem poder "consertar por baixo" o que achou.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o revisor tem <code>Bash</code> para rodar os critêÂ©rios, mas nêÂ£o tem <code>Write</code> nem <code>Edit</code>. Ele confere sem poder "consertar por baixo" o que achou.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-<h3 class="font-semibold text-purple-400 mb-3">âœ“ Papel bem escrito</h3>
+<h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ Papel bem escrito</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ“ Ferramentas mÃ­nimas para o trabalho</li>
-<li>âœ“ SaÃ­da com formato fixo (plano, OK/FALHA)</li>
-<li>âœ“ Cita a <code>POLITICA.md</code></li>
-<li>âœ“ Cabe numa tela</li>
+<li>ê¢Åâ Ferramentas mêÂ­nimas para o trabalho</li>
+<li>ê¢Åâ SaêÂ­da com formato fixo (plano, OK/FALHA)</li>
+<li>ê¢Åâ Cita a <code>POLITICA.md</code></li>
+<li>ê¢Åâ Cabe numa tela</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">âœ— Papel mal escrito</h3>
+<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Papel mal escrito</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ— Todas as ferramentas "por via das dÃºvidas"</li>
-<li>âœ— Revisor que pode editar o que revisa</li>
-<li>âœ— Resposta livre, sem veredito claro</li>
-<li>âœ— Modelo topo em tudo</li>
+<li>ê¢Åâ Todas as ferramentas "por via das dêÂºvidas"</li>
+<li>ê¢Åâ Revisor que pode editar o que revisa</li>
+<li>ê¢Åâ Resposta livre, sem veredito claro</li>
+<li>ê¢Åâ Modelo topo em tudo</li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“‡</div><div class="text-sm font-semibold text-purple-400">Frontmatter</div><p class="text-xs text-neutral-400 mt-1">a ficha do papel</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§°</div><div class="text-sm font-semibold text-purple-400">tools</div><p class="text-xs text-neutral-400 mt-1">o que pode tocar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽšï¸</div><div class="text-sm font-semibold text-purple-400">model</div><p class="text-xs text-neutral-400 mt-1">nÃ­vel do roteamento</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸš¦</div><div class="text-sm font-semibold text-purple-400">POLITICA</div><p class="text-xs text-neutral-400 mt-1">citada nas instruÃ§Ãµes</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ¡</div><div class="text-sm font-semibold text-purple-400">Frontmatter</div><p class="text-xs text-neutral-400 mt-1">a ficha do papel</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â°</div><div class="text-sm font-semibold text-purple-400">tools</div><p class="text-xs text-neutral-400 mt-1">o que pode tocar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">model</div><p class="text-xs text-neutral-400 mt-1">nêÂ­vel do roteamento</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Â¦</div><div class="text-sm font-semibold text-purple-400">POLITICA</div><p class="text-xs text-neutral-400 mt-1">citada nas instruêÂ§êÂµes</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold flex-1">Rode o time pela tela do Claude</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">O jeito mais simples Ã© conversar. VocÃª abre o Claude Code na pasta do kit e pede o time pelo nome dos papÃ©is. O Claude chama cada subagente na ordem.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p2">A tarefa de teste Ã© de propÃ³sito boba: criar um arquivo com uma frase. Assim vocÃª vÃª o time funcionar sem se preocupar com o conteÃºdo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t3-p1">O jeito mais simples êÂ© conversar. VocêÂª abre o Claude Code na pasta do kit e pede o time pelo nome dos papêÂ©is. O Claude chama cada subagente na ordem.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t3-p2">A tarefa de teste êÂ© de propêÂ³sito boba: criar um arquivo com uma frase. Assim vocêÂª vêÂª o time funcionar sem se preocupar com o conteêÂºdo.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: ver os trÃªs papÃ©is trabalhando numa tarefa pequena</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: ver os trêÂªs papêÂ©is trabalhando numa tarefa pequena</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abra <code>claude</code> na pasta do kit e cole (prompt da receita R2):</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: crie saudacao.txt com a frase "OlÃ¡, comunidade ARCKHÉ".</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: crie saudacao.txt com a frase "OlêÂ¡, comunidade ARCKHê".</pre>
 <p class="text-sm text-neutral-400 mt-4 mb-3">Quando terminar, confira o arquivo no terminal:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">cat saudacao.txt</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Resultado esperado (pela receita):</p>
 <pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">cat saudacao.txt mostra a frase e a resposta termina com APROVADO.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o arquivo tem a frase "OlÃ¡, comunidade ARCKHÉ" e a Ãºltima palavra do revisor Ã© <code>APROVADO</code>. Se vier <code>FALTA:</code>, leia a lista: Ã© o que o executor deixou de fazer.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o arquivo tem a frase "OlêÂ¡, comunidade ARCKHê" e a êÂºltima palavra do revisor êÂ© <code>APROVADO</code>. Se vier <code>FALTA:</code>, leia a lista: êÂ© o que o executor deixou de fazer.</div>
 </div>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Planejador devolve o plano</h4><p class="text-neutral-300 text-sm">AtÃ© 5 passos, os critÃ©rios de pronto no formato <code>comando â†’ saÃ­da esperada</code> e os riscos pela polÃ­tica.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Planejador devolve o plano</h4><p class="text-neutral-300 text-sm">AtêÂ© 5 passos, os critêÂ©rios de pronto no formato <code>comando ê¢â â saêÂ­da esperada</code> e os riscos pela polêÂ­tica.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
@@ -453,50 +453,50 @@ Devolva somente:
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Revisor dÃ¡ o veredito</h4><p class="text-neutral-300 text-sm">Uma linha por critÃ©rio, OK ou FALHA com a saÃ­da, e no fim <code>APROVADO</code> ou <code>FALTA:</code>.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Revisor dêÂ¡ o veredito</h4><p class="text-neutral-300 text-sm">Uma linha por critêÂ©rio, OK ou FALHA com a saêÂ­da, e no fim <code>APROVADO</code> ou <code>FALTA:</code>.</p></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> O critÃ©rio nasce antes do trabalho</h3>
-<p class="text-neutral-300 text-sm">O planejador escreve o critÃ©rio de pronto antes de o executor comeÃ§ar. Assim o revisor confere contra o que foi combinado, e nÃ£o contra o que o executor diz que fez. Ã‰ a mesma ideia de "prova" das receitas.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> O critêÂ©rio nasce antes do trabalho</h3>
+<p class="text-neutral-300 text-sm">O planejador escreve o critêÂ©rio de pronto antes de o executor comeêÂ§ar. Assim o revisor confere contra o que foi combinado, e nêÂ£o contra o que o executor diz que fez. êâ° a mesma ideia de "prova" das receitas.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¬</div><div class="text-sm font-semibold text-purple-400">Pela tela</div><p class="text-xs text-neutral-400 mt-1">vocÃª acompanha</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“‹</div><div class="text-sm font-semibold text-purple-400">Plano</div><p class="text-xs text-neutral-400 mt-1">atÃ© 5 passos</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ…</div><div class="text-sm font-semibold text-purple-400">CritÃ©rio</div><p class="text-xs text-neutral-400 mt-1">comando â†’ saÃ­da</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ</div><div class="text-sm font-semibold text-purple-400">APROVADO</div><p class="text-xs text-neutral-400 mt-1">ou FALTA:</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¬</div><div class="text-sm font-semibold text-purple-400">Pela tela</div><p class="text-xs text-neutral-400 mt-1">vocêÂª acompanha</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ¹</div><div class="text-sm font-semibold text-purple-400">Plano</div><p class="text-xs text-neutral-400 mt-1">atêÂ© 5 passos</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¦</div><div class="text-sm font-semibold text-purple-400">CritêÂ©rio</div><p class="text-xs text-neutral-400 mt-1">comando ê¢â â saêÂ­da</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ</div><div class="text-sm font-semibold text-purple-400">APROVADO</div><p class="text-xs text-neutral-400 mt-1">ou FALTA:</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold flex-1">Rode o time sem abrir a tela</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">O mesmo pedido cabe numa linha de terminal. VocÃª nÃ£o conversa: manda a tarefa, espera e lÃª a resposta final. Serve para repetir o time toda semana com a mesma frase.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t4-p1">O mesmo pedido cabe numa linha de terminal. VocêÂª nêÂ£o conversa: manda a tarefa, espera e lêÂª a resposta final. Serve para repetir o time toda semana com a mesma frase.</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? O <code>-p</code> do Claude</h3>
-<p class="text-neutral-300 text-sm"><code>claude -p "pedido"</code> roda o pedido uma vez e imprime a resposta, sem abrir a tela de conversa. O "p" vem de <em>print</em> (imprimir). Ã‰ o que permite chamar o Claude de um script ou de outro agente.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? O <code>-p</code> do Claude</h3>
+<p class="text-neutral-300 text-sm"><code>claude -p "pedido"</code> roda o pedido uma vez e imprime a resposta, sem abrir a tela de conversa. O "p" vem de <em>print</em> (imprimir). êâ° o que permite chamar o Claude de um script ou de outro agente.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: rodar o time inteiro com um Ãºnico comando</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: rodar o time inteiro com um êÂºnico comando</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">No terminal, dentro da pasta do kit:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude -p "Use o time (planejador, executor, revisor). Tarefa: crie saudacao.txt com a frase 'OlÃ¡, comunidade ARCKHÉ'. Termine com a resposta do revisor."</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude -p "Use o time (planejador, executor, revisor). Tarefa: crie saudacao.txt com a frase 'OlêÂ¡, comunidade ARCKHê'. Termine com a resposta do revisor."</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Resultado provado no CHANGELOG 0.1.0:</p>
 <pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">modelos opus + sonnet + haiku usados; revisor APROVADO; saudacao.txt correto
-Custo da R2 em cota: equivalente a ~US$ 0,73 de API (nÃ£o Ã© cobranÃ§a na assinatura).</pre>
+Custo da R2 em cota: equivalente a ~US$ 0,73 de API (nêÂ£o êÂ© cobranêÂ§a na assinatura).</pre>
 </div>
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a resposta termina com a do revisor (<code>APROVADO</code>) e <code>cat saudacao.txt</code> mostra a frase.</div>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="ComparaÃ§Ã£o entre os dois jeitos de rodar o time. Ã€ esquerda, pela tela: vocÃª conversa, vÃª cada papel e pode interromper. Ã€ direita, com claude -p: uma linha entra, os trÃªs papÃ©is rodam dentro de uma caixa fechada e sai sÃ³ a resposta final do revisor." class="w-full h-auto" role="img" viewbox="0 0 800 210">
+<svg aria-label="ComparaêÂ§êÂ£o entre os dois jeitos de rodar o time. êâ¬ esquerda, pela tela: vocêÂª conversa, vêÂª cada papel e pode interromper. êâ¬ direita, com claude -p: uma linha entra, os trêÂªs papêÂ©is rodam dentro de uma caixa fechada e sai sêÂ³ a resposta final do revisor." class="w-full h-auto" role="img" viewbox="0 0 800 210">
 <defs>
 <pattern height="32" id="m32b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m32b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -505,15 +505,15 @@ Custo da R2 em cota: equivalente a ~US$ 0,73 de API (nÃ£o Ã© cobranÃ§a na 
 <rect fill="url(#m32b-grid)" height="210" width="800" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
 <rect fill="#1f2937" height="150" rx="14" stroke="#6b7280" stroke-width="2" width="330" x="30" y="30"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" x="195" y="56">ðŸ’¬ pela tela (claude)</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" x="195" y="56">ê°Å¸âÂ¬ pela tela (claude)</text>
 <rect fill="#1e1233" height="34" rx="8" stroke="#c084fc" stroke-width="1.5" width="90" x="50" y="78"></rect><text fill="#e9d5ff" font-size="11" x="95" y="100">planejador</text>
 <rect fill="#0b1f2e" height="34" rx="8" stroke="#38bdf8" stroke-width="1.5" width="90" x="150" y="78"></rect><text fill="#bae6fd" font-size="11" x="195" y="100">executor</text>
 <rect fill="#0b1f2e" height="34" rx="8" stroke="#38bdf8" stroke-width="1.5" width="90" x="250" y="78"></rect><text fill="#bae6fd" font-size="11" x="295" y="100">revisor</text>
-<text fill="#9ca3af" font-size="11" x="195" y="145">vocÃª vÃª cada passo e pode interromper</text>
+<text fill="#9ca3af" font-size="11" x="195" y="145">vocêÂª vêÂª cada passo e pode interromper</text>
 <text fill="#9ca3af" font-size="11" x="195" y="163">bom para aprender e para tarefas novas</text>
 <rect fill="#0b1f2e" height="34" rx="8" stroke="#38bdf8" stroke-width="1.5" width="80" x="420" y="88"></rect><text fill="#bae6fd" font-size="11" x="460" y="110">1 linha</text>
 <g filter="url(#m32b-glow)"><rect fill="#1e1233" height="90" rx="14" stroke="#c084fc" stroke-width="2" width="140" x="530" y="60"></rect></g>
-<text fill="#c084fc" font-size="13" font-weight="600" x="600" y="98">claude -p</text><text fill="#e9d5ff" font-size="10" x="600" y="117">3 papÃ©is lÃ¡ dentro</text>
+<text fill="#c084fc" font-size="13" font-weight="600" x="600" y="98">claude -p</text><text fill="#e9d5ff" font-size="10" x="600" y="117">3 papêÂ©is lêÂ¡ dentro</text>
 <rect class="wf-a" fill="#0b1f2e" height="34" rx="8" stroke="#38bdf8" stroke-width="1.5" width="80" x="700" y="88"></rect><text fill="#bae6fd" font-size="11" x="740" y="110">resposta</text>
 <text fill="#9ca3af" font-size="11" x="600" y="185">bom para repetir a mesma tarefa</text>
 </g>
@@ -521,182 +521,182 @@ Custo da R2 em cota: equivalente a ~US$ 0,73 de API (nÃ£o Ã© cobranÃ§a na 
 <line class="wf-flow" marker-end="url(#m32b-arrow)" stroke="#38bdf8" stroke-width="2" x1="672" x2="696" y1="105" y2="105"></line>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> Ã  esquerda, os trÃªs papÃ©is ficam Ã  vista na conversa. Ã€ direita, eles rodam dentro da caixa roxa do <code>claude -p</code> e vocÃª sÃ³ vÃª o que sai. Mesmo time, mesma cota; muda quanto vocÃª acompanha.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> êÂ  esquerda, os trêÂªs papêÂ©is ficam êÂ  vista na conversa. êâ¬ direita, eles rodam dentro da caixa roxa do <code>claude -p</code> e vocêÂª sêÂ³ vêÂª o que sai. Mesmo time, mesma cota; muda quanto vocêÂª acompanha.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> <code>-p</code> nÃ£o Ã© o mesmo que segundo plano</h3>
-<p class="text-neutral-300 text-sm">O <code>claude -p</code> segura o terminal atÃ© acabar. Soltar o time para rodar enquanto vocÃª faz outra coisa Ã© o <code>claude --bg</code>, do mÃ³dulo 3.3. E os dois nÃ£o se misturam: o CHANGELOG 0.2.0 registra que <code>--bg</code> nÃ£o aceita <code>-p</code>.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> <code>-p</code> nêÂ£o êÂ© o mesmo que segundo plano</h3>
+<p class="text-neutral-300 text-sm">O <code>claude -p</code> segura o terminal atêÂ© acabar. Soltar o time para rodar enquanto vocêÂª faz outra coisa êÂ© o <code>claude --bg</code>, do mêÂ³dulo 3.3. E os dois nêÂ£o se misturam: o CHANGELOG 0.2.0 registra que <code>--bg</code> nêÂ£o aceita <code>-p</code>.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âŒ¨ï¸</div><div class="text-sm font-semibold text-purple-400">claude -p</div><p class="text-xs text-neutral-400 mt-1">uma linha, uma resposta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”</div><div class="text-sm font-semibold text-purple-400">RepetÃ­vel</div><p class="text-xs text-neutral-400 mt-1">mesma frase, toda semana</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¸</div><div class="text-sm font-semibold text-purple-400">~US$ 0,73</div><p class="text-xs text-neutral-400 mt-1">equivalente, em cota</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§µ</div><div class="text-sm font-semibold text-purple-400">--bg</div><p class="text-xs text-neutral-400 mt-1">Ã© o mÃ³dulo 3.3</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢ÅÂ¨ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">claude -p</div><p class="text-xs text-neutral-400 mt-1">uma linha, uma resposta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-purple-400">RepetêÂ­vel</div><p class="text-xs text-neutral-400 mt-1">mesma frase, toda semana</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¸</div><div class="text-sm font-semibold text-purple-400">~US$ 0,73</div><p class="text-xs text-neutral-400 mt-1">equivalente, em cota</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âµ</div><div class="text-sm font-semibold text-purple-400">--bg</div><p class="text-xs text-neutral-400 mt-1">êÂ© o mêÂ³dulo 3.3</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold flex-1">Use o time no seu trabalho</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">Para usar de verdade, troque sÃ³ a tarefa. A receita R2 traz dois exemplos, um para cada personagem do curso. O que muda de um para o outro Ã© o que o revisor confere.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t5-p1">Para usar de verdade, troque sêÂ³ a tarefa. A receita R2 traz dois exemplos, um para cada personagem do curso. O que muda de um para o outro êÂ© o que o revisor confere.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ§¾</div>
-<h3 class="font-semibold text-lg mb-2">SÃ´nia â€” totais do ERP</h3>
+<div class="text-3xl mb-3">ê°Å¸Â§Â¾</div>
+<h3 class="font-semibold text-lg mb-2">SêÂ´nia ê¢â¬â totais do ERP</h3>
 <p class="text-neutral-300 text-sm mb-3">Exemplo da R2: "planeje e monte um resumo do CSV exportado do ERP em <code>export/</code>; o revisor confere os totais".</p>
-<p class="text-xs text-neutral-400">Para treinar, use o <code>runtime/exemplos/erp-vendas.csv</code>. O total dele Ã© R$ 856,00, conta que vocÃª pode fazer Ã  mÃ£o.</p>
+<p class="text-xs text-neutral-400">Para treinar, use o <code>runtime/exemplos/erp-vendas.csv</code>. O total dele êÂ© R$ 856,00, conta que vocêÂª pode fazer êÂ  mêÂ£o.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ©º</div>
-<h3 class="font-semibold text-lg mb-2">Clara â€” horÃ¡rios livres</h3>
-<p class="text-neutral-300 text-sm mb-3">Exemplo da R2: "liste os horÃ¡rios livres da semana na <code>agenda.csv</code>; o revisor confere se nenhum horÃ¡rio ocupado apareceu".</p>
+<div class="text-3xl mb-3">ê°Å¸Â©Âº</div>
+<h3 class="font-semibold text-lg mb-2">Clara ê¢â¬â horêÂ¡rios livres</h3>
+<p class="text-neutral-300 text-sm mb-3">Exemplo da R2: "liste os horêÂ¡rios livres da semana na <code>agenda.csv</code>; o revisor confere se nenhum horêÂ¡rio ocupado apareceu".</p>
 <p class="text-xs text-neutral-400">Para treinar, use o <code>runtime/exemplos/agenda.csv</code>, com a Dra. Ana e o Dr. Bruno.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: o time da SÃ´nia, com revisor conferindo o total</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: o time da SêÂ´nia, com revisor conferindo o total</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abra <code>claude</code> na pasta do kit e cole:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: monte resumo-vendas.md com o total por cliente do runtime/exemplos/erp-vendas.csv e o total geral. O revisor confere os totais somando direto do CSV.</pre>
 <p class="text-sm text-neutral-400 mt-4 mb-3">Para a Clara, troque a tarefa:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: liste em horarios-livres.md os horÃ¡rios livres da runtime/exemplos/agenda.csv. O revisor confere se nenhum horÃ¡rio ocupado apareceu.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: liste em horarios-livres.md os horêÂ¡rios livres da runtime/exemplos/agenda.csv. O revisor confere se nenhum horêÂ¡rio ocupado apareceu.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o revisor termina com <code>APROVADO</code>. Na SÃ´nia, o total geral tem de dar R$ 856,00 (10Ã—18,50 + 25Ã—5,20 + 40Ã—5,20 + 6Ã—18,50 + 12Ã—18,50). Na Clara, compare com as linhas <code>livre</code> do CSV.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o revisor termina com <code>APROVADO</code>. Na SêÂ´nia, o total geral tem de dar R$ 856,00 (10êâ18,50 + 25êâ5,20 + 40êâ5,20 + 6êâ18,50 + 12êâ18,50). Na Clara, compare com as linhas <code>livre</code> do CSV.</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Diga ao revisor o que conferir</h3>
-<p class="text-neutral-300 text-sm">"O revisor confere" sozinho Ã© vago. "O revisor confere os totais somando direto do CSV" vira critÃ©rio. Quanto mais concreto o que ele confere, mais o <code>APROVADO</code> vale.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Diga ao revisor o que conferir</h3>
+<p class="text-neutral-300 text-sm">"O revisor confere" sozinho êÂ© vago. "O revisor confere os totais somando direto do CSV" vira critêÂ©rio. Quanto mais concreto o que ele confere, mais o <code>APROVADO</code> vale.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> O executor para antes de enviar ou apagar</h3>
-<p class="text-neutral-300 text-sm">Pela polÃ­tica da R2, o executor altera arquivos do projeto (N3) e nada alÃ©m. Se a tarefa da Clara virar "e mande a lista aos pacientes", ele para e devolve a pergunta: enviar tem teto N2 na <code>POLITICA.md</code>.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> O executor para antes de enviar ou apagar</h3>
+<p class="text-neutral-300 text-sm">Pela polêÂ­tica da R2, o executor altera arquivos do projeto (N3) e nada alêÂ©m. Se a tarefa da Clara virar "e mande a lista aos pacientes", ele para e devolve a pergunta: enviar tem teto N2 na <code>POLITICA.md</code>.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§¾</div><div class="text-sm font-semibold text-purple-400">SÃ´nia</div><p class="text-xs text-neutral-400 mt-1">revisor confere totais</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ©º</div><div class="text-sm font-semibold text-purple-400">Clara</div><p class="text-xs text-neutral-400 mt-1">nada de ocupado</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§®</div><div class="text-sm font-semibold text-purple-400">R$ 856,00</div><p class="text-xs text-neutral-400 mt-1">conta Ã  mÃ£o</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ‹</div><div class="text-sm font-semibold text-purple-400">N3</div><p class="text-xs text-neutral-400 mt-1">altera, nÃ£o envia</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â¾</div><div class="text-sm font-semibold text-purple-400">SêÂ´nia</div><p class="text-xs text-neutral-400 mt-1">revisor confere totais</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â©Âº</div><div class="text-sm font-semibold text-purple-400">Clara</div><p class="text-xs text-neutral-400 mt-1">nada de ocupado</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â®</div><div class="text-sm font-semibold text-purple-400">R$ 856,00</div><p class="text-xs text-neutral-400 mt-1">conta êÂ  mêÂ£o</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¹</div><div class="text-sm font-semibold text-purple-400">N3</div><p class="text-xs text-neutral-400 mt-1">altera, nêÂ£o envia</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold flex-1">Troque modelos e crie papÃ©is</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Troque modelos e crie papêÂ©is</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">Os papÃ©is sÃ£o seus. A seÃ§Ã£o "Ajustes" da R2 mostra os dois jeitos de mexer: trocar o modelo de um papel e criar um papel novo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p2">Para trocar o modelo, edite a linha <code>model:</code> do arquivo do papel. Os valores aceitos sÃ£o <code>haiku</code>, <code>sonnet</code>, <code>opus</code> ou <code>inherit</code>, que usa o mesmo modelo da sua sessÃ£o.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-2-t6-p1">Os papêÂ©is sêÂ£o seus. A seêÂ§êÂ£o "Ajustes" da R2 mostra os dois jeitos de mexer: trocar o modelo de um papel e criar um papel novo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p2">Para trocar o modelo, edite a linha <code>model:</code> do arquivo do papel. Os valores aceitos sêÂ£o <code>haiku</code>, <code>sonnet</code>, <code>opus</code> ou <code>inherit</code>, que usa o mesmo modelo da sua sessêÂ£o.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸ“„ Frontmatter do .claude/agents/revisor.md (do kit)</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸ââ Frontmatter do .claude/agents/revisor.md (do kit)</span></div>
 <div class="p-5">
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">---
 name: revisor
-description: Confere o trabalho do executor rodando os critÃ©rios de pronto do plano. Use no fim do time de trÃªs papÃ©is (runtime/receitas/R2). NÃ£o edita arquivos.
+description: Confere o trabalho do executor rodando os critêÂ©rios de pronto do plano. Use no fim do time de trêÂªs papêÂ©is (runtime/receitas/R2). NêÂ£o edita arquivos.
 model: haiku
 tools: Read, Bash, Grep, Glob
 ---</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Onde mexer:</strong> se o revisor deixar passar erro nas contas da SÃ´nia, troque <code>model: haiku</code> por <code>model: sonnet</code>. Ã‰ a regra "suba sÃ³ se errar" do mÃ³dulo 3.1.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Onde mexer:</strong> se o revisor deixar passar erro nas contas da SêÂ´nia, troque <code>model: haiku</code> por <code>model: sonnet</code>. êâ° a regra "suba sêÂ³ se errar" do mêÂ³dulo 3.1.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Valor de <code>model:</code></th><th class="px-4 py-3 font-semibold">NÃ­vel no ROTEAMENTO.md</th><th class="px-4 py-3 font-semibold">Quando usar no time</th></tr></thead>
+<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Valor de <code>model:</code></th><th class="px-4 py-3 font-semibold">NêÂ­vel no ROTEAMENTO.md</th><th class="px-4 py-3 font-semibold">Quando usar no time</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>haiku</code></td><td class="px-4 py-3 text-neutral-300">menor</td><td class="px-4 py-3 text-neutral-300">conferir critÃ©rios simples</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>haiku</code></td><td class="px-4 py-3 text-neutral-300">menor</td><td class="px-4 py-3 text-neutral-300">conferir critêÂ©rios simples</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>sonnet</code></td><td class="px-4 py-3 text-neutral-300">executor (ou menor)</td><td class="px-4 py-3 text-neutral-300">fazer o trabalho; revisor mais atento</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>opus</code></td><td class="px-4 py-3 text-neutral-300">topo (ou executor, com esforÃ§o baixo)</td><td class="px-4 py-3 text-neutral-300">planejar</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>inherit</code></td><td class="px-4 py-3 text-neutral-300">o da sua sessÃ£o</td><td class="px-4 py-3 text-neutral-300">quando vocÃª jÃ¡ escolheu o modelo ao abrir o <code>claude</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>opus</code></td><td class="px-4 py-3 text-neutral-300">topo (ou executor, com esforêÂ§o baixo)</td><td class="px-4 py-3 text-neutral-300">planejar</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>inherit</code></td><td class="px-4 py-3 text-neutral-300">o da sua sessêÂ£o</td><td class="px-4 py-3 text-neutral-300">quando vocêÂª jêÂ¡ escolheu o modelo ao abrir o <code>claude</code></td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a segunda coluna liga cada valor Ã  tabela do mÃ³dulo 3.1. Note que <code>sonnet</code> aparece em dois nÃ­veis lÃ¡: o roteamento Ã© um guia, nÃ£o uma prisÃ£o.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p3">Para criar um papel, a R2 manda copiar um arquivo de <code>.claude/agents/</code> e mudar nome, descriÃ§Ã£o e instruÃ§Ãµes. DÃ¡ para pedir ao prÃ³prio Claude, que mostra a mudanÃ§a antes de salvar:</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a segunda coluna liga cada valor êÂ  tabela do mêÂ³dulo 3.1. Note que <code>sonnet</code> aparece em dois nêÂ­veis lêÂ¡: o roteamento êÂ© um guia, nêÂ£o uma prisêÂ£o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p3">Para criar um papel, a R2 manda copiar um arquivo de <code>.claude/agents/</code> e mudar nome, descriêÂ§êÂ£o e instruêÂ§êÂµes. DêÂ¡ para pedir ao prêÂ³prio Claude, que mostra a mudanêÂ§a antes de salvar:</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: um quarto papel, a partir do revisor</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: um quarto papel, a partir do revisor</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abra <code>claude</code> na pasta do kit e cole:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Copie .claude/agents/revisor.md para .claude/agents/conferente-agenda.md. Mude name, description e instruÃ§Ãµes: ele confere se uma lista de horÃ¡rios livres bate com as linhas livre da runtime/exemplos/agenda.csv. Mantenha as mesmas tools e model: haiku. Mostre o arquivo antes de salvar.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Copie .claude/agents/revisor.md para .claude/agents/conferente-agenda.md. Mude name, description e instruêÂ§êÂµes: ele confere se uma lista de horêÂ¡rios livres bate com as linhas livre da runtime/exemplos/agenda.csv. Mantenha as mesmas tools e model: haiku. Mostre o arquivo antes de salvar.</pre>
 </div>
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o arquivo novo existe em <code>.claude/agents/</code>, o frontmatter tem <code>name: conferente-agenda</code> e a lista <code>tools</code> continua sem <code>Write</code> e <code>Edit</code>.</div>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-2#q1">
-<p class="font-medium mb-4">Teste rÃ¡pido (opcional): por que o revisor do kit nÃ£o tem <code>Write</code> nem <code>Edit</code>?</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-3-2#q1">
+<p class="font-medium mb-4">Teste rêÂ¡pido (opcional): por que o revisor do kit nêÂ£o tem <code>Write</code> nem <code>Edit</code>?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Para conferir sem poder consertar por baixo o que achou; o veredito fica honesto.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque o haiku nÃ£o sabe editar arquivos.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Para economizar cota.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Para conferir sem poder consertar por baixo o que achou; o veredito fica honesto.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Porque o haiku nêÂ£o sabe editar arquivos.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Para economizar cota.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> PrÃ³ximo nÃ­vel</h3>
-<p class="text-neutral-300 text-sm">A R2 termina apontando o passo seguinte: cada papel numa sessÃ£o prÃ³pria, em segundo plano. Ã‰ a receita R4, do mÃ³dulo 3.3.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> PrêÂ³ximo nêÂ­vel</h3>
+<p class="text-neutral-300 text-sm">A R2 termina apontando o passo seguinte: cada papel numa sessêÂ£o prêÂ³pria, em segundo plano. êâ° a receita R4, do mêÂ³dulo 3.3.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽšï¸</div><div class="text-sm font-semibold text-purple-400">model:</div><p class="text-xs text-neutral-400 mt-1">uma linha muda o nÃ­vel</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸªž</div><div class="text-sm font-semibold text-purple-400">inherit</div><p class="text-xs text-neutral-400 mt-1">o da sessÃ£o</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“‘</div><div class="text-sm font-semibold text-purple-400">Copiar</div><p class="text-xs text-neutral-400 mt-1">papel novo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§µ</div><div class="text-sm font-semibold text-purple-400">R4</div><p class="text-xs text-neutral-400 mt-1">segundo plano</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">model:</div><p class="text-xs text-neutral-400 mt-1">uma linha muda o nêÂ­vel</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂªÅ¾</div><div class="text-sm font-semibold text-purple-400">inherit</div><p class="text-xs text-neutral-400 mt-1">o da sessêÂ£o</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-purple-400">Copiar</div><p class="text-xs text-neutral-400 mt-1">papel novo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âµ</div><div class="text-sm font-semibold text-purple-400">R4</div><p class="text-xs text-neutral-400 mt-1">segundo plano</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">TrÃªs papÃ©is, trÃªs modelos</strong><span class="text-neutral-400"> â€” opus planeja, sonnet faz, haiku confere.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">O arquivo manda</strong><span class="text-neutral-400"> â€” <code>tools</code> no frontmatter decide quem pode alterar.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Pela tela ou com <code>claude -p</code></strong><span class="text-neutral-400"> â€” mesmo time, termina com APROVADO.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Revisor com critÃ©rio concreto</strong><span class="text-neutral-400"> â€” totais da SÃ´nia, horÃ¡rios da Clara.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Ajuste em uma linha</strong><span class="text-neutral-400"> â€” <code>model:</code> troca o nÃ­vel; copiar cria papel.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">TrêÂªs papêÂ©is, trêÂªs modelos</strong><span class="text-neutral-400"> ê¢â¬â opus planeja, sonnet faz, haiku confere.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">O arquivo manda</strong><span class="text-neutral-400"> ê¢â¬â <code>tools</code> no frontmatter decide quem pode alterar.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Pela tela ou com <code>claude -p</code></strong><span class="text-neutral-400"> ê¢â¬â mesmo time, termina com APROVADO.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Revisor com critêÂ©rio concreto</strong><span class="text-neutral-400"> ê¢â¬â totais da SêÂ´nia, horêÂ¡rios da Clara.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Ajuste em uma linha</strong><span class="text-neutral-400"> ê¢â¬â <code>model:</code> troca o nêÂ­vel; copiar cria papel.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-<p class="text-neutral-300">3.3 â€” Time em segundo plano</p>
+<h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+<p class="text-neutral-300">3.3 ê¢â¬â Time em segundo plano</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para a trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-3.html">MÃ³dulo 3.3 â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para a trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-3.html">MêÂ³dulo 3.3 ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="Ãndice da pÃ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="sticky top-24" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter="">SeêÂ§êÂ£o 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-1">1. Os trÃªs papÃ©is</a></li>
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-2">2. Arquivos dos papÃ©is</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-1">1. Os trêÂªs papêÂ©is</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-2">2. Arquivos dos papêÂ©is</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-3">3. Pela tela</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-4">4. Com claude -p</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-5">5. No seu trabalho</a></li>
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-6">6. Modelos e papÃ©is</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-6">6. Modelos e papêÂ©is</a></li>
 </ol>
 </nav>
 </aside>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
+<p>ARCKHê Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHê-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHê-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -707,7 +707,7 @@ tools: Read, Bash, Grep, Glob
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -728,16 +728,16 @@ tools: Read, Bash, Grep, Glob
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-3-2#q1', { answer: 0, explain: {
-          '0': 'Isso. O revisor roda os critÃ©rios com Bash, mas nÃ£o pode editar. Se pudesse, poderia corrigir o erro em silÃªncio e responder APROVADO.',
-          '1': 'NÃ£o. Quem decide o que o papel pode fazer Ã© a lista tools do arquivo, nÃ£o o modelo.',
-          '2': 'NÃ£o Ã© esse o motivo. As ferramentas liberadas nÃ£o mudam o nÃ­vel do modelo; o que economiza cota Ã© a linha model: haiku.'
+        ARCKHê.registerCheck('modulo-3-2#q1', { answer: 0, explain: {
+          '0': 'Isso. O revisor roda os critêÂ©rios com Bash, mas nêÂ£o pode editar. Se pudesse, poderia corrigir o erro em silêÂªncio e responder APROVADO.',
+          '1': 'NêÂ£o. Quem decide o que o papel pode fazer êÂ© a lista tools do arquivo, nêÂ£o o modelo.',
+          '2': 'NêÂ£o êÂ© esse o motivo. As ferramentas liberadas nêÂ£o mudam o nêÂ­vel do modelo; o que economiza cota êÂ© a linha model: haiku.'
         } });
       }
     });

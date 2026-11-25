@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>La ingenierÃ­a inversa no es un producto | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito de ARCKHÉ AI: usa el kit ARCKHÉ Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma mÃ¡s estable y con reglas claras." name="description"/>
+<meta content="agrt" name="ARCKHê-course"/>
+<title>La ingenierêÂ­a inversa no es un producto | ARCKHê Agent Runtime</title>
+<meta content="Curso gratuito de ARCKHê AI: usa el kit ARCKHê Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma mêÂ¡s estable y con reglas claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ”Œ</span>
+<span class="text-2xl">ê°Å¸âÅ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Gobernar y aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Recorrido</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Mi recorrido" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span>
+<span class="ARCKHê-journey-badge" data-count="0" data-ARCKHê-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="Apariencia" type="button">
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-appearance-toggle="#aparencia" title="Apariencia" type="button">
 <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Apariencia</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHê-segment">
+<button data-ARCKHê-set-theme="ARCKHê-dark" type="button">Oscuro</button>
+<button data-ARCKHê-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHê-set-theme="sepia" type="button">Sepia</button>
+<button data-ARCKHê-set-theme="foco" type="button">Enfoque</button>
+<button data-ARCKHê-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fuente" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button>
+<div aria-label="Fuente" class="ARCKHê-segment">
+<button data-ARCKHê-set-font="inter" type="button">Inter</button>
+<button data-ARCKHê-set-font="system" type="button">Sistema</button>
+<button data-ARCKHê-set-font="leitura" type="button">Lectura</button>
 </div>
-<div aria-label="TamaÃ±o del texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="TamaêÂ±o del texto" class="ARCKHê-segment">
+<button data-ARCKHê-set-fontscale="100" type="button">A</button>
+<button data-ARCKHê-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHê-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Ancho de lÃ­nea" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">Medio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button>
+<div aria-label="Ancho de lêÂ­nea" class="ARCKHê-segment">
+<button data-ARCKHê-set-linewidth="60" type="button">Estrecho</button>
+<button data-ARCKHê-set-linewidth="68" type="button">Medio</button>
+<button data-ARCKHê-set-linewidth="75" type="button">Ancho</button>
 </div>
-<div aria-label="Entre lÃ­neas" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">CÃ³modo</button>
+<div aria-label="Entre lêÂ­neas" class="ARCKHê-segment">
+<button data-ARCKHê-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHê-set-leading="1.7" type="button">CêÂ³modo</button>
 </div>
 </div>
 </div>
@@ -248,54 +248,54 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Ruta de navegaciÃ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Ruta de navegaciêÂ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-emerald-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-emerald-400" href="index.html">Ruta de aprendizaje 1</a><span>/</span>
-<span class="text-emerald-400">MÃ³dulo 1.1</span>
+<span class="text-emerald-400">MêÂ³dulo 1.1</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
+<header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="1-1" data-ARCKHê-track="1">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 1.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§­ La ingenierÃ­a inversa no es un producto</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Los videos de "mods" mostraron a Claude usando Codex mediante un apaÃ±o. El apaÃ±o enseÃ±Ã³ lo que es posible. Este curso enseÃ±a a hacer lo mismo por la vÃ­a oficial, que no se rompe con la prÃ³xima actualizaciÃ³n.</p>
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â­ La ingenierêÂ­a inversa no es un producto</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Los videos de "mods" mostraron a Claude usando Codex mediante un apaêÂ±o. El apaêÂ±o enseêÂ±êÂ³ lo que es posible. Este curso enseêÂ±a a hacer lo mismo por la vêÂ­a oficial, que no se rompe con la prêÂ³xima actualizaciêÂ³n.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Base</div><div class="text-xs text-neutral-400">Nivel</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Fundamento</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progreso del mÃ³dulo 1.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progreso del mêÂ³dulo 1.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHê-meter="modulo:1-1" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac="">0 de 6</span><span data-ARCKHê-meter-pct="">0%</span></div>
+<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="conteudo">
+<main class="min-w-0" data-ARCKHê-module="1-1" data-ARCKHê-track="1" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold flex-1">Mira lo que mostraron los videos sobre mods</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">Circularon videos que mostraban "mods" de Claude Code. En uno de ellos, Claude empezaba a usar el <strong class="text-emerald-400">uso de la computadora</strong> de la aplicaciÃ³n de Codex: hacÃ­a clic, escribÃ­a y leÃ­a la pantalla mediante otra IA.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2">En otra, varias sesiones de Claude trabajaban al mismo tiempo, cada una con un papel, y un panel mostraba quiÃ©n lideraba y quiÃ©n se habÃ­a bloqueado. El apodo era "Threads".</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p3">Casi todo lo hizo <strong class="text-emerald-400">ingenierÃ­a inversa</strong>: mirar la aplicaciÃ³n en funcionamiento, descubrir cÃ³mo se comunica internamente y conectar un cable ahÃ­, sin invitaciÃ³n del fabricante.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p1">Circularon videos que mostraban "mods" de Claude Code. En uno de ellos, Claude empezaba a usar el <strong class="text-emerald-400">uso de la computadora</strong> de la aplicaciêÂ³n de Codex: hacêÂ­a clic, escribêÂ­a y leêÂ­a la pantalla mediante otra IA.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t1-p2">En otra, varias sesiones de Claude trabajaban al mismo tiempo, cada una con un papel, y un panel mostraba quiêÂ©n lideraba y quiêÂ©n se habêÂ­a bloqueado. El apodo era "Threads".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p3">Casi todo lo hizo <strong class="text-emerald-400">ingenierêÂ­a inversa</strong>: mirar la aplicaciêÂ³n en funcionamiento, descubrir cêÂ³mo se comunica internamente y conectar un cable ahêÂ­, sin invitaciêÂ³n del fabricante.</p>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Â¿Eres nuevo aquÃ­? Cinco palabras que aparecen todo el tiempo</h3>
+<h3 class="text-base font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> êÂ¿Eres nuevo aquêÂ­? Cinco palabras que aparecen todo el tiempo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Claude Code</strong> â€” Claude ejecutÃ¡ndose en la terminal de tu mÃ¡quina. Lee y crea archivos y ejecuta comandos en la carpeta donde lo abres.</li>
-<li><strong>Codex</strong> â€” la herramienta equivalente de OpenAI, tambiÃ©n en la terminal. El comando <code>codex exec</code> envÃ­a una solicitud y recibe la respuesta sin abrir la pantalla.</li>
-<li><strong>Agente</strong> â€” una IA a la que se le dieron herramientas y que actÃºa por su cuenta: crea archivos, ejecuta comandos, abre sitios.</li>
-<li><strong>Mod (plugin)</strong> â€” un paquete que aÃ±ade funciones a Claude Code: un panel, un comando nuevo, una regla que se ejecuta antes de cada acciÃ³n.</li>
-<li><strong>IngenierÃ­a inversa</strong> â€” descubrir cÃ³mo funciona un programa por dentro observÃ¡ndolo, sin documentaciÃ³n oficial.</li>
+<li><strong>Claude Code</strong> ê¢â¬â Claude ejecutêÂ¡ndose en la terminal de tu mêÂ¡quina. Lee y crea archivos y ejecuta comandos en la carpeta donde lo abres.</li>
+<li><strong>Codex</strong> ê¢â¬â la herramienta equivalente de OpenAI, tambiêÂ©n en la terminal. El comando <code>codex exec</code> envêÂ­a una solicitud y recibe la respuesta sin abrir la pantalla.</li>
+<li><strong>Agente</strong> ê¢â¬â una IA a la que se le dieron herramientas y que actêÂºa por su cuenta: crea archivos, ejecuta comandos, abre sitios.</li>
+<li><strong>Mod (plugin)</strong> ê¢â¬â un paquete que aêÂ±ade funciones a Claude Code: un panel, un comando nuevo, una regla que se ejecuta antes de cada acciêÂ³n.</li>
+<li><strong>IngenierêÂ­a inversa</strong> ê¢â¬â descubrir cêÂ³mo funciona un programa por dentro observêÂ¡ndolo, sin documentaciêÂ³n oficial.</li>
 </ul>
 </div>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Diagrama de lo que hicieron los videos. Claude Code conecta un cable improvisado con el cliente interno de la aplicaciÃ³n de Codex, que a su vez usa la computadora. El cable improvisado estÃ¡ marcado en rojo con el aviso: se rompe con la prÃ³xima actualizaciÃ³n." class="w-full h-auto" role="img" viewbox="0 0 800 260">
+<svg aria-label="Diagrama de lo que hicieron los videos. Claude Code conecta un cable improvisado con el cliente interno de la aplicaciêÂ³n de Codex, que a su vez usa la computadora. El cable improvisado estêÂ¡ marcado en rojo con el aviso: se rompe con la prêÂ³xima actualizaciêÂ³n." class="w-full h-auto" role="img" viewbox="0 0 800 260">
 <defs>
 <pattern height="32" id="m11-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m11-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -313,56 +313,56 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="435" y="147">de la app de Codex</text>
 <line class="wf-flow" marker-end="url(#m11-arrow-c)" stroke="#38bdf8" stroke-width="2" x1="522" x2="600" y1="130" y2="130"></line>
 <rect class="wf-a" fill="#0b1f2e" height="70" rx="14" stroke="#38bdf8" stroke-width="2" width="155" x="605" y="95"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="682" y="127">ðŸ–±ï¸ uso de la computadora</text>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="682" y="127">ê°Å¸âÂ±ê¯Â¸Â uso de la computadora</text>
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="682" y="147">haz clic, escribe, lee la pantalla</text>
 <rect fill="#2a0f0f" height="36" rx="10" stroke="#f87171" stroke-width="1.8" width="420" x="190" y="200"></rect>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="223">sin contrato pÃºblico: se rompe en la prÃ³xima actualizaciÃ³n de la app</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="223">sin contrato pêÂºblico: se rompe en la prêÂ³xima actualizaciêÂ³n de la app</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> el tramo azul es la parte que ofrece el fabricante (la aplicaciÃ³n que usa la computadora). El tramo rojo punteado es el cable que alguien improvisÃ³ para entrar en ella. Ese cable desaparece cuando se actualiza la aplicaciÃ³n.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> el tramo azul es la parte que ofrece el fabricante (la aplicaciêÂ³n que usa la computadora). El tramo rojo punteado es el cable que alguien improvisêÂ³ para entrar en ella. Ese cable desaparece cuando se actualiza la aplicaciêÂ³n.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¬</div><div class="text-sm font-semibold text-emerald-400">Mods</div><p class="text-xs text-neutral-400 mt-1">lo que mostraron los videos</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§µ</div><div class="text-sm font-semibold text-emerald-400">Sesiones paralelas</div><p class="text-xs text-neutral-400 mt-1">el apodo Â«ThreadsÂ»</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ–±ï¸</div><div class="text-sm font-semibold text-emerald-400">Uso de la computadora</div><p class="text-xs text-neutral-400 mt-1">la IA opera la pantalla</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”§</div><div class="text-sm font-semibold text-emerald-400">Hilo improvisado</div><p class="text-xs text-neutral-400 mt-1">ingenierÃ­a inversa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â¬</div><div class="text-sm font-semibold text-emerald-400">Mods</div><p class="text-xs text-neutral-400 mt-1">lo que mostraron los videos</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âµ</div><div class="text-sm font-semibold text-emerald-400">Sesiones paralelas</div><p class="text-xs text-neutral-400 mt-1">el apodo êÂ«ThreadsêÂ»</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ±ê¯Â¸Â</div><div class="text-sm font-semibold text-emerald-400">Uso de la computadora</div><p class="text-xs text-neutral-400 mt-1">la IA opera la pantalla</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ§</div><div class="text-sm font-semibold text-emerald-400">Hilo improvisado</div><p class="text-xs text-neutral-400 mt-1">ingenierêÂ­a inversa</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold flex-1">Separa el descubrimiento del producto</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">La ingenierÃ­a inversa tiene valor. Demuestra que algo <strong>es posible</strong>, muestra por dÃ³nde se comunica el programa y desmiente el "no se puede" dicho demasiado pronto.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p2">El problema empieza cuando el hallazgo se convierte en el sistema de uso diario. Entonces pasas a depender de algo que el fabricante puede cambiar maÃ±ana sin avisar. La regla de este curso cabe en una lÃ­nea: <strong class="text-emerald-400">la ingenierÃ­a inversa es una tÃ©cnica de descubrimiento, no un producto.</strong></p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t2-p1">La ingenierêÂ­a inversa tiene valor. Demuestra que algo <strong>es posible</strong>, muestra por dêÂ³nde se comunica el programa y desmiente el "no se puede" dicho demasiado pronto.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t2-p2">El problema empieza cuando el hallazgo se convierte en el sistema de uso diario. Entonces pasas a depender de algo que el fabricante puede cambiar maêÂ±ana sin avisar. La regla de este curso cabe en una lêÂ­nea: <strong class="text-emerald-400">la ingenierêÂ­a inversa es una têÂ©cnica de descubrimiento, no un producto.</strong></p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-<h3 class="font-semibold text-emerald-400 mb-3">âœ“ Como descubrimiento (sirve)</h3>
+<h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ Como descubrimiento (sirve)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ“ Muestra que la idea funciona antes de invertir</li>
-<li>âœ“ Revela quÃ© datos intercambia el programa y por dÃ³nde</li>
-<li>âœ“ Genera la pregunta correcta: "Â¿existe una vÃ­a oficial para esto?"</li>
-<li>âœ“ Se ejecuta en una mÃ¡quina de prueba, con la fecha anotada</li>
+<li>ê¢Åâ Muestra que la idea funciona antes de invertir</li>
+<li>ê¢Åâ Revela quêÂ© datos intercambia el programa y por dêÂ³nde</li>
+<li>ê¢Åâ Genera la pregunta correcta: "êÂ¿existe una vêÂ­a oficial para esto?"</li>
+<li>ê¢Åâ Se ejecuta en una mêÂ¡quina de prueba, con la fecha anotada</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">âœ— Como producto (no sirve)</h3>
+<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ Como producto (no sirve)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ— Se rompe con cada actualizaciÃ³n de la aplicaciÃ³n</li>
-<li>âœ— Nadie garantiza que el comportamiento siga igual</li>
-<li>âœ— Puede infringir los tÃ©rminos de uso del proveedor</li>
-<li>âœ— Te conviertes en la Ãºnica persona que sabe arreglarlo</li>
+<li>ê¢Åâ Se rompe con cada actualizaciêÂ³n de la aplicaciêÂ³n</li>
+<li>ê¢Åâ Nadie garantiza que el comportamiento siga igual</li>
+<li>ê¢Åâ Puede infringir los têÂ©rminos de uso del proveedor</li>
+<li>ê¢Åâ Te conviertes en la êÂºnica persona que sabe arreglarlo</li>
 </ul>
 </div>
 </div>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="CronologÃ­a del descubrimiento. Primero, la ingenierÃ­a inversa en el laboratorio demuestra que es posible. DespuÃ©s, la pregunta: Â¿existe una vÃ­a oficial? Si existe, se convierte en el producto. Si no existe, permanece en el laboratorio con fecha y un aviso de que es frÃ¡gil." class="w-full h-auto" role="img" viewbox="0 0 800 220">
+<svg aria-label="CronologêÂ­a del descubrimiento. Primero, la ingenierêÂ­a inversa en el laboratorio demuestra que es posible. DespuêÂ©s, la pregunta: êÂ¿existe una vêÂ­a oficial? Si existe, se convierte en el producto. Si no existe, permanece en el laboratorio con fecha y un aviso de que es frêÂ¡gil." class="w-full h-auto" role="img" viewbox="0 0 800 220">
 <defs>
 <pattern height="32" id="m11b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m11b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -370,166 +370,166 @@
 </defs>
 <rect fill="url(#m11b-grid)" height="220" width="800" x="0" y="0"></rect>
 <rect fill="#1f2937" height="60" rx="12" stroke="#6b7280" stroke-width="2" width="170" x="30" y="80"></rect>
-<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="115" y="106">ðŸ§ª laboratorio</text>
+<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="115" y="106">ê°Å¸Â§Âª laboratorio</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="115" y="125">"se puede hacer"</text>
 <line marker-end="url(#m11b-arrow)" stroke="#34d399" stroke-width="2" x1="202" x2="268" y1="110" y2="110"></line>
 <g filter="url(#m11b-glow)"><rect fill="#0e2018" height="70" rx="14" stroke="#34d399" stroke-width="2" width="200" x="272" y="75"></rect></g>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="372" y="106">Â¿existe una vÃ­a oficial?</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="372" y="126">API Â· MCP Â· CLI Â· plugin</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="372" y="106">êÂ¿existe una vêÂ­a oficial?</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="372" y="126">API êÂ· MCP êÂ· CLI êÂ· plugin</text>
 <line class="wf-flow" stroke="#38bdf8" stroke-width="2" x1="474" x2="560" y1="95" y2="55"></line>
 <rect class="wf-a" fill="#0b1f2e" height="50" rx="12" stroke="#38bdf8" stroke-width="2" width="200" x="562" y="30"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="662" y="60">sÃ­ â†’ se convierte en tu sistema</text>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="662" y="60">sêÂ­ ê¢â â se convierte en tu sistema</text>
 <line stroke="#f87171" stroke-dasharray="4 4" stroke-width="2" x1="474" x2="560" y1="125" y2="165"></line>
 <rect fill="#2a0f0f" height="50" rx="12" stroke="#f87171" stroke-width="2" width="200" x="562" y="140"></rect>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="662" y="163">no â†’ se queda en el laboratorio</text>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="662" y="180">con fecha y etiqueta "frÃ¡gil"</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="662" y="163">no ê¢â â se queda en el laboratorio</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="662" y="180">con fecha y etiqueta "frêÂ¡gil"</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> la ingenierÃ­a inversa entra solo en el primer recuadro. Lo que determina el camino es la caja verde del medio. En la mayorÃ­a de los casos de 2026, la respuesta es Â«sÃ­Â» y tu sistema sigue por la flecha azul.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> la ingenierêÂ­a inversa entra solo en el primer recuadro. Lo que determina el camino es la caja verde del medio. En la mayorêÂ­a de los casos de 2026, la respuesta es êÂ«sêÂ­êÂ» y tu sistema sigue por la flecha azul.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Frase para guardar</h3>
-<p class="text-neutral-300 text-sm">Cuando alguien te muestre un truco impresionante, pregunta: "Â¿es el camino o es la prueba de que existe un camino?". Casi siempre es lo segundo.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Frase para guardar</h3>
+<p class="text-neutral-300 text-sm">Cuando alguien te muestre un truco impresionante, pregunta: "êÂ¿es el camino o es la prueba de que existe un camino?". Casi siempre es lo segundo.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”</div><div class="text-sm font-semibold text-emerald-400">Descubrimiento</div><p class="text-xs text-neutral-400 mt-1">prueba que es posible</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ­</div><div class="text-sm font-semibold text-emerald-400">Producto</div><p class="text-xs text-neutral-400 mt-1">lo que usas todos los dÃ­as</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“œ</div><div class="text-sm font-semibold text-emerald-400">Contrato</div><p class="text-xs text-neutral-400 mt-1">la vÃ­a que mantiene el fabricante</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ·ï¸</div><div class="text-sm font-semibold text-emerald-400">FrÃ¡gil</div><p class="text-xs text-neutral-400 mt-1">etiqueta con fecha</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-emerald-400">Descubrimiento</div><p class="text-xs text-neutral-400 mt-1">prueba que es posible</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ­</div><div class="text-sm font-semibold text-emerald-400">Producto</div><p class="text-xs text-neutral-400 mt-1">lo que usas todos los dêÂ­as</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ</div><div class="text-sm font-semibold text-emerald-400">Contrato</div><p class="text-xs text-neutral-400 mt-1">la vêÂ­a que mantiene el fabricante</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ·ê¯Â¸Â</div><div class="text-sm font-semibold text-emerald-400">FrêÂ¡gil</div><p class="text-xs text-neutral-400 mt-1">etiqueta con fecha</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold flex-1">Conoce las vÃ­as oficiales actuales</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Conoce las vêÂ­as oficiales actuales</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">Lo que los videos hicieron mediante ingenierÃ­a inversa era necesario cuando se grabaron. Hoy, la mayorÃ­a ya tiene <strong class="text-emerald-400">por la vÃ­a oficial</strong>: un comando o recurso que el propio fabricante documenta y mantiene.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p2">La tabla muestra el cambio. La Ãºltima columna indica en quÃ© mÃ³dulo de este curso lo haces con el kit.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t3-p1">Lo que los videos hicieron mediante ingenierêÂ­a inversa era necesario cuando se grabaron. Hoy, la mayorêÂ­a ya tiene <strong class="text-emerald-400">por la vêÂ­a oficial</strong>: un comando o recurso que el propio fabricante documenta y mantiene.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t3-p2">La tabla muestra el cambio. La êÂºltima columna indica en quêÂ© mêÂ³dulo de este curso lo haces con el kit.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">El video hizo</th><th class="px-4 py-3 font-semibold">VÃ­a oficial hoy</th><th class="px-4 py-3 font-semibold">En el curso</th></tr></thead>
+<thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">El video hizo</th><th class="px-4 py-3 font-semibold">VêÂ­a oficial hoy</th><th class="px-4 py-3 font-semibold">En el curso</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Claude llamando a Codex desde dentro de la app</td><td class="px-4 py-3 text-neutral-300"><code>codex exec</code>, envuelto en el puente <code>runtime/pontes/codex-exec.sh</code></td><td class="px-4 py-3 text-neutral-300">2.1</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">"Threads": varias sesiones en paralelo</td><td class="px-4 py-3 text-neutral-300"><code>claude --bg</code> para soltar y <code>claude agents</code> para listar</td><td class="px-4 py-3 text-neutral-300">3.3</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Panel y botones dentro de Claude Code</td><td class="px-4 py-3 text-neutral-300">mods y plugins oficiales de Claude Code</td><td class="px-4 py-3 text-neutral-300">4.3</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Asistente que aprobaba permisos por su cuenta</td><td class="px-4 py-3 text-neutral-300">reglas de permisos en el <code>.claude/settings.json</code> y niveles de autonomÃ­a</td><td class="px-4 py-3 text-neutral-300">4.1</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">IA operando la pantalla</td><td class="px-4 py-3 text-neutral-300">navegador para agentes, con una polÃ­tica escrita</td><td class="px-4 py-3 text-neutral-300">2.4</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Asistente que aprobaba permisos por su cuenta</td><td class="px-4 py-3 text-neutral-300">reglas de permisos en el <code>.claude/settings.json</code> y niveles de autonomêÂ­a</td><td class="px-4 py-3 text-neutral-300">4.1</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">IA operando la pantalla</td><td class="px-4 py-3 text-neutral-300">navegador para agentes, con una polêÂ­tica escrita</td><td class="px-4 py-3 text-neutral-300">2.4</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuÃ© revisar en la tabla:</strong> ninguna fila de la columna del medio depende de "abrir la app por dentro". Todas son instrucciones o configuraciones que publica el fabricante.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuêÂ© revisar en la tabla:</strong> ninguna fila de la columna del medio depende de "abrir la app por dentro". Todas son instrucciones o configuraciones que publica el fabricante.</p>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Â¿Eres nuevo aquÃ­? QuÃ© son Â«vÃ­a oficialÂ» y Â«CLIÂ»</h3>
-<p class="text-neutral-300 text-sm"><strong>VÃ­a oficial</strong> es la vÃ­a que ofrece el fabricante para que otros programas se comuniquen con el suyo, y que se compromete a mantener. <strong>CLI</strong> (interfaz de lÃ­nea de comandos) es un programa que usas escribiendo comandos en la terminal, como <code>claude</code>, <code>codex</code> o <code>git</code>.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> êÂ¿Eres nuevo aquêÂ­? QuêÂ© son êÂ«vêÂ­a oficialêÂ» y êÂ«CLIêÂ»</h3>
+<p class="text-neutral-300 text-sm"><strong>VêÂ­a oficial</strong> es la vêÂ­a que ofrece el fabricante para que otros programas se comuniquen con el suyo, y que se compromete a mantener. <strong>CLI</strong> (interfaz de lêÂ­nea de comandos) es un programa que usas escribiendo comandos en la terminal, como <code>claude</code>, <code>codex</code> o <code>git</code>.</p>
 </div>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ayer: solo se podÃ­a desde dentro</h4><p class="text-neutral-300 text-sm">Sin un comando oficial, la opciÃ³n era observar la app y conectar un cable. TenÃ­a sentido probarlo.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Ayer: solo se podêÂ­a desde dentro</h4><p class="text-neutral-300 text-sm">Sin un comando oficial, la opciêÂ³n era observar la app y conectar un cable. TenêÂ­a sentido probarlo.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hoy: el fabricante publicÃ³ la vÃ­a</h4><p class="text-neutral-300 text-sm">Las sesiones en segundo plano, los plugins y la ejecuciÃ³n sin pantalla: todo se convirtiÃ³ en un recurso documentado.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Hoy: el fabricante publicêÂ³ la vêÂ­a</h4><p class="text-neutral-300 text-sm">Las sesiones en segundo plano, los plugins y la ejecuciêÂ³n sin pantalla: todo se convirtiêÂ³ en un recurso documentado.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">MaÃ±ana: vuelve a comprobar</h4><p class="text-neutral-300 text-sm">Los nombres de los comandos cambian. Por eso el kit incluye un diagnÃ³stico (<code>doctor.mjs</code>) y cada receta tiene una prueba que ejecutas en tu mÃ¡quina.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">MaêÂ±ana: vuelve a comprobar</h4><p class="text-neutral-300 text-sm">Los nombres de los comandos cambian. Por eso el kit incluye un diagnêÂ³stico (<code>doctor.mjs</code>) y cada receta tiene una prueba que ejecutas en tu mêÂ¡quina.</p></div>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âŒ¨ï¸</div><div class="text-sm font-semibold text-emerald-400">codex exec</div><p class="text-xs text-neutral-400 mt-1">Claude le pide a Codex</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§µ</div><div class="text-sm font-semibold text-emerald-400">claude --bg</div><p class="text-xs text-neutral-400 mt-1">sesiones en paralelo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§©</div><div class="text-sm font-semibold text-emerald-400">Plugins</div><p class="text-xs text-neutral-400 mt-1">mods oficiales</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âš™ï¸</div><div class="text-sm font-semibold text-emerald-400">settings.json</div><p class="text-xs text-neutral-400 mt-1">permisos escritos</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢ÅÂ¨ê¯Â¸Â</div><div class="text-sm font-semibold text-emerald-400">codex exec</div><p class="text-xs text-neutral-400 mt-1">Claude le pide a Codex</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âµ</div><div class="text-sm font-semibold text-emerald-400">claude --bg</div><p class="text-xs text-neutral-400 mt-1">sesiones en paralelo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â©</div><div class="text-sm font-semibold text-emerald-400">Plugins</div><p class="text-xs text-neutral-400 mt-1">mods oficiales</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Å¡â¢ê¯Â¸Â</div><div class="text-sm font-semibold text-emerald-400">settings.json</div><p class="text-xs text-neutral-400 mt-1">permisos escritos</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold flex-1">Entiende quÃ© es el kit</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Entiende quêÂ© es el kit</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">O <strong class="text-emerald-400">ARCKHÉ Agent Runtime</strong> es un kit que copias dentro de tu proyecto. Hace que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, con reglas claras sobre lo que pueden hacer por su cuenta.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p2">No es una plataforma ni un servidor. Es una carpeta <code>runtime/</code> con cuatro archivos de reglas, scripts de diagnÃ³stico y verificaciÃ³n, puentes, una protecciÃ³n y siete recetas probadas. Funciona mediante <strong>suscripciÃ³n</strong> de Claude Code y/o de Codex.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t4-p1">O <strong class="text-emerald-400">ARCKHê Agent Runtime</strong> es un kit que copias dentro de tu proyecto. Hace que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, con reglas claras sobre lo que pueden hacer por su cuenta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t4-p2">No es una plataforma ni un servidor. Es una carpeta <code>runtime/</code> con cuatro archivos de reglas, scripts de diagnêÂ³stico y verificaciêÂ³n, puentes, una protecciêÂ³n y siete recetas probadas. Funciona mediante <strong>suscripciêÂ³n</strong> de Claude Code y/o de Codex.</p>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Â¿Eres nuevo aquÃ­? Una suscripciÃ³n no es una API</h3>
-<p class="text-neutral-300 text-sm">A <strong>suscripciÃ³n</strong> es el plan mensual que ya pagas para usar Claude o ChatGPT. Tiene una <strong>cuota</strong>: un lÃ­mite de uso por perÃ­odo. La <strong>API</strong> es otra cuenta, que se cobra segÃºn el uso y estÃ¡ pensada para programadores. El kit funciona solo con la suscripciÃ³n: no necesitas ninguna API de pago.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> êÂ¿Eres nuevo aquêÂ­? Una suscripciêÂ³n no es una API</h3>
+<p class="text-neutral-300 text-sm">A <strong>suscripciêÂ³n</strong> es el plan mensual que ya pagas para usar Claude o ChatGPT. Tiene una <strong>cuota</strong>: un lêÂ­mite de uso por perêÂ­odo. La <strong>API</strong> es otra cuenta, que se cobra segêÂºn el uso y estêÂ¡ pensada para programadores. El kit funciona solo con la suscripciêÂ³n: no necesitas ninguna API de pago.</p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ“ QuÃ© incluye la carpeta (resumen del README del kit)</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ê°Å¸âÂ QuêÂ© incluye la carpeta (resumen del README del kit)</span></div>
 <div class="p-5">
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">runtime/LEIA-ME.md        el ciclo y la escala de vÃ­as
-runtime/CAPACIDADES.md    mapa de las herramientas y por quÃ© vÃ­a
-runtime/POLITICA.md       quÃ© hace el agente por su cuenta, quÃ© consulta antes y quÃ© nunca hace
-runtime/ROTEAMENTO.md     quÃ© modelo usar para cada tarea (ahorra cuota)
-runtime/scripts/          doctor Â· observar Â· verificar
-runtime/pontes/           codex-exec.sh Â· mcp-modelo/
-runtime/mods/             runtime-guarda Â· runtime-painel
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">runtime/LEIA-ME.md        el ciclo y la escala de vêÂ­as
+runtime/CAPACIDADES.md    mapa de las herramientas y por quêÂ© vêÂ­a
+runtime/POLITICA.md       quêÂ© hace el agente por su cuenta, quêÂ© consulta antes y quêÂ© nunca hace
+runtime/ROTEAMENTO.md     quêÂ© modelo usar para cada tarea (ahorra cuota)
+runtime/scripts/          doctor êÂ· observar êÂ· verificar
+runtime/pontes/           codex-exec.sh êÂ· mcp-modelo/
+runtime/mods/             runtime-guarda êÂ· runtime-painel
 runtime/receitas/         R1 a R7, cada una con una Prueba
-AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
-.claude/                  polÃ­tica aplicada, equipo de 3 roles, protecciÃ³n activada</pre>
+AGENTS.md êÂ· CLAUDE.md     Codex y Claude leen las mismas reglas
+.claude/                  polêÂ­tica aplicada, equipo de 3 roles, protecciêÂ³n activada</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">DÃ³nde ver:</strong> <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a>. En el mÃ³dulo 1.2 clonas y ejecutas.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-emerald-400">DêÂ³nde ver:</strong> <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHê-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHê-agent-runtime</a>. En el mêÂ³dulo 1.2 clonas y ejecutas.</div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-emerald-500/30">
-<h3 class="font-semibold text-emerald-400 mb-3">âœ“ El kit es</h3>
+<h3 class="font-semibold text-emerald-400 mb-3">ê¢Åâ El kit es</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ“ Archivos que lees, editas y versionas</li>
-<li>âœ“ Igual para Claude Code y Codex</li>
-<li>âœ“ Recetas con pruebas que puedes ejecutar</li>
-<li>âœ“ Licencia MIT, abierto</li>
+<li>ê¢Åâ Archivos que lees, editas y versionas</li>
+<li>ê¢Åâ Igual para Claude Code y Codex</li>
+<li>ê¢Åâ Recetas con pruebas que puedes ejecutar</li>
+<li>ê¢Åâ Licencia MIT, abierto</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">âœ— El kit no es</h3>
+<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ El kit no es</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ— Un servidor ejecutÃ¡ndose en segundo plano</li>
-<li>âœ— Un panel web para suscribirte</li>
-<li>âœ— Depende de una API de pago</li>
-<li>âœ— Un atajo mediante ingenierÃ­a inversa</li>
+<li>ê¢Åâ Un servidor ejecutêÂ¡ndose en segundo plano</li>
+<li>ê¢Åâ Un panel web para suscribirte</li>
+<li>ê¢Åâ Depende de una API de pago</li>
+<li>ê¢Åâ Un atajo mediante ingenierêÂ­a inversa</li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Por quÃ© archivos y no una aplicaciÃ³n</h3>
-<p class="text-neutral-300 text-sm">Archivo de texto que el agente lee por su cuenta, que tÃº entiendes sin programar y donde Git guarda cada cambio. Cuando la regla cambia, editas una lÃ­nea. NingÃºn proveedor necesita estar en lÃ­nea para que tu kit funcione.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por quêÂ© archivos y no una aplicaciêÂ³n</h3>
+<p class="text-neutral-300 text-sm">Archivo de texto que el agente lee por su cuenta, que têÂº entiendes sin programar y donde Git guarda cada cambio. Cuando la regla cambia, editas una lêÂ­nea. NingêÂºn proveedor necesita estar en lêÂ­nea para que tu kit funcione.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-emerald-400">runtime/</div><p class="text-xs text-neutral-400 mt-1">la carpeta que copias</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“œ</div><div class="text-sm font-semibold text-emerald-400">4 reglas</div><p class="text-xs text-neutral-400 mt-1">LEIA-ME, CAPACIDADES, POLITICA, ROTEAMENTO</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§ª</div><div class="text-sm font-semibold text-emerald-400">7 recetas</div><p class="text-xs text-neutral-400 mt-1">cada una con una prueba</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’³</div><div class="text-sm font-semibold text-emerald-400">SuscripciÃ³n</div><p class="text-xs text-neutral-400 mt-1">sin API de pago</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-emerald-400">runtime/</div><p class="text-xs text-neutral-400 mt-1">la carpeta que copias</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ</div><div class="text-sm font-semibold text-emerald-400">4 reglas</div><p class="text-xs text-neutral-400 mt-1">LEIA-ME, CAPACIDADES, POLITICA, ROTEAMENTO</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âª</div><div class="text-sm font-semibold text-emerald-400">7 recetas</div><p class="text-xs text-neutral-400 mt-1">cada una con una prueba</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ³</div><div class="text-sm font-semibold text-emerald-400">SuscripciêÂ³n</div><p class="text-xs text-neutral-400 mt-1">sin API de pago</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold flex-1">Recorre el ciclo de siete etapas</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">El archivo <code>runtime/LEIA-ME.md</code> organiza todo en un ciclo: <strong class="text-emerald-400">descubrir â†’ conectar â†’ enrutar â†’ ejecutar â†’ observar â†’ verificar â†’ aprender</strong>. Cada etapa tiene un archivo y una pregunta.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p2">Y toda acciÃ³n, en cualquier etapa, pasa por la <code>POLITICA.md</code>: indica quÃ© hace el agente por su cuenta y quÃ© pide antes.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m1-1-t5-p1">El archivo <code>runtime/LEIA-ME.md</code> organiza todo en un ciclo: <strong class="text-emerald-400">descubrir ê¢â â conectar ê¢â â enrutar ê¢â â ejecutar ê¢â â observar ê¢â â verificar ê¢â â aprender</strong>. Cada etapa tiene un archivo y una pregunta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t5-p2">Y toda acciêÂ³n, en cualquier etapa, pasa por la <code>POLITICA.md</code>: indica quêÂ© hace el agente por su cuenta y quêÂ© pide antes.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Ciclo de siete etapas en forma de anillo: descubrir, conectar, enrutar, ejecutar, observar, verificar y aprender, que vuelve a descubrir. En el centro, la polÃ­tica, conectada con todas las etapas." class="w-full h-auto" role="img" viewbox="0 0 800 300">
+<svg aria-label="Ciclo de siete etapas en forma de anillo: descubrir, conectar, enrutar, ejecutar, observar, verificar y aprender, que vuelve a descubrir. En el centro, la polêÂ­tica, conectada con todas las etapas." class="w-full h-auto" role="img" viewbox="0 0 800 300">
 <defs>
 <pattern height="32" id="m11c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m11c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -540,13 +540,13 @@ AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
 <text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="147">POLITICA.md</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="165">se aplica en todas</text>
 <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="340" y="22"></rect><text fill="#bae6fd" x="400" y="44">1 Â· descubrir</text>
-<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="570" y="52"></rect><text fill="#bae6fd" x="630" y="74">2 Â· conectar</text>
-<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="640" y="134"></rect><text fill="#bae6fd" x="700" y="156">3 Â· enrutar</text>
-<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="560" y="214"></rect><text fill="#bae6fd" x="620" y="236">4 Â· ejecutar</text>
-<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="340" y="244"></rect><text fill="#bae6fd" x="400" y="266">5 Â· observar</text>
-<rect fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="120" y="214"></rect><text fill="#bae6fd" x="180" y="236">6 Â· verificar</text>
-<rect fill="#0e2018" height="34" rx="10" stroke="#34d399" stroke-width="2" width="120" x="40" y="134"></rect><text fill="#a7f3d0" x="100" y="156">7 Â· aprender</text>
+<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="340" y="22"></rect><text fill="#bae6fd" x="400" y="44">1 êÂ· descubrir</text>
+<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="570" y="52"></rect><text fill="#bae6fd" x="630" y="74">2 êÂ· conectar</text>
+<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="640" y="134"></rect><text fill="#bae6fd" x="700" y="156">3 êÂ· enrutar</text>
+<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="560" y="214"></rect><text fill="#bae6fd" x="620" y="236">4 êÂ· ejecutar</text>
+<rect class="wf-a" fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="340" y="244"></rect><text fill="#bae6fd" x="400" y="266">5 êÂ· observar</text>
+<rect fill="#0b1f2e" height="34" rx="10" stroke="#38bdf8" stroke-width="2" width="120" x="120" y="214"></rect><text fill="#bae6fd" x="180" y="236">6 êÂ· verificar</text>
+<rect fill="#0e2018" height="34" rx="10" stroke="#34d399" stroke-width="2" width="120" x="40" y="134"></rect><text fill="#a7f3d0" x="100" y="156">7 êÂ· aprender</text>
 </g>
 <g opacity="0.45" stroke="#38bdf8" stroke-width="1.5">
 <line class="wf-flow" x1="400" x2="400" y1="56" y2="122"></line>
@@ -559,62 +559,62 @@ AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
 </g>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> el anillo punteado indica el orden de las etapas, y Â«aprenderÂ» (en verde) devuelve el ciclo al inicio con mejores reglas. Las lÃ­neas hacia el centro muestran que ninguna etapa escapa a la polÃ­tica.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> el anillo punteado indica el orden de las etapas, y êÂ«aprenderêÂ» (en verde) devuelve el ciclo al inicio con mejores reglas. Las lêÂ­neas hacia el centro muestran que ninguna etapa escapa a la polêÂ­tica.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Etapa</th><th class="px-4 py-3 font-semibold">Archivo del kit</th><th class="px-4 py-3 font-semibold">Pregunta</th><th class="px-4 py-3 font-semibold">Ruta de aprendizaje</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Descubrir</td><td class="px-4 py-3 text-neutral-300"><code>CAPACIDADES.md</code></td><td class="px-4 py-3 text-neutral-300">Â¿QuÃ© herramientas existen y por quÃ© vÃ­a llega el agente a ellas?</td><td class="px-4 py-3 text-neutral-300">T1</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Conectar</td><td class="px-4 py-3 text-neutral-300"><code>receitas/</code>, <code>pontes/</code></td><td class="px-4 py-3 text-neutral-300">Â¿CÃ³mo convertir esta vÃ­a en algo que el agente pueda llamar?</td><td class="px-4 py-3 text-neutral-300">T2</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Enrutar</td><td class="px-4 py-3 text-neutral-300"><code>ROTEAMENTO.md</code></td><td class="px-4 py-3 text-neutral-300">Â¿QuÃ© modelo resuelve esto con el menor gasto?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Ejecutar</td><td class="px-4 py-3 text-neutral-300">receta R2</td><td class="px-4 py-3 text-neutral-300">Â¿Un agente solo o un equipo?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Observar / Verificar</td><td class="px-4 py-3 text-neutral-300">criterio Â«comando â†’ salida esperadaÂ»</td><td class="px-4 py-3 text-neutral-300">Â¿CÃ³mo demuestro que funcionÃ³?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Aprender</td><td class="px-4 py-3 text-neutral-300"><code>POLITICA.md</code> (secciÃ³n Aprendizaje)</td><td class="px-4 py-3 text-neutral-300">Â¿QuÃ© cambiar? El agente lo propone y tÃº lo apruebas.</td><td class="px-4 py-3 text-neutral-300">T4</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Descubrir</td><td class="px-4 py-3 text-neutral-300"><code>CAPACIDADES.md</code></td><td class="px-4 py-3 text-neutral-300">êÂ¿QuêÂ© herramientas existen y por quêÂ© vêÂ­a llega el agente a ellas?</td><td class="px-4 py-3 text-neutral-300">T1</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Conectar</td><td class="px-4 py-3 text-neutral-300"><code>receitas/</code>, <code>pontes/</code></td><td class="px-4 py-3 text-neutral-300">êÂ¿CêÂ³mo convertir esta vêÂ­a en algo que el agente pueda llamar?</td><td class="px-4 py-3 text-neutral-300">T2</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Enrutar</td><td class="px-4 py-3 text-neutral-300"><code>ROTEAMENTO.md</code></td><td class="px-4 py-3 text-neutral-300">êÂ¿QuêÂ© modelo resuelve esto con el menor gasto?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Ejecutar</td><td class="px-4 py-3 text-neutral-300">receta R2</td><td class="px-4 py-3 text-neutral-300">êÂ¿Un agente solo o un equipo?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Observar / Verificar</td><td class="px-4 py-3 text-neutral-300">criterio êÂ«comando ê¢â â salida esperadaêÂ»</td><td class="px-4 py-3 text-neutral-300">êÂ¿CêÂ³mo demuestro que funcionêÂ³?</td><td class="px-4 py-3 text-neutral-300">T3</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Aprender</td><td class="px-4 py-3 text-neutral-300"><code>POLITICA.md</code> (secciêÂ³n Aprendizaje)</td><td class="px-4 py-3 text-neutral-300">êÂ¿QuêÂ© cambiar? El agente lo propone y têÂº lo apruebas.</td><td class="px-4 py-3 text-neutral-300">T4</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuÃ© revisar en la tabla:</strong> las preguntas son las mismas que harÃ­as al contratar a alguien: quÃ© existe, cÃ³mo llega, quiÃ©n lo hace, cÃ³mo se verifica y quÃ© mejora.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuêÂ© revisar en la tabla:</strong> las preguntas son las mismas que harêÂ­as al contratar a alguien: quêÂ© existe, cêÂ³mo llega, quiêÂ©n lo hace, cêÂ³mo se verifica y quêÂ© mejora.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> QuÃ© es una Â«pruebaÂ» en el kit</h3>
-<p class="text-neutral-300 text-sm">Toda receta termina con una <strong>Evidencia</strong>: un comando y el texto que debe aparecer. Ejemplo de la receta R1: ejecutar el puente con "Responda apenas PONG" y ver <code>PONG</code>. Si no aparece, no funcionÃ³, aunque el agente diga que sÃ­.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> QuêÂ© es una êÂ«pruebaêÂ» en el kit</h3>
+<p class="text-neutral-300 text-sm">Toda receta termina con una <strong>Evidencia</strong>: un comando y el texto que debe aparecer. Ejemplo de la receta R1: ejecutar el puente con "Responda apenas PONG" y ver <code>PONG</code>. Si no aparece, no funcionêÂ³, aunque el agente diga que sêÂ­.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”„</div><div class="text-sm font-semibold text-emerald-400">Ciclo</div><p class="text-xs text-neutral-400 mt-1">siete etapas que se repiten</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“„</div><div class="text-sm font-semibold text-emerald-400">Un archivo</div><p class="text-xs text-neutral-400 mt-1">por etapa</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ…</div><div class="text-sm font-semibold text-emerald-400">Evidencia</div><p class="text-xs text-neutral-400 mt-1">comando â†’ salida</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸš¦</div><div class="text-sm font-semibold text-emerald-400">PolÃ­tica</div><p class="text-xs text-neutral-400 mt-1">se aplica en todas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-emerald-400">Ciclo</div><p class="text-xs text-neutral-400 mt-1">siete etapas que se repiten</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-emerald-400">Un archivo</div><p class="text-xs text-neutral-400 mt-1">por etapa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¦</div><div class="text-sm font-semibold text-emerald-400">Evidencia</div><p class="text-xs text-neutral-400 mt-1">comando ê¢â â salida</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Â¦</div><div class="text-sm font-semibold text-emerald-400">PolêÂ­tica</div><p class="text-xs text-neutral-400 mt-1">se aplica en todas</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold flex-1">Conoce a Clara, a SÃ´nia y el mapa del curso</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Conoce a Clara, a SêÂ´nia y el mapa del curso</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">Dos personas te acompaÃ±an en el curso. Sus datos son los archivos de ejemplo que ya vienen en el kit, en <code>runtime/exemplos/</code>. AsÃ­, cada comando que ejecutes devuelve exactamente lo que muestra la lecciÃ³n.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t6-p1">Dos personas te acompaêÂ±an en el curso. Sus datos son los archivos de ejemplo que ya vienen en el kit, en <code>runtime/exemplos/</code>. AsêÂ­, cada comando que ejecutes devuelve exactamente lo que muestra la lecciêÂ³n.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ©º</div>
-<h3 class="font-semibold text-lg mb-2">Clara, 47 â€” dueÃ±a de una clÃ­nica</h3>
-<p class="text-neutral-300 text-sm mb-3">La agenda de la clÃ­nica es una hoja de cÃ¡lculo. Atienden la Dra. Ana y el Dr. Bruno. Clara quiere que el agente indique los horarios disponibles sin que nadie tenga que abrir la hoja de cÃ¡lculo.</p>
+<div class="text-3xl mb-3">ê°Å¸Â©Âº</div>
+<h3 class="font-semibold text-lg mb-2">Clara, 47 ê¢â¬â dueêÂ±a de una clêÂ­nica</h3>
+<p class="text-neutral-300 text-sm mb-3">La agenda de la clêÂ­nica es una hoja de cêÂ¡lculo. Atienden la Dra. Ana y el Dr. Bruno. Clara quiere que el agente indique los horarios disponibles sin que nadie tenga que abrir la hoja de cêÂ¡lculo.</p>
 <p class="text-xs text-neutral-400">Archivo: <code>runtime/exemplos/agenda.csv</code></p>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<div class="text-3xl mb-3">ðŸ§¾</div>
-<h3 class="font-semibold text-lg mb-2">SÃ´nia, 51 â€” contadora</h3>
-<p class="text-neutral-300 text-sm mb-3">Su cliente es una distribuidora cuyo ERP no tiene API: solo exporta un CSV de ventas. SÃ´nia quiere el total por cliente sin tener que armar una hoja de cÃ¡lculo a mano cada mes.</p>
+<div class="text-3xl mb-3">ê°Å¸Â§Â¾</div>
+<h3 class="font-semibold text-lg mb-2">SêÂ´nia, 51 ê¢â¬â contadora</h3>
+<p class="text-neutral-300 text-sm mb-3">Su cliente es una distribuidora cuyo ERP no tiene API: solo exporta un CSV de ventas. SêÂ´nia quiere el total por cliente sin tener que armar una hoja de cêÂ¡lculo a mano cada mes.</p>
 <p class="text-xs text-neutral-400">Archivo: <code>runtime/exemplos/erp-vendas.csv</code></p>
 </div>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Â¿Eres nuevo aquÃ­? ERP y CSV</h3>
-<p class="text-neutral-300 text-sm"><strong>ERP</strong> es el sistema de gestiÃ³n de la empresa (ventas, inventario, facturas). <strong>CSV</strong> es una hoja de cÃ¡lculo en texto sin formato: cada lÃ­nea es un registro y las columnas estÃ¡n separadas por comas. Casi todos los sistemas antiguos saben Â«exportar CSVÂ», y eso basta para que el agente lo lea.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> êÂ¿Eres nuevo aquêÂ­? ERP y CSV</h3>
+<p class="text-neutral-300 text-sm"><strong>ERP</strong> es el sistema de gestiêÂ³n de la empresa (ventas, inventario, facturas). <strong>CSV</strong> es una hoja de cêÂ¡lculo en texto sin formato: cada lêÂ­nea es un registro y las columnas estêÂ¡n separadas por comas. Casi todos los sistemas antiguos saben êÂ«exportar CSVêÂ», y eso basta para que el agente lo lea.</p>
 </div>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg aria-label="Escalera de cuatro rutas de izquierda a derecha: T1 descubrir, T2 conectar, T3 enrutar y ejecutar, T4 gobernar y aprender. Al final, el proyecto final: tu puente y tu equipo." class="w-full h-auto" role="img" viewbox="0 0 800 200">
@@ -635,71 +635,71 @@ AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
 <rect class="wf-a" fill="#0b1f2e" height="170" rx="10" stroke="#38bdf8" stroke-width="2" width="110" x="670" y="10"></rect>
 <text fill="#bae6fd" font-weight="600" text-anchor="middle" x="725" y="90">proyecto</text><text fill="#bae6fd" text-anchor="middle" x="725" y="107">final</text>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="105" y="118">estÃ¡s aquÃ­</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="105" y="118">estêÂ¡s aquêÂ­</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CÃ³mo leer el diagrama:</strong> cada nivel depende del anterior. Solo conectas (T2) lo que descubriste (T1), solo formas un equipo (T3) con puentes que funcionan y solo das mÃ¡s libertad al agente (T4) con una polÃ­tica y un registro de fallos.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-1-1#q1">
-<p class="font-medium mb-4">Prueba rÃ¡pida (opcional): Â¿cuÃ¡l es el papel de la ingenierÃ­a inversa en este curso?</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> cada nivel depende del anterior. Solo conectas (T2) lo que descubriste (T1), solo formas un equipo (T3) con puentes que funcionan y solo das mêÂ¡s libertad al agente (T4) con una polêÂ­tica y un registro de fallos.</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-1-1#q1">
+<p class="font-medium mb-4">Prueba rêÂ¡pida (opcional): êÂ¿cuêÂ¡l es el papel de la ingenierêÂ­a inversa en este curso?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Es la forma principal de conectar Claude con Codex.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Es una tÃ©cnica de descubrimiento: demuestra que algo es posible y lleva a la pregunta Â«Â¿existe una vÃ­a oficial?Â».</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">EstÃ¡ prohibida en cualquier situaciÃ³n, incluso en un laboratorio.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Es la forma principal de conectar Claude con Codex.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Es una têÂ©cnica de descubrimiento: demuestra que algo es posible y lleva a la pregunta êÂ«êÂ¿existe una vêÂ­a oficial?êÂ».</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">EstêÂ¡ prohibida en cualquier situaciêÂ³n, incluso en un laboratorio.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ©º</div><div class="text-sm font-semibold text-emerald-400">Clara</div><p class="text-xs text-neutral-400 mt-1">agenda en una hoja de cÃ¡lculo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§¾</div><div class="text-sm font-semibold text-emerald-400">SÃ´nia</div><p class="text-xs text-neutral-400 mt-1">ERP sin API</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸªœ</div><div class="text-sm font-semibold text-emerald-400">4 rutas</div><p class="text-xs text-neutral-400 mt-1">una depende de la otra</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ</div><div class="text-sm font-semibold text-emerald-400">Proyecto final</div><p class="text-xs text-neutral-400 mt-1">tu puente y tu equipo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â©Âº</div><div class="text-sm font-semibold text-emerald-400">Clara</div><p class="text-xs text-neutral-400 mt-1">agenda en una hoja de cêÂ¡lculo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â¾</div><div class="text-sm font-semibold text-emerald-400">SêÂ´nia</div><p class="text-xs text-neutral-400 mt-1">ERP sin API</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂªÅ</div><div class="text-sm font-semibold text-emerald-400">4 rutas</div><p class="text-xs text-neutral-400 mt-1">una depende de la otra</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ</div><div class="text-sm font-semibold text-emerald-400">Proyecto final</div><p class="text-xs text-neutral-400 mt-1">tu puente y tu equipo</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumen del mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumen del mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Los videos demostraron lo posible</strong><span class="text-neutral-400"> â€” por un cable improvisado.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">La ingenierÃ­a inversa es descubrimiento</strong><span class="text-neutral-400"> â€” no es el sistema de uso diario.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Casi todo ya tiene una vÃ­a oficial</strong><span class="text-neutral-400"> â€” codex exec, claude --bg, plugins.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">El kit es una carpeta de archivos</strong><span class="text-neutral-400"> â€” mediante la suscripciÃ³n, sin API de pago.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Siete etapas, una polÃ­tica</strong><span class="text-neutral-400"> â€” y toda receta tiene una prueba.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Los videos demostraron lo posible</strong><span class="text-neutral-400"> ê¢â¬â por un cable improvisado.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">La ingenierêÂ­a inversa es descubrimiento</strong><span class="text-neutral-400"> ê¢â¬â no es el sistema de uso diario.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Casi todo ya tiene una vêÂ­a oficial</strong><span class="text-neutral-400"> ê¢â¬â codex exec, claude --bg, plugins.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">El kit es una carpeta de archivos</strong><span class="text-neutral-400"> ê¢â¬â mediante la suscripciêÂ³n, sin API de pago.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Siete etapas, una polêÂ­tica</strong><span class="text-neutral-400"> ê¢â¬â y toda receta tiene una prueba.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-emerald-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-<p class="text-neutral-300">1.2 â€” Instalar y diagnosticar</p>
+<h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+<p class="text-neutral-300">1.2 ê¢â¬â Instalar y diagnosticar</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-2.html">MÃ³dulo 1.2 â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-2.html">MêÂ³dulo 1.2 ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="Ãndice de la pÃ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SecciÃ³n 1 de 6</span></p>
+<nav aria-label="êÂndice de la pêÂ¡gina" class="sticky top-24" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter="">SecciêÂ³n 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-1">1. Los videos de mods</a></li>
-<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Descubrimiento Ã— producto</a></li>
-<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-3">3. VÃ­as oficiales</a></li>
+<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-2">2. Descubrimiento êâ producto</a></li>
+<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-3">3. VêÂ­as oficiales</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-4">4. El kit</a></li>
 <li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-5">5. El ciclo</a></li>
-<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Clara, SÃ´nia y el mapa</a></li>
+<li><a class="text-neutral-400 hover:text-emerald-400" href="#topico-6">6. Clara, SêÂ´nia y el mapa</a></li>
 </ol>
 </nav>
 </aside>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
+<p>ARCKHê Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHê-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHê-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -710,7 +710,7 @@ AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -731,16 +731,16 @@ AGENTS.md Â· CLAUDE.md     Codex y Claude leen las mismas reglas
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-1-1#q1', { answer: 1, explain: {
-          '0': 'NÃ£o. Para o Claude chamar o Codex existe a via oficial codex exec, que o kit embrulha na ponte codex-exec.sh (mÃ³dulo 2.1).',
-          '1': 'Isso. Ela mostra que dÃ¡, e a pergunta seguinte Ã© sempre: existe via oficial? Se existir, use a oficial.',
-          '2': 'NÃ£o Ã© proibida: ela tem lugar no laboratÃ³rio, numa mÃ¡quina de teste, com data e etiqueta de frÃ¡gil (mÃ³dulo 4.4).'
+        ARCKHê.registerCheck('modulo-1-1#q1', { answer: 1, explain: {
+          '0': 'NêÂ£o. Para o Claude chamar o Codex existe a via oficial codex exec, que o kit embrulha na ponte codex-exec.sh (mêÂ³dulo 2.1).',
+          '1': 'Isso. Ela mostra que dêÂ¡, e a pergunta seguinte êÂ© sempre: existe via oficial? Se existir, use a oficial.',
+          '2': 'NêÂ£o êÂ© proibida: ela tem lugar no laboratêÂ³rio, numa mêÂ¡quina de teste, com data e etiqueta de frêÂ¡gil (mêÂ³dulo 4.4).'
         } });
       }
     });

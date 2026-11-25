@@ -4,42 +4,42 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>Modelo certo, cota rende | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocÃª jÃ¡ tem, pela via mais estÃ¡vel e com regras claras." name="description"/>
+<meta content="agrt" name="ARCKHê-course"/>
+<title>Modelo certo, cota rende | ARCKHê Agent Runtime</title>
+<meta content="Curso gratuito do ARCKHê AI: use o kit ARCKHê Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocêÂª jêÂ¡ tem, pela via mais estêÂ¡vel e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,8 +61,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nÃ£o Ã© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polÃ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trÃªs papÃ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaÃ§Ã£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolÃ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propÃµe, vocÃª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratÃ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -152,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -168,27 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparÃªncia ancorado Ã  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
+    .ARCKHê-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteÃºdo</a>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ”Œ</span>
+<span class="text-2xl">ê°Å¸âÅ</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHÉ.pro" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://ARCKHê.pro" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -203,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">â—·</span><span class="hidden md:inline">Jornada</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
+<span class="ARCKHê-journey-badge" data-count="0" data-ARCKHê-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparÃªncia" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparÃªncia</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHê-appearance-toggle="#aparencia" title="AparêÂªncia" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">SÃ©pia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" id="aparencia">
+<div aria-label="Tema" class="ARCKHê-segment">
+<button data-ARCKHê-set-theme="ARCKHê-dark" type="button">Escuro</button>
+<button data-ARCKHê-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHê-set-theme="sepia" type="button">SêÂ©pia</button>
+<button data-ARCKHê-set-theme="foco" type="button">Foco</button>
+<button data-ARCKHê-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="ARCKHê-segment">
+<button data-ARCKHê-set-font="inter" type="button">Inter</button>
+<button data-ARCKHê-set-font="system" type="button">Sistema</button>
+<button data-ARCKHê-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="ARCKHê-segment">
+<button data-ARCKHê-set-fontscale="100" type="button">A</button>
+<button data-ARCKHê-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHê-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">MÃ©dio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="ARCKHê-segment">
+<button data-ARCKHê-set-linewidth="60" type="button">Estreito</button>
+<button data-ARCKHê-set-linewidth="68" type="button">MêÂ©dio</button>
+<button data-ARCKHê-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortÃ¡vel</button>
+<div aria-label="Entrelinha" class="ARCKHê-segment">
+<button data-ARCKHê-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHê-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
 </div>
 </div>
 </div>
@@ -248,58 +248,58 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-purple-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-purple-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Trilha 3</a><span>/</span>
-<span class="text-purple-400">MÃ³dulo 3.1</span>
+<span class="text-purple-400">MêÂ³dulo 3.1</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-1" data-ARCKHê-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 3.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽšï¸ Modelo certo, cota rende</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Usar sempre o modelo mais forte Ã© como mandar o diretor da empresa conferir carimbo. Funciona, mas acaba com a cota. O <code>ROTEAMENTO.md</code> do kit diz qual modelo chamar para cada tipo de tarefa.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å½Å¡ê¯Â¸Â Modelo certo, cota rende</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Usar sempre o modelo mais forte êÂ© como mandar o diretor da empresa conferir carimbo. Funciona, mas acaba com a cota. O <code>ROTEAMENTO.md</code> do kit diz qual modelo chamar para cada tipo de tarefa.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Base</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Base</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Fundamento</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mÃ³dulo 3.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:3-1" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso do mêÂ³dulo 3.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHê-meter="modulo:3-1" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac="">0 de 6</span><span data-ARCKHê-meter-pct="">0%</span></div>
+<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="conteudo">
+<main class="min-w-0" data-ARCKHê-module="3-1" data-ARCKHê-track="3" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold flex-1">Entenda por que cota nÃ£o Ã© dÃ³lar</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Entenda por que cota nêÂ£o êÂ© dêÂ³lar</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p1">O kit roda pela <strong class="text-purple-400">assinatura</strong> do Claude Code e do Codex. VocÃª paga o plano do mÃªs e ponto. NÃ£o chega fatura por chamada.</p>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p2">Mas a assinatura tem um limite de uso por perÃ­odo: a <strong class="text-purple-400">cota</strong>. Cada pedido ao agente gasta um pedaÃ§o dela. Quando acaba, vocÃª espera o perÃ­odo virar.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t1-p3">A primeira linha do <code>runtime/ROTEAMENTO.md</code> resume o mÃ³dulo: "NÃ£o use sempre o modelo mais forte. Cada chamada consome a cota da sua assinatura."</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t1-p1">O kit roda pela <strong class="text-purple-400">assinatura</strong> do Claude Code e do Codex. VocêÂª paga o plano do mêÂªs e ponto. NêÂ£o chega fatura por chamada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t1-p2">Mas a assinatura tem um limite de uso por perêÂ­odo: a <strong class="text-purple-400">cota</strong>. Cada pedido ao agente gasta um pedaêÂ§o dela. Quando acaba, vocêÂª espera o perêÂ­odo virar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t1-p3">A primeira linha do <code>runtime/ROTEAMENTO.md</code> resume o mêÂ³dulo: "NêÂ£o use sempre o modelo mais forte. Cada chamada consome a cota da sua assinatura."</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? TrÃªs palavras deste mÃ³dulo</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? TrêÂªs palavras deste mêÂ³dulo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Cota</strong> â€” o limite de uso da sua assinatura num perÃ­odo. NÃ£o Ã© dinheiro: Ã© quanto vocÃª ainda pode pedir antes de ter de esperar.</li>
-<li><strong>Modelo</strong> â€” a "cabeÃ§a" da IA que responde. O Claude Code tem vÃ¡rios (<code>opus</code>, <code>sonnet</code>, <code>haiku</code>â€¦), o Codex tambÃ©m. Os mais fortes pensam melhor e gastam mais cota.</li>
-<li><strong>Equivalente de API</strong> â€” quanto a mesma tarefa custaria se fosse cobrada por uso na API. Serve de rÃ©gua para comparar, mesmo que vocÃª nÃ£o pague isso.</li>
+<li><strong>Cota</strong> ê¢â¬â o limite de uso da sua assinatura num perêÂ­odo. NêÂ£o êÂ© dinheiro: êÂ© quanto vocêÂª ainda pode pedir antes de ter de esperar.</li>
+<li><strong>Modelo</strong> ê¢â¬â a "cabeêÂ§a" da IA que responde. O Claude Code tem vêÂ¡rios (<code>opus</code>, <code>sonnet</code>, <code>haiku</code>ê¢â¬Â¦), o Codex tambêÂ©m. Os mais fortes pensam melhor e gastam mais cota.</li>
+<li><strong>Equivalente de API</strong> ê¢â¬â quanto a mesma tarefa custaria se fosse cobrada por uso na API. Serve de rêÂ©gua para comparar, mesmo que vocêÂª nêÂ£o pague isso.</li>
 </ul>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Barra da cota da assinatura sendo consumida por pedidos. Pedidos ao modelo menor ocupam blocos curtos; pedidos ao modelo mais forte ocupam blocos longos. No fim da barra, o aviso: cota acabou, espere o perÃ­odo virar." class="w-full h-auto" role="img" viewbox="0 0 800 230">
+<svg aria-label="Barra da cota da assinatura sendo consumida por pedidos. Pedidos ao modelo menor ocupam blocos curtos; pedidos ao modelo mais forte ocupam blocos longos. No fim da barra, o aviso: cota acabou, espere o perêÂ­odo virar." class="w-full h-auto" role="img" viewbox="0 0 800 230">
 <defs>
 <pattern height="32" id="m31-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m31-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 </defs>
 <rect fill="url(#m31-grid)" height="230" width="800" x="0" y="0"></rect>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="40" y="45">Cota do perÃ­odo (a sua assinatura)</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="40" y="45">Cota do perêÂ­odo (a sua assinatura)</text>
 <g filter="url(#m31-glow)"><rect fill="#1e1233" height="56" rx="12" stroke="#c084fc" stroke-width="2" width="720" x="40" y="62"></rect></g>
 <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
 <rect class="wf-a" fill="#0b1f2e" height="40" rx="6" stroke="#38bdf8" stroke-width="1.5" width="40" x="48" y="70"></rect><text fill="#bae6fd" x="68" y="94">m</text>
@@ -307,77 +307,77 @@
 <rect fill="#1e1233" height="40" rx="6" stroke="#c084fc" stroke-width="1.5" width="90" x="140" y="70"></rect><text fill="#e9d5ff" x="185" y="94">executor</text>
 <rect fill="#0b1f2e" height="40" rx="6" stroke="#38bdf8" stroke-width="1.5" width="40" x="236" y="70"></rect><text fill="#bae6fd" x="256" y="94">m</text>
 <rect fill="#2a0f0f" height="40" rx="6" stroke="#f87171" stroke-width="1.5" width="250" x="282" y="70"></rect><text fill="#fca5a5" x="407" y="94">super para uma tarefa simples</text>
-<rect fill="#2a0f0f" height="40" rx="6" stroke="#f87171" stroke-width="1.5" width="214" x="538" y="70"></rect><text fill="#fca5a5" x="645" y="94">super de novoâ€¦</text>
+<rect fill="#2a0f0f" height="40" rx="6" stroke="#f87171" stroke-width="1.5" width="214" x="538" y="70"></rect><text fill="#fca5a5" x="645" y="94">super de novoê¢â¬Â¦</text>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="40" y="150">m = modelo menor: bloco curto Â· executor: bloco mÃ©dio Â· super: bloco longo</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" x="40" y="150">m = modelo menor: bloco curto êÂ· executor: bloco mêÂ©dio êÂ· super: bloco longo</text>
 <rect fill="#2a0f0f" height="40" rx="10" stroke="#f87171" stroke-width="1.8" width="300" x="460" y="168"></rect>
-<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="610" y="193">cota acabou: espere o perÃ­odo virar</text>
+<text fill="#fca5a5" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="610" y="193">cota acabou: espere o perêÂ­odo virar</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a barra roxa Ã© a cota. Os blocos azuis curtos sÃ£o pedidos ao modelo menor; os vermelhos longos sÃ£o o modelo mais forte usado sem necessidade. Duas chamadas desnecessÃ¡rias ao topo comem mais que vÃ¡rias tarefas certas. Os tamanhos sÃ£o ilustrativos, nÃ£o medidas.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a barra roxa êÂ© a cota. Os blocos azuis curtos sêÂ£o pedidos ao modelo menor; os vermelhos longos sêÂ£o o modelo mais forte usado sem necessidade. Duas chamadas desnecessêÂ¡rias ao topo comem mais que vêÂ¡rias tarefas certas. Os tamanhos sêÂ£o ilustrativos, nêÂ£o medidas.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-<h3 class="font-semibold text-purple-400 mb-3">âœ“ Cota (o que vocÃª tem)</h3>
+<h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ Cota (o que vocêÂª tem)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ“ Vem com a assinatura que vocÃª jÃ¡ paga</li>
-<li>âœ“ Acaba, mas volta no perÃ­odo seguinte</li>
-<li>âœ“ Rende mais quando cada tarefa usa o modelo certo</li>
-<li>âœ“ Ã‰ o que o kit inteiro usa</li>
+<li>ê¢Åâ Vem com a assinatura que vocêÂª jêÂ¡ paga</li>
+<li>ê¢Åâ Acaba, mas volta no perêÂ­odo seguinte</li>
+<li>ê¢Åâ Rende mais quando cada tarefa usa o modelo certo</li>
+<li>ê¢Åâ êâ° o que o kit inteiro usa</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">âœ— DÃ³lar de API (o que vocÃª nÃ£o precisa)</h3>
+<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ DêÂ³lar de API (o que vocêÂª nêÂ£o precisa)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ— Conta separada, cobrada por uso</li>
-<li>âœ— NÃ£o volta: o que gastou, pagou</li>
-<li>âœ— Nenhuma receita do kit depende dela</li>
-<li>âœ— No curso aparece sÃ³ como rÃ©gua de comparaÃ§Ã£o</li>
+<li>ê¢Åâ Conta separada, cobrada por uso</li>
+<li>ê¢Åâ NêÂ£o volta: o que gastou, pagou</li>
+<li>ê¢Åâ Nenhuma receita do kit depende dela</li>
+<li>ê¢Åâ No curso aparece sêÂ³ como rêÂ©gua de comparaêÂ§êÂ£o</li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Um nÃºmero real para ter noÃ§Ã£o</h3>
-<p class="text-neutral-300 text-sm">O CHANGELOG do kit registra que o time de trÃªs papÃ©is (mÃ³dulo 3.2), criando um arquivo de uma frase, gastou o equivalente a <strong>~US$ 0,73 de API</strong>. Na assinatura isso Ã© cota, nÃ£o cobranÃ§a. Mas mostra que atÃ© uma tarefa minÃºscula tem peso quando chama modelos grandes.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Um nêÂºmero real para ter noêÂ§êÂ£o</h3>
+<p class="text-neutral-300 text-sm">O CHANGELOG do kit registra que o time de trêÂªs papêÂ©is (mêÂ³dulo 3.2), criando um arquivo de uma frase, gastou o equivalente a <strong>~US$ 0,73 de API</strong>. Na assinatura isso êÂ© cota, nêÂ£o cobranêÂ§a. Mas mostra que atêÂ© uma tarefa minêÂºscula tem peso quando chama modelos grandes.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’³</div><div class="text-sm font-semibold text-purple-400">Assinatura</div><p class="text-xs text-neutral-400 mt-1">plano mensal</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â³</div><div class="text-sm font-semibold text-purple-400">Cota</div><p class="text-xs text-neutral-400 mt-1">limite por perÃ­odo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-purple-400">Equivalente</div><p class="text-xs text-neutral-400 mt-1">rÃ©gua, nÃ£o fatura</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽšï¸</div><div class="text-sm font-semibold text-purple-400">Roteamento</div><p class="text-xs text-neutral-400 mt-1">modelo por tarefa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ³</div><div class="text-sm font-semibold text-purple-400">Assinatura</div><p class="text-xs text-neutral-400 mt-1">plano mensal</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢ÂÂ³</div><div class="text-sm font-semibold text-purple-400">Cota</div><p class="text-xs text-neutral-400 mt-1">limite por perêÂ­odo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-purple-400">Equivalente</div><p class="text-xs text-neutral-400 mt-1">rêÂ©gua, nêÂ£o fatura</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">Roteamento</div><p class="text-xs text-neutral-400 mt-1">modelo por tarefa</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold flex-1">Leia os quatro nÃ­veis de modelo</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Leia os quatro nêÂ­veis de modelo</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p1">O kit nÃ£o fala em nomes de modelo soltos. Fala em <strong class="text-purple-400">nÃ­vel de modelo</strong>: super, topo, executor e menor. Cada nÃ­vel diz <em>quando</em> usar e aponta o modelo no Claude Code, no Codex e no seu computador.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t2-p2">Esta Ã© a tabela do <code>runtime/ROTEAMENTO.md</code>, copiada do kit:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t2-p1">O kit nêÂ£o fala em nomes de modelo soltos. Fala em <strong class="text-purple-400">nêÂ­vel de modelo</strong>: super, topo, executor e menor. Cada nêÂ­vel diz <em>quando</em> usar e aponta o modelo no Claude Code, no Codex e no seu computador.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t2-p2">Esta êÂ© a tabela do <code>runtime/ROTEAMENTO.md</code>, copiada do kit:</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">NÃ­vel</th><th class="px-4 py-3 font-semibold">Quando</th><th class="px-4 py-3 font-semibold">Claude Code</th><th class="px-4 py-3 font-semibold">Codex</th><th class="px-4 py-3 font-semibold">Local (grÃ¡tis, Ollama)</th></tr></thead>
+<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">NêÂ­vel</th><th class="px-4 py-3 font-semibold">Quando</th><th class="px-4 py-3 font-semibold">Claude Code</th><th class="px-4 py-3 font-semibold">Codex</th><th class="px-4 py-3 font-semibold">Local (grêÂ¡tis, Ollama)</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">super</td><td class="px-4 py-3 text-neutral-300">raro: problema difÃ­cil, decisÃ£o grande</td><td class="px-4 py-3 text-neutral-300"><code>fable</code> Â· esforÃ§o alto</td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-astra</code> Â· high</td><td class="px-4 py-3 text-neutral-300">â€”</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">topo</td><td class="px-4 py-3 text-neutral-300">planejar, decidir, revisar o difÃ­cil</td><td class="px-4 py-3 text-neutral-300"><code>opus</code> Â· mÃ©dio</td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-astra</code> Â· medium</td><td class="px-4 py-3 text-neutral-300"><code>qwen3.8:27b</code></td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">executor</td><td class="px-4 py-3 text-neutral-300">fazer o trabalho do dia a dia</td><td class="px-4 py-3 text-neutral-300"><code>opus</code> Â· baixo / <code>sonnet</code></td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-sol</code> Â· low</td><td class="px-4 py-3 text-neutral-300"><code>qwen3.8:27b</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">super</td><td class="px-4 py-3 text-neutral-300">raro: problema difêÂ­cil, decisêÂ£o grande</td><td class="px-4 py-3 text-neutral-300"><code>fable</code> êÂ· esforêÂ§o alto</td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-astra</code> êÂ· high</td><td class="px-4 py-3 text-neutral-300">ê¢â¬â</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">topo</td><td class="px-4 py-3 text-neutral-300">planejar, decidir, revisar o difêÂ­cil</td><td class="px-4 py-3 text-neutral-300"><code>opus</code> êÂ· mêÂ©dio</td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-astra</code> êÂ· medium</td><td class="px-4 py-3 text-neutral-300"><code>qwen3.8:27b</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">executor</td><td class="px-4 py-3 text-neutral-300">fazer o trabalho do dia a dia</td><td class="px-4 py-3 text-neutral-300"><code>opus</code> êÂ· baixo / <code>sonnet</code></td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-sol</code> êÂ· low</td><td class="px-4 py-3 text-neutral-300"><code>qwen3.8:27b</code></td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">menor</td><td class="px-4 py-3 text-neutral-300">triagem, formatar, checar</td><td class="px-4 py-3 text-neutral-300"><code>haiku</code> / <code>sonnet</code></td><td class="px-4 py-3 text-neutral-300"><code>gpt-6-luna</code></td><td class="px-4 py-3 text-neutral-300"><code>llama3.2</code></td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a coluna "Quando" Ã© a que vocÃª usa no dia a dia. As trÃªs da direita sÃ³ dizem qual nome digitar em cada ferramenta. Note que <code>gpt-6-luna</code>, o padrÃ£o da ponte do mÃ³dulo 2.1, Ã© o nÃ­vel menor.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> a coluna "Quando" êÂ© a que vocêÂª usa no dia a dia. As trêÂªs da direita sêÂ³ dizem qual nome digitar em cada ferramenta. Note que <code>gpt-6-luna</code>, o padrêÂ£o da ponte do mêÂ³dulo 2.1, êÂ© o nêÂ­vel menor.</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? "EsforÃ§o" e "Local"</h3>
-<p class="text-neutral-300 text-sm"><strong>EsforÃ§o</strong> Ã© quanto o modelo pensa antes de responder (baixo, mÃ©dio, alto). O mesmo modelo com esforÃ§o alto pensa mais e gasta mais cota. <strong>Local</strong> Ã© um modelo que roda no seu prÃ³prio computador pelo Ollama: nÃ£o gasta cota nenhuma, mas depende da sua mÃ¡quina aguentar. O doctor mostra se vocÃª tem Ollama (linha <code>ollama</code>, marcada como opcional).</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? "EsforêÂ§o" e "Local"</h3>
+<p class="text-neutral-300 text-sm"><strong>EsforêÂ§o</strong> êÂ© quanto o modelo pensa antes de responder (baixo, mêÂ©dio, alto). O mesmo modelo com esforêÂ§o alto pensa mais e gasta mais cota. <strong>Local</strong> êÂ© um modelo que roda no seu prêÂ³prio computador pelo Ollama: nêÂ£o gasta cota nenhuma, mas depende da sua mêÂ¡quina aguentar. O doctor mostra se vocêÂª tem Ollama (linha <code>ollama</code>, marcada como opcional).</p>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Escada de quatro nÃ­veis de modelo. Embaixo, o menor, para triagem, formatar e checar, Ã© o degrau mais largo e mais usado. Acima, o executor, para o trabalho do dia a dia. Depois o topo, para planejar e revisar o difÃ­cil. No alto, o super, degrau estreito, para casos raros." class="w-full h-auto" role="img" viewbox="0 0 800 250">
+<svg aria-label="Escada de quatro nêÂ­veis de modelo. Embaixo, o menor, para triagem, formatar e checar, êÂ© o degrau mais largo e mais usado. Acima, o executor, para o trabalho do dia a dia. Depois o topo, para planejar e revisar o difêÂ­cil. No alto, o super, degrau estreito, para casos raros." class="w-full h-auto" role="img" viewbox="0 0 800 250">
 <defs>
 <pattern height="32" id="m31b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m31b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -387,96 +387,96 @@
 <rect fill="#2a0f0f" height="42" rx="10" stroke="#f87171" stroke-width="2" width="160" x="320" y="20"></rect>
 <text fill="#fca5a5" font-weight="600" text-anchor="middle" x="400" y="38">super</text><text fill="#fca5a5" font-size="10" text-anchor="middle" x="400" y="54">raro</text>
 <rect fill="#1f2937" height="42" rx="10" stroke="#6b7280" stroke-width="2" width="300" x="250" y="72"></rect>
-<text fill="#e5e7eb" font-weight="600" text-anchor="middle" x="400" y="90">topo</text><text fill="#9ca3af" font-size="10" text-anchor="middle" x="400" y="106">planejar, decidir, revisar o difÃ­cil</text>
+<text fill="#e5e7eb" font-weight="600" text-anchor="middle" x="400" y="90">topo</text><text fill="#9ca3af" font-size="10" text-anchor="middle" x="400" y="106">planejar, decidir, revisar o difêÂ­cil</text>
 <rect class="wf-a" fill="#0b1f2e" height="42" rx="10" stroke="#38bdf8" stroke-width="2" width="460" x="170" y="124"></rect>
 <text fill="#bae6fd" font-weight="600" text-anchor="middle" x="400" y="142">executor</text><text fill="#7dd3fc" font-size="10" text-anchor="middle" x="400" y="158">o trabalho do dia a dia</text>
 <g filter="url(#m31b-glow)"><rect fill="#1e1233" height="48" rx="12" stroke="#c084fc" stroke-width="2" width="640" x="80" y="176"></rect></g>
-<text fill="#c084fc" font-size="14" font-weight="600" text-anchor="middle" x="400" y="197">menor</text><text fill="#e9d5ff" font-size="11" text-anchor="middle" x="400" y="214">triagem, formatar, checar â€” comece aqui</text>
+<text fill="#c084fc" font-size="14" font-weight="600" text-anchor="middle" x="400" y="197">menor</text><text fill="#e9d5ff" font-size="11" text-anchor="middle" x="400" y="214">triagem, formatar, checar ê¢â¬â comece aqui</text>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="end" x="740" y="40">mais cota por chamada â†‘</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="end" x="740" y="240">mais usado â†“</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="end" x="740" y="40">mais cota por chamada ê¢â â</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="end" x="740" y="240">mais usado ê¢â â</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a largura do degrau Ã© quanto ele deve aparecer no seu dia. O menor (roxo, com brilho) Ã© a base larga. O super, vermelho e estreito, Ã© exceÃ§Ã£o: se ele aparece toda hora, algo estÃ¡ errado no roteamento.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a largura do degrau êÂ© quanto ele deve aparecer no seu dia. O menor (roxo, com brilho) êÂ© a base larga. O super, vermelho e estreito, êÂ© exceêÂ§êÂ£o: se ele aparece toda hora, algo estêÂ¡ errado no roteamento.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”º</div><div class="text-sm font-semibold text-purple-400">super</div><p class="text-xs text-neutral-400 mt-1">decisÃ£o grande</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§ </div><div class="text-sm font-semibold text-purple-400">topo</div><p class="text-xs text-neutral-400 mt-1">planejar e revisar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ› ï¸</div><div class="text-sm font-semibold text-purple-400">executor</div><p class="text-xs text-neutral-400 mt-1">fazer</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”Ž</div><div class="text-sm font-semibold text-purple-400">menor</div><p class="text-xs text-neutral-400 mt-1">triar e checar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂº</div><div class="text-sm font-semibold text-purple-400">super</div><p class="text-xs text-neutral-400 mt-1">decisêÂ£o grande</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Â </div><div class="text-sm font-semibold text-purple-400">topo</div><p class="text-xs text-neutral-400 mt-1">planejar e revisar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âºÂ ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">executor</div><p class="text-xs text-neutral-400 mt-1">fazer</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ½</div><div class="text-sm font-semibold text-purple-400">menor</div><p class="text-xs text-neutral-400 mt-1">triar e checar</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold flex-1">Comece pelo menor que resolve</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p1">Regra 1 do roteamento: <strong class="text-purple-400">"Comece no menor que resolve; suba sÃ³ se errar."</strong> O <code>AGENTS.md</code> do kit repete isso para os dois agentes: "use o menor modelo que resolve".</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p2">Na prÃ¡tica, vocÃª sobe um degrau por vez, e sÃ³ com motivo: o menor errou, deixou passar algo ou nÃ£o deu conta do tamanho.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t3-p1">Regra 1 do roteamento: <strong class="text-purple-400">"Comece no menor que resolve; suba sêÂ³ se errar."</strong> O <code>AGENTS.md</code> do kit repete isso para os dois agentes: "use o menor modelo que resolve".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t3-p2">Na prêÂ¡tica, vocêÂª sobe um degrau por vez, e sêÂ³ com motivo: o menor errou, deixou passar algo ou nêÂ£o deu conta do tamanho.</p>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Menor: formatar e checar</h4><p class="text-neutral-300 text-sm">Clara quer a lista de horÃ¡rios livres em formato de mensagem. Isso Ã© formatar: nÃ­vel menor.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Menor: formatar e checar</h4><p class="text-neutral-300 text-sm">Clara quer a lista de horêÂ¡rios livres em formato de mensagem. Isso êÂ© formatar: nêÂ­vel menor.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Errou? Executor</h4><p class="text-neutral-300 text-sm">SÃ´nia pede o total por cliente do CSV do ERP. Se o menor somar errado, sobe para o executor. A conta certa ela confere Ã  mÃ£o (mÃ³dulo 2.3).</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Errou? Executor</h4><p class="text-neutral-300 text-sm">SêÂ´nia pede o total por cliente do CSV do ERP. Se o menor somar errado, sobe para o executor. A conta certa ela confere êÂ  mêÂ£o (mêÂ³dulo 2.3).</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">DecisÃ£o? Topo</h4><p class="text-neutral-300 text-sm">"Como ligo o ERP sem API ao agente?" Ã© planejar e decidir. AÃ­ o topo se paga.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">DecisêÂ£o? Topo</h4><p class="text-neutral-300 text-sm">"Como ligo o ERP sem API ao agente?" êÂ© planejar e decidir. AêÂ­ o topo se paga.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Super: sÃ³ se o topo travar</h4><p class="text-neutral-300 text-sm">Problema difÃ­cil de verdade, decisÃ£o grande. Raro, como diz a tabela.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Super: sêÂ³ se o topo travar</h4><p class="text-neutral-300 text-sm">Problema difêÂ­cil de verdade, decisêÂ£o grande. Raro, como diz a tabela.</p></div>
 </div>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t3-p3">A ponte do Codex jÃ¡ nasce assim: sem vocÃª dizer nada, ela usa <code>gpt-6-luna</code>, o nÃ­vel menor. Para subir, vocÃª troca a variÃ¡vel <code>CODEX_MODELO</code> sÃ³ naquela chamada.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t3-p3">A ponte do Codex jêÂ¡ nasce assim: sem vocêÂª dizer nada, ela usa <code>gpt-6-luna</code>, o nêÂ­vel menor. Para subir, vocêÂª troca a variêÂ¡vel <code>CODEX_MODELO</code> sêÂ³ naquela chamada.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: chamar o Codex no nÃ­vel menor e saber como subir um degrau</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: chamar o Codex no nêÂ­vel menor e saber como subir um degrau</span></div>
 <div class="p-5">
-<p class="text-sm text-neutral-400 mb-3">No terminal, dentro da pasta do kit (ponte do mÃ³dulo 2.1, jÃ¡ com <code>chmod +x</code>):</p>
+<p class="text-sm text-neutral-400 mb-3">No terminal, dentro da pasta do kit (ponte do mêÂ³dulo 2.1, jêÂ¡ com <code>chmod +x</code>):</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">runtime/pontes/codex-exec.sh "Responda apenas PONG"</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Resultado provado no CHANGELOG 0.1.0:</p>
 <pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">PONG</pre>
-<p class="text-sm text-neutral-400 mt-4 mb-3">Para subir ao nÃ­vel executor do Codex sÃ³ nesta chamada, ponha a variÃ¡vel na frente:</p>
+<p class="text-sm text-neutral-400 mt-4 mb-3">Para subir ao nêÂ­vel executor do Codex sêÂ³ nesta chamada, ponha a variêÂ¡vel na frente:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">CODEX_MODELO=gpt-6-sol runtime/pontes/codex-exec.sh "Responda apenas PONG"</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a primeira chamada devolve <code>PONG</code> usando o padrÃ£o <code>gpt-6-luna</code>. A variÃ¡vel vale sÃ³ para a linha em que aparece; a prÃ³xima chamada volta ao menor.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a primeira chamada devolve <code>PONG</code> usando o padrêÂ£o <code>gpt-6-luna</code>. A variêÂ¡vel vale sêÂ³ para a linha em que aparece; a prêÂ³xima chamada volta ao menor.</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Suba com motivo escrito</h3>
-<p class="text-neutral-300 text-sm">Quando subir de nÃ­vel, anote por quÃª numa linha ("menor somou errado o total da Padaria Lua"). Depois de algumas semanas, essas linhas mostram quais tarefas merecem nascer num nÃ­vel acima.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Suba com motivo escrito</h3>
+<p class="text-neutral-300 text-sm">Quando subir de nêÂ­vel, anote por quêÂª numa linha ("menor somou errado o total da Padaria Lua"). Depois de algumas semanas, essas linhas mostram quais tarefas merecem nascer num nêÂ­vel acima.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â¬‡ï¸</div><div class="text-sm font-semibold text-purple-400">Comece embaixo</div><p class="text-xs text-neutral-400 mt-1">regra 1</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â¬†ï¸</div><div class="text-sm font-semibold text-purple-400">Suba se errar</div><p class="text-xs text-neutral-400 mt-1">um degrau por vez</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŒ™</div><div class="text-sm font-semibold text-purple-400">gpt-6-luna</div><p class="text-xs text-neutral-400 mt-1">padrÃ£o da ponte</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”§</div><div class="text-sm font-semibold text-purple-400">CODEX_MODELO</div><p class="text-xs text-neutral-400 mt-1">troca por chamada</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Â¬â¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">Comece embaixo</div><p class="text-xs text-neutral-400 mt-1">regra 1</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Â¬â ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">Suba se errar</div><p class="text-xs text-neutral-400 mt-1">um degrau por vez</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Åâ¢</div><div class="text-sm font-semibold text-purple-400">gpt-6-luna</div><p class="text-xs text-neutral-400 mt-1">padrêÂ£o da ponte</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ§</div><div class="text-sm font-semibold text-purple-400">CODEX_MODELO</div><p class="text-xs text-neutral-400 mt-1">troca por chamada</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold flex-1">PeÃ§a revisÃ£o a outro modelo</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">PeêÂ§a revisêÂ£o a outro modelo</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p1">Regra 3: <strong class="text-purple-400">"RevisÃ£o por outro modelo (ex.: Claude faz, Codex revisa â€” receita R1) pega erros que o mesmo modelo nÃ£o vÃª."</strong></p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t4-p2">Ã‰ a mesma lÃ³gica de pedir a um colega para reler o seu texto. Quem escreveu tende a ler o que quis escrever, nÃ£o o que estÃ¡ lÃ¡. Um modelo de outra empresa tem outros pontos cegos.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t4-p1">Regra 3: <strong class="text-purple-400">"RevisêÂ£o por outro modelo (ex.: Claude faz, Codex revisa ê¢â¬â receita R1) pega erros que o mesmo modelo nêÂ£o vêÂª."</strong></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t4-p2">êâ° a mesma lêÂ³gica de pedir a um colega para reler o seu texto. Quem escreveu tende a ler o que quis escrever, nêÂ£o o que estêÂ¡ lêÂ¡. Um modelo de outra empresa tem outros pontos cegos.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Fluxo de revisÃ£o cruzada. O Claude faz o trabalho e manda pela ponte codex-exec ao Codex, que revisa em modo sÃ³ leitura. A revisÃ£o volta ao Claude, que compara com a opiniÃ£o dele e entrega a vocÃª uma resposta combinada." class="w-full h-auto" role="img" viewbox="0 0 800 220">
+<svg aria-label="Fluxo de revisêÂ£o cruzada. O Claude faz o trabalho e manda pela ponte codex-exec ao Codex, que revisa em modo sêÂ³ leitura. A revisêÂ£o volta ao Claude, que compara com a opiniêÂ£o dele e entrega a vocêÂª uma resposta combinada." class="w-full h-auto" role="img" viewbox="0 0 800 220">
 <defs>
 <pattern height="32" id="m31c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m31c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -491,119 +491,119 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="265" y="82">codex-exec.sh</text>
 <rect class="wf-a" fill="#0b1f2e" height="70" rx="14" stroke="#38bdf8" stroke-width="2" width="170" x="322" y="70"></rect>
 <text fill="#bae6fd" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="407" y="100">Codex revisa</text>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="407" y="120">sÃ³ leitura (N4)</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="407" y="120">sêÂ³ leitura (N4)</text>
 <path d="M407,142 C 407,190 125,190 125,145" fill="none" marker-end="url(#m31c-arrow-p)" stroke="#c084fc" stroke-dasharray="5 5" stroke-width="2"></path>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="266" y="200">a revisÃ£o volta</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="266" y="200">a revisêÂ£o volta</text>
 <line marker-end="url(#m31c-arrow-p)" stroke="#c084fc" stroke-width="2" x1="494" x2="590" y1="105" y2="105"></line>
 <rect fill="#1f2937" height="70" rx="14" stroke="#6b7280" stroke-width="2" width="170" x="595" y="70"></rect>
-<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="680" y="100">vocÃª recebe</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="680" y="120">as duas opiniÃµes</text>
+<text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="680" y="100">vocêÂª recebe</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="680" y="120">as duas opiniêÂµes</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a seta azul Ã© a ponte do mÃ³dulo 2.1 levando o pedido ao Codex. A curva roxa tracejada Ã© a revisÃ£o voltando. O Codex sÃ³ lÃª: quem decide o que fica Ã© o Claude, e no fim vocÃª.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a seta azul êÂ© a ponte do mêÂ³dulo 2.1 levando o pedido ao Codex. A curva roxa tracejada êÂ© a revisêÂ£o voltando. O Codex sêÂ³ lêÂª: quem decide o que fica êÂ© o Claude, e no fim vocêÂª.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: segunda opiniÃ£o de outro modelo sem sair do Claude</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: segunda opiniêÂ£o de outro modelo sem sair do Claude</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abra <code>claude</code> na pasta do kit e cole (prompt da receita R1):</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use runtime/pontes/codex-exec.sh para pedir ao Codex uma revisÃ£o do arquivo README.md: o que estÃ¡ confuso para um iniciante? Depois compare com a sua opiniÃ£o.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use runtime/pontes/codex-exec.sh para pedir ao Codex uma revisêÂ£o do arquivo README.md: o que estêÂ¡ confuso para um iniciante? Depois compare com a sua opiniêÂ£o.</pre>
 </div>
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> o Claude pede para rodar a ponte, mostra o que o Codex respondeu e depois separa onde os dois concordam e onde discordam.</div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-<h3 class="font-semibold text-purple-400 mb-3">âœ“ RevisÃ£o por outro modelo</h3>
+<h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ RevisêÂ£o por outro modelo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ“ Pontos cegos diferentes se cancelam</li>
-<li>âœ“ O revisor pode ser de nÃ­vel menor</li>
-<li>âœ“ DiscordÃ¢ncia vira pergunta para vocÃª</li>
-<li>âœ“ JÃ¡ vem pronta na ponte do kit</li>
+<li>ê¢Åâ Pontos cegos diferentes se cancelam</li>
+<li>ê¢Åâ O revisor pode ser de nêÂ­vel menor</li>
+<li>ê¢Åâ DiscordêÂ¢ncia vira pergunta para vocêÂª</li>
+<li>ê¢Åâ JêÂ¡ vem pronta na ponte do kit</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">âœ— O mesmo modelo revisando a si</h3>
+<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ O mesmo modelo revisando a si</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>âœ— Tende a concordar com o que acabou de fazer</li>
-<li>âœ— Repete o mesmo erro de leitura</li>
-<li>âœ— DÃ¡ falsa sensaÃ§Ã£o de "conferido"</li>
-<li>âœ— Gasta cota sem acrescentar olhar novo</li>
+<li>ê¢Åâ Tende a concordar com o que acabou de fazer</li>
+<li>ê¢Åâ Repete o mesmo erro de leitura</li>
+<li>ê¢Åâ DêÂ¡ falsa sensaêÂ§êÂ£o de "conferido"</li>
+<li>ê¢Åâ Gasta cota sem acrescentar olhar novo</li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘€</div><div class="text-sm font-semibold text-purple-400">Outro olhar</div><p class="text-xs text-neutral-400 mt-1">regra 3</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ¤</div><div class="text-sm font-semibold text-purple-400">Receita R1</div><p class="text-xs text-neutral-400 mt-1">Claude faz, Codex revisa</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“–</div><div class="text-sm font-semibold text-purple-400">SÃ³ leitura</div><p class="text-xs text-neutral-400 mt-1">padrÃ£o da ponte</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âš–ï¸</div><div class="text-sm font-semibold text-purple-400">VocÃª decide</div><p class="text-xs text-neutral-400 mt-1">nas discordÃ¢ncias</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ¬</div><div class="text-sm font-semibold text-purple-400">Outro olhar</div><p class="text-xs text-neutral-400 mt-1">regra 3</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â¤Â</div><div class="text-sm font-semibold text-purple-400">Receita R1</div><p class="text-xs text-neutral-400 mt-1">Claude faz, Codex revisa</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-purple-400">SêÂ³ leitura</div><p class="text-xs text-neutral-400 mt-1">padrêÂ£o da ponte</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Å¡âê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">VocêÂª decide</div><p class="text-xs text-neutral-400 mt-1">nas discordêÂ¢ncias</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold flex-1">Monte time sÃ³ quando compensa</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<h2 class="text-2xl font-bold flex-1">Monte time sêÂ³ quando compensa</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p1">Regra 2: <strong class="text-purple-400">"Time de agentes sÃ³ quando o trabalho Ã© maior que o custo de montar o time."</strong> Um time (mÃ³dulo 3.2) chama vÃ¡rios modelos, e cada um lÃª a tarefa e o projeto do zero.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t5-p2">O exemplo do prÃ³prio kit mostra o peso: o time criou um arquivo de uma frase e gastou o equivalente a ~US$ 0,73 de API. Foi Ã³timo como teste. Para escrever uma frase no dia a dia, um agente sÃ³ bastaria.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t5-p1">Regra 2: <strong class="text-purple-400">"Time de agentes sêÂ³ quando o trabalho êÂ© maior que o custo de montar o time."</strong> Um time (mêÂ³dulo 3.2) chama vêÂ¡rios modelos, e cada um lêÂª a tarefa e o projeto do zero.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t5-p2">O exemplo do prêÂ³prio kit mostra o peso: o time criou um arquivo de uma frase e gastou o equivalente a ~US$ 0,73 de API. Foi êÂ³timo como teste. Para escrever uma frase no dia a dia, um agente sêÂ³ bastaria.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Tarefa</th><th class="px-4 py-3 font-semibold">Um agente basta?</th><th class="px-4 py-3 font-semibold">Time compensa?</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Formatar os horÃ¡rios livres da Clara</td><td class="px-4 py-3 text-neutral-300">Sim, nÃ­vel menor</td><td class="px-4 py-3 text-neutral-300">NÃ£o</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Responder uma dÃºvida sobre a POLITICA</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">NÃ£o</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Resumo mensal do ERP da SÃ´nia, com totais conferidos</td><td class="px-4 py-3 text-neutral-300">Arriscado: ninguÃ©m confere</td><td class="px-4 py-3 text-neutral-300">Sim: planejar, fazer e conferir</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Formatar os horêÂ¡rios livres da Clara</td><td class="px-4 py-3 text-neutral-300">Sim, nêÂ­vel menor</td><td class="px-4 py-3 text-neutral-300">NêÂ£o</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Responder uma dêÂºvida sobre a POLITICA</td><td class="px-4 py-3 text-neutral-300">Sim</td><td class="px-4 py-3 text-neutral-300">NêÂ£o</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Resumo mensal do ERP da SêÂ´nia, com totais conferidos</td><td class="px-4 py-3 text-neutral-300">Arriscado: ninguêÂ©m confere</td><td class="px-4 py-3 text-neutral-300">Sim: planejar, fazer e conferir</td></tr>
 <tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Montar a ponte do sistema de um cliente</td><td class="px-4 py-3 text-neutral-300">Arriscado</td><td class="px-4 py-3 text-neutral-300">Sim</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o time compensa quando errar sai caro e alguÃ©m precisa conferir. Se a tarefa cabe numa frase e o erro Ã© visÃ­vel na hora, um agente sÃ³ resolve.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">O que olhar na tabela:</strong> o time compensa quando errar sai caro e alguêÂ©m precisa conferir. Se a tarefa cabe numa frase e o erro êÂ© visêÂ­vel na hora, um agente sêÂ³ resolve.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> Agente dentro de agente pesa mais do que parece</h3>
-<p class="text-neutral-300 text-sm">Regra 4, copiada do kit: "Chamada de agente dentro de agente carrega as instruÃ§Ãµes e ferramentas do projeto. Para pontes simples, use uma pasta enxuta ou o modo <code>--bare</code> do Claude." Ou seja: cada chamada interna relÃª as regras da pasta. Numa pasta cheia, isso multiplica o gasto.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Agente dentro de agente pesa mais do que parece</h3>
+<p class="text-neutral-300 text-sm">Regra 4, copiada do kit: "Chamada de agente dentro de agente carrega as instruêÂ§êÂµes e ferramentas do projeto. Para pontes simples, use uma pasta enxuta ou o modo <code>--bare</code> do Claude." Ou seja: cada chamada interna relêÂª as regras da pasta. Numa pasta cheia, isso multiplica o gasto.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Pergunta de bolso</h3>
-<p class="text-neutral-300 text-sm">Antes de montar time, pergunte: "se o agente errar isso, eu percebo na hora?". Se percebe, vÃ¡ de um agente sÃ³. Se nÃ£o percebe, o revisor do time vale a cota.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Pergunta de bolso</h3>
+<p class="text-neutral-300 text-sm">Antes de montar time, pergunte: "se o agente errar isso, eu percebo na hora?". Se percebe, vêÂ¡ de um agente sêÂ³. Se nêÂ£o percebe, o revisor do time vale a cota.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘¤</div><div class="text-sm font-semibold text-purple-400">Um agente</div><p class="text-xs text-neutral-400 mt-1">tarefa curta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ‘¥</div><div class="text-sm font-semibold text-purple-400">Time</div><p class="text-xs text-neutral-400 mt-1">trabalho maior que o custo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“¦</div><div class="text-sm font-semibold text-purple-400">Pasta enxuta</div><p class="text-xs text-neutral-400 mt-1">menos para reler</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¸</div><div class="text-sm font-semibold text-purple-400">~US$ 0,73</div><p class="text-xs text-neutral-400 mt-1">equivalente da R2</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¤</div><div class="text-sm font-semibold text-purple-400">Um agente</div><p class="text-xs text-neutral-400 mt-1">tarefa curta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¥</div><div class="text-sm font-semibold text-purple-400">Time</div><p class="text-xs text-neutral-400 mt-1">trabalho maior que o custo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¦</div><div class="text-sm font-semibold text-purple-400">Pasta enxuta</div><p class="text-xs text-neutral-400 mt-1">menos para reler</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¸</div><div class="text-sm font-semibold text-purple-400">~US$ 0,73</div><p class="text-xs text-neutral-400 mt-1">equivalente da R2</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHê-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold flex-1">Mantenha a tabela atualizada</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dÃºvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p1">A Ãºltima linha do <code>ROTEAMENTO.md</code> avisa: "Os nomes dos modelos mudam. Confira com <code>claude --help</code> e <code>codex --help</code> e atualize esta tabela."</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-1-t6-p2">Os <strong class="text-purple-400">nÃ­veis</strong> ficam. O que muda Ã© o nome dentro de cada cÃ©lula. Por isso as receitas falam em "nÃ­vel menor", e nÃ£o num nome fixo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHê-block="m3-1-t6-p1">A êÂºltima linha do <code>ROTEAMENTO.md</code> avisa: "Os nomes dos modelos mudam. Confira com <code>claude --help</code> e <code>codex --help</code> e atualize esta tabela."</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-1-t6-p2">Os <strong class="text-purple-400">nêÂ­veis</strong> ficam. O que muda êÂ© o nome dentro de cada cêÂ©lula. Por isso as receitas falam em "nêÂ­vel menor", e nêÂ£o num nome fixo.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ðŸŽ¯ Objetivo: ver quais modelos as suas ferramentas aceitam hoje</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: ver quais modelos as suas ferramentas aceitam hoje</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">No terminal, um comando por vez:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude --help
 codex --help</pre>
 <p class="text-sm text-neutral-400 mt-4 mb-3">Ou deixe o agente comparar. Abra <code>claude</code> na pasta do kit e cole:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Rode claude --help e codex --help, compare com a tabela de runtime/ROTEAMENTO.md e me diga quais nomes de modelo mudaram. NÃ£o edite o arquivo: proponha a mudanÃ§a numa linha da tabela Aprendizado da runtime/POLITICA.md.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Rode claude --help e codex --help, compare com a tabela de runtime/ROTEAMENTO.md e me diga quais nomes de modelo mudaram. NêÂ£o edite o arquivo: proponha a mudanêÂ§a numa linha da tabela Aprendizado da runtime/POLITICA.md.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> na ajuda, procure a opÃ§Ã£o de modelo (a que escolhe o modelo da chamada). Se o agente propÃ´s algo, a linha aparece na tabela Aprendizado com status "proposto", e o <code>ROTEAMENTO.md</code> continua igual atÃ© vocÃª aprovar.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> na ajuda, procure a opêÂ§êÂ£o de modelo (a que escolhe o modelo da chamada). Se o agente propêÂ´s algo, a linha aparece na tabela Aprendizado com status "proposto", e o <code>ROTEAMENTO.md</code> continua igual atêÂ© vocêÂª aprovar.</div>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Ciclo de manutenÃ§Ã£o da tabela. Primeiro, conferir com claude --help e codex --help. Depois, o agente propÃµe a troca de nome na tabela Aprendizado. VocÃª aprova. SÃ³ entÃ£o o ROTEAMENTO.md Ã© atualizado. Os nÃ­veis continuam os mesmos." class="w-full h-auto" role="img" viewbox="0 0 800 200">
+<svg aria-label="Ciclo de manutenêÂ§êÂ£o da tabela. Primeiro, conferir com claude --help e codex --help. Depois, o agente propêÂµe a troca de nome na tabela Aprendizado. VocêÂª aprova. SêÂ³ entêÂ£o o ROTEAMENTO.md êÂ© atualizado. Os nêÂ­veis continuam os mesmos." class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
 <pattern height="32" id="m31d-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m31d-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -611,71 +611,71 @@ codex --help</pre>
 </defs>
 <rect fill="url(#m31d-grid)" height="200" width="800" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="160" x="30" y="60"></rect><text fill="#bae6fd" font-weight="600" x="110" y="86">1 Â· conferir</text><text fill="#7dd3fc" font-size="10" x="110" y="104">--help das duas CLIs</text>
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="160" x="225" y="60"></rect><text fill="#bae6fd" font-weight="600" x="305" y="86">2 Â· propor</text><text fill="#7dd3fc" font-size="10" x="305" y="104">linha no Aprendizado</text>
-<g filter="url(#m31d-glow)"><rect fill="#1e1233" height="60" rx="12" stroke="#c084fc" stroke-width="2" width="160" x="420" y="60"></rect></g><text fill="#c084fc" font-weight="600" x="500" y="86">3 Â· vocÃª aprova</text><text fill="#e9d5ff" font-size="10" x="500" y="104">sim ou nÃ£o</text>
-<rect fill="#1f2937" height="60" rx="12" stroke="#6b7280" stroke-width="2" width="160" x="615" y="60"></rect><text fill="#e5e7eb" font-weight="600" x="695" y="86">4 Â· atualizar</text><text fill="#9ca3af" font-size="10" x="695" y="104">ROTEAMENTO.md</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="160" x="30" y="60"></rect><text fill="#bae6fd" font-weight="600" x="110" y="86">1 êÂ· conferir</text><text fill="#7dd3fc" font-size="10" x="110" y="104">--help das duas CLIs</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="160" x="225" y="60"></rect><text fill="#bae6fd" font-weight="600" x="305" y="86">2 êÂ· propor</text><text fill="#7dd3fc" font-size="10" x="305" y="104">linha no Aprendizado</text>
+<g filter="url(#m31d-glow)"><rect fill="#1e1233" height="60" rx="12" stroke="#c084fc" stroke-width="2" width="160" x="420" y="60"></rect></g><text fill="#c084fc" font-weight="600" x="500" y="86">3 êÂ· vocêÂª aprova</text><text fill="#e9d5ff" font-size="10" x="500" y="104">sim ou nêÂ£o</text>
+<rect fill="#1f2937" height="60" rx="12" stroke="#6b7280" stroke-width="2" width="160" x="615" y="60"></rect><text fill="#e5e7eb" font-weight="600" x="695" y="86">4 êÂ· atualizar</text><text fill="#9ca3af" font-size="10" x="695" y="104">ROTEAMENTO.md</text>
 </g>
 <g stroke="#38bdf8" stroke-width="2">
 <line class="wf-flow" marker-end="url(#m31d-arrow)" x1="192" x2="221" y1="90" y2="90"></line>
 <line class="wf-flow" marker-end="url(#m31d-arrow)" x1="387" x2="416" y1="90" y2="90"></line>
 <line class="wf-flow" marker-end="url(#m31d-arrow)" x1="582" x2="611" y1="90" y2="90"></line>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="160">os quatro nÃ­veis nÃ£o mudam; sÃ³ o nome dentro de cada cÃ©lula</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="160">os quatro nêÂ­veis nêÂ£o mudam; sêÂ³ o nome dentro de cada cêÂ©lula</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a caixa roxa com brilho Ã© vocÃª. O agente confere e propÃµe, mas nÃ£o mexe sozinho no arquivo de regras. Ã‰ o "propÃµe â†’ aprova â†’ incorpora" da <code>POLITICA.md</code>, que vocÃª vÃª a fundo no mÃ³dulo 4.2.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-1#q1">
-<p class="font-medium mb-4">Teste rÃ¡pido (opcional): a SÃ´nia quer sÃ³ formatar em tabela o total por cliente que jÃ¡ conferiu. Que nÃ­vel usar?</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> a caixa roxa com brilho êÂ© vocêÂª. O agente confere e propêÂµe, mas nêÂ£o mexe sozinho no arquivo de regras. êâ° o "propêÂµe ê¢â â aprova ê¢â â incorpora" da <code>POLITICA.md</code>, que vocêÂª vêÂª a fundo no mêÂ³dulo 4.2.</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-3-1#q1">
+<p class="font-medium mb-4">Teste rêÂ¡pido (opcional): a SêÂ´nia quer sêÂ³ formatar em tabela o total por cliente que jêÂ¡ conferiu. Que nêÂ­vel usar?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Super, porque Ã© dado de cliente e tem de sair perfeito.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Um time de trÃªs papÃ©is, para garantir.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Menor: formatar Ã© exatamente a tarefa dele; sobe sÃ³ se errar.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Super, porque êÂ© dado de cliente e tem de sair perfeito.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Um time de trêÂªs papêÂ©is, para garantir.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Menor: formatar êÂ© exatamente a tarefa dele; sobe sêÂ³ se errar.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â“</div><div class="text-sm font-semibold text-purple-400">--help</div><p class="text-xs text-neutral-400 mt-1">fonte do nome atual</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ·ï¸</div><div class="text-sm font-semibold text-purple-400">NÃ­vel fixo</div><p class="text-xs text-neutral-400 mt-1">nome muda</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“</div><div class="text-sm font-semibold text-purple-400">Aprendizado</div><p class="text-xs text-neutral-400 mt-1">agente propÃµe</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">âœ…</div><div class="text-sm font-semibold text-purple-400">VocÃª aprova</div><p class="text-xs text-neutral-400 mt-1">e sÃ³ entÃ£o muda</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Ââ</div><div class="text-sm font-semibold text-purple-400">--help</div><p class="text-xs text-neutral-400 mt-1">fonte do nome atual</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ·ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">NêÂ­vel fixo</div><p class="text-xs text-neutral-400 mt-1">nome muda</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-purple-400">Aprendizado</div><p class="text-xs text-neutral-400 mt-1">agente propêÂµe</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¦</div><div class="text-sm font-semibold text-purple-400">VocêÂª aprova</div><p class="text-xs text-neutral-400 mt-1">e sêÂ³ entêÂ£o muda</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Cota nÃ£o Ã© dÃ³lar</strong><span class="text-neutral-400"> â€” Ã© o limite da assinatura, e cada chamada gasta um pedaÃ§o.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Quatro nÃ­veis</strong><span class="text-neutral-400"> â€” super, topo, executor e menor, com o nome em cada ferramenta.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Comece pelo menor</strong><span class="text-neutral-400"> â€” e suba com <code>CODEX_MODELO</code> sÃ³ se errar.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">RevisÃ£o por outro modelo</strong><span class="text-neutral-400"> â€” Claude faz, Codex revisa.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Time sÃ³ quando compensa</strong><span class="text-neutral-400"> â€” e a tabela se confere com <code>--help</code>.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Cota nêÂ£o êÂ© dêÂ³lar</strong><span class="text-neutral-400"> ê¢â¬â êÂ© o limite da assinatura, e cada chamada gasta um pedaêÂ§o.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Quatro nêÂ­veis</strong><span class="text-neutral-400"> ê¢â¬â super, topo, executor e menor, com o nome em cada ferramenta.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Comece pelo menor</strong><span class="text-neutral-400"> ê¢â¬â e suba com <code>CODEX_MODELO</code> sêÂ³ se errar.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">RevisêÂ£o por outro modelo</strong><span class="text-neutral-400"> ê¢â¬â Claude faz, Codex revisa.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Time sêÂ³ quando compensa</strong><span class="text-neutral-400"> ê¢â¬â e a tabela se confere com <code>--help</code>.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">PrÃ³ximo mÃ³dulo:</h3>
-<p class="text-neutral-300">3.2 â€” Time de trÃªs papÃ©is</p>
+<h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
+<p class="text-neutral-300">3.2 ê¢â¬â Time de trêÂªs papêÂ©is</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para a trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">MÃ³dulo 3.2 â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para a trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-2.html">MêÂ³dulo 3.2 ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="Ãndice da pÃ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span></p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="sticky top-24" data-ARCKHê-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter="">SeêÂ§êÂ£o 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-1">1. Cota Ã— dÃ³lar</a></li>
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-2">2. Os quatro nÃ­veis</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-1">1. Cota êâ dêÂ³lar</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-2">2. Os quatro nêÂ­veis</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-3">3. Comece pelo menor</a></li>
-<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-4">4. RevisÃ£o cruzada</a></li>
+<li><a class="text-neutral-400 hover:text-purple-400" href="#topico-4">4. RevisêÂ£o cruzada</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-5">5. Quando montar time</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-6">6. Tabela atualizada</a></li>
 </ol>
@@ -684,8 +684,8 @@ codex --help</pre>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime Â· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHÉ.pro" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
+<p>ARCKHê Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://ARCKHê.pro" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/ARCKHê-agent-runtime" target="_blank">github.com/linnoff88-dev/ARCKHê-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -696,7 +696,7 @@ codex --help</pre>
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -717,16 +717,16 @@ codex --help</pre>
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHê && ARCKHê.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-3-1#q1', { answer: 2, explain: {
-          '0': 'NÃ£o. O super Ã© para problema difÃ­cil e decisÃ£o grande. Formatar uma tabela jÃ¡ conferida nÃ£o Ã© isso, e gastaria cota Ã  toa.',
-          '1': 'NÃ£o. Time sÃ³ compensa quando o trabalho Ã© maior que o custo de montÃ¡-lo. Aqui o resultado aparece na hora e a SÃ´nia confere de olho.',
-          '2': 'Isso. Formatar e checar Ã© o nÃ­vel menor. Se ele errar, sobe um degrau.'
+        ARCKHê.registerCheck('modulo-3-1#q1', { answer: 2, explain: {
+          '0': 'NêÂ£o. O super êÂ© para problema difêÂ­cil e decisêÂ£o grande. Formatar uma tabela jêÂ¡ conferida nêÂ£o êÂ© isso, e gastaria cota êÂ  toa.',
+          '1': 'NêÂ£o. Time sêÂ³ compensa quando o trabalho êÂ© maior que o custo de montêÂ¡-lo. Aqui o resultado aparece na hora e a SêÂ´nia confere de olho.',
+          '2': 'Isso. Formatar e checar êÂ© o nêÂ­vel menor. Se ele errar, sobe um degrau.'
         } });
       }
     });
