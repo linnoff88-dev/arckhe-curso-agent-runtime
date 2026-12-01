@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 4 êÂ· Governar e aprender -->
   <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -19,29 +47,29 @@
       <div class="mt-8 lg:mt-0 rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 overflow-hidden">
         <svg viewBox="0 0 380 240" class="w-full h-auto" role="img" aria-label="Um escudo êÂ¢mbar no centro com os nêÂ­veis N0 a N4. êâ¬ esquerda, o agente propêÂµe uma regra; êÂ  direita, o humano aprova; abaixo, a regra aprovada entra nas Lessons. Uma faixa vermelha embaixo lembra: apagar e gastar nunca sozinho.">
           <defs>
-            <pattern id="t4h-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#fbbf24" opacity="0.12"/></pattern>
+            <pattern id="t4h-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#AA85B1" opacity="0.12"/></pattern>
             <filter id="t4h-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t4h-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="t4h-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t4h-grid)"/>
-          <g filter="url(#t4h-glow)"><path d="M190,20 L250,42 L250,100 C250,140 222,162 190,175 C158,162 130,140 130,100 L130,42 Z" fill="#2a1d06" stroke="#fbbf24" stroke-width="2.5"/></g>
+          <g filter="url(#t4h-glow)"><path d="M190,20 L250,42 L250,100 C250,140 222,162 190,175 C158,162 130,140 130,100 L130,42 Z" fill="#2a1d06" stroke="#AA85B1" stroke-width="2.5"/></g>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <text x="190" y="60" fill="#fbbf24" font-weight="600">POLITICA</text>
-            <text x="190" y="80" fill="#fde68a">N0 êÂ· N1 êÂ· N2</text>
-            <text x="190" y="97" fill="#fde68a">N3 êÂ· N4</text>
-            <text x="190" y="122" fill="#fde68a">prepara e pede</text>
-            <rect class="wf-a" x="12" y="60" width="96" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/>
+            <text x="190" y="60" fill="#AA85B1" font-weight="600">POLITICA</text>
+            <text x="190" y="80" fill="#AA85B1">N0 êÂ· N1 êÂ· N2</text>
+            <text x="190" y="97" fill="#AA85B1">N3 êÂ· N4</text>
+            <text x="190" y="122" fill="#AA85B1">prepara e pede</text>
+            <rect class="wf-a" x="12" y="60" width="96" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/>
             <text x="60" y="78" fill="#bae6fd">agente</text><text x="60" y="93" fill="#7dd3fc">propêÂµe</text>
-            <rect class="wf-a" x="272" y="60" width="96" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/>
+            <rect class="wf-a" x="272" y="60" width="96" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/>
             <text x="320" y="78" fill="#bae6fd">vocêÂª</text><text x="320" y="93" fill="#7dd3fc">aprova</text>
-            <rect x="140" y="186" width="100" height="22" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/>
+            <rect x="140" y="186" width="100" height="22" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/>
             <text x="190" y="201" fill="#bae6fd">Lessons</text>
             <rect x="40" y="214" width="300" height="20" rx="6" fill="#2a0f0f" stroke="#f87171" stroke-width="1.5"/>
             <text x="190" y="228" fill="#fca5a5" font-size="10">apagar e gastar: nunca sozinho</text>
           </g>
-          <line class="wf-flow" x1="110" y1="80" x2="128" y2="80" stroke="#38bdf8" stroke-width="2" marker-end="url(#t4h-arrow)"/>
-          <line class="wf-flow" x1="252" y1="80" x2="270" y2="80" stroke="#38bdf8" stroke-width="2" marker-end="url(#t4h-arrow)"/>
-          <line class="wf-flow" x1="320" y1="102" x2="242" y2="194" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#t4h-arrow)"/>
+          <line class="wf-flow" x1="110" y1="80" x2="128" y2="80" stroke="#697B93" stroke-width="2" marker-end="url(#t4h-arrow)"/>
+          <line class="wf-flow" x1="252" y1="80" x2="270" y2="80" stroke="#697B93" stroke-width="2" marker-end="url(#t4h-arrow)"/>
+          <line class="wf-flow" x1="320" y1="102" x2="242" y2="194" stroke="#697B93" stroke-width="1.5" marker-end="url(#t4h-arrow)"/>
         </svg>
       </div>
     </div>

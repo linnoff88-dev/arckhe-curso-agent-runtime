@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: ARCKHê Agent Runtime ê¢â¬â faêÂ§a qualquer IA usar qualquer ferramenta | ARCKHê AI -->
   <!-- HERO -->
   <header class="bg-gradient-to-br from-emerald-900/20 via-dark-800 to-dark-900 border-b border-dark-600">
@@ -19,7 +47,7 @@
       <div class="mt-10 lg:mt-0 rounded-2xl border border-primary/30 bg-dark-900/40 p-3 overflow-hidden">
         <svg viewBox="0 0 460 340" class="w-full h-auto" role="img" aria-label="No centro, a pasta runtime do kit. êâ¬ esquerda, dois agentes, Claude Code e Codex, leem as mesmas regras. êâ¬ direita, quatro ferramentas ligadas por pontes: Codex por CLI, a agenda e o ERP por uma ponte MCP, e um site pelo navegador. Embaixo, a polêÂ­tica: prepara e pede.">
           <defs>
-            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#FACC15" opacity="0.10"/></pattern>
+            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.10"/></pattern>
             <filter id="lp-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="460" height="340" fill="url(#lp-grid)"/>
@@ -28,18 +56,18 @@
             <rect x="20" y="190" width="110" height="44" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="75" y="217" fill="#a7f3d0">Codex</text>
             <line x1="130" y1="112" x2="175" y2="150" stroke="#34d399" stroke-width="2"/>
             <line x1="130" y1="212" x2="175" y2="180" stroke="#34d399" stroke-width="2"/>
-            <g filter="url(#lp-glow)"><rect x="175" y="125" width="110" height="80" rx="16" fill="#1f1a07" stroke="#FACC15" stroke-width="2"/></g>
-            <text x="230" y="160" fill="#FACC15" font-weight="600" font-size="14">runtime/</text>
-            <text x="230" y="180" fill="#fde68a" font-size="11">regras + pontes</text>
-            <line class="wf-flow" x1="285" y1="140" x2="330" y2="62" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="320" y="40" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="382" y="60" fill="#bae6fd">ê¢ÅÂ¨ CLI êÂ· Codex</text>
-            <line class="wf-flow" x1="285" y1="155" x2="330" y2="122" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="320" y="105" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="382" y="125" fill="#bae6fd">ê°Å¸ââ¦ agenda êÂ· MCP</text>
-            <line class="wf-flow" x1="285" y1="175" x2="330" y2="185" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="320" y="170" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="382" y="190" fill="#bae6fd">ê°Å¸Â§Â¾ ERP êÂ· MCP</text>
-            <line class="wf-flow" x1="285" y1="195" x2="330" y2="248" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="320" y="235" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="382" y="255" fill="#bae6fd">ê°Å¸ÅÂ site êÂ· navegador</text>
-            <rect x="120" y="280" width="220" height="34" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="230" y="302" fill="#fde68a">ê°Å¸Å¡Â¦ polêÂ­tica: prepara e pede</text>
+            <g filter="url(#lp-glow)"><rect x="175" y="125" width="110" height="80" rx="16" fill="#1f1a07" stroke="#6C67BD" stroke-width="2"/></g>
+            <text x="230" y="160" fill="#6C67BD" font-weight="600" font-size="14">runtime/</text>
+            <text x="230" y="180" fill="#AA85B1" font-size="11">regras + pontes</text>
+            <line class="wf-flow" x1="285" y1="140" x2="330" y2="62" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="320" y="40" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="382" y="60" fill="#bae6fd">ê¢ÅÂ¨ CLI êÂ· Codex</text>
+            <line class="wf-flow" x1="285" y1="155" x2="330" y2="122" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="320" y="105" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="382" y="125" fill="#bae6fd">ê°Å¸ââ¦ agenda êÂ· MCP</text>
+            <line class="wf-flow" x1="285" y1="175" x2="330" y2="185" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="320" y="170" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="382" y="190" fill="#bae6fd">ê°Å¸Â§Â¾ ERP êÂ· MCP</text>
+            <line class="wf-flow" x1="285" y1="195" x2="330" y2="248" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="320" y="235" width="124" height="30" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="382" y="255" fill="#bae6fd">ê°Å¸ÅÂ site êÂ· navegador</text>
+            <rect x="120" y="280" width="220" height="34" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="230" y="302" fill="#AA85B1">ê°Å¸Å¡Â¦ polêÂ­tica: prepara e pede</text>
           </g>
         </svg>
       </div>
@@ -133,7 +161,7 @@
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
           <div class="text-2xl mb-2">ê°Å¸âÅ¡</div>
           <h3 class="font-semibold mb-2">Antes, se puder</h3>
-          <p class="text-neutral-300 text-sm">Os cursos <a href="https://linnoff88-dev.github.io/ target="_blank" class="text-sky-400 hover:text-sky-300">Agentic OS</a> (o conceito de sistema operacional de agentes) e <a href="https://linnoff88-dev.github.io/ target="_blank" class="text-sky-400 hover:text-sky-300">7 PrincêÂ­pios da gestêÂ£o de agentes</a> (autonomia N0ê¢â¬âN4). Ajudam, mas nêÂ£o sêÂ£o obrigatêÂ³rios.</p>
+          <p class="text-neutral-300 text-sm">Os cursos <a href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/ target="_blank" class="text-sky-400 hover:text-sky-300">Agentic OS</a> (o conceito de sistema operacional de agentes) e <a href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/ target="_blank" class="text-sky-400 hover:text-sky-300">7 PrincêÂ­pios da gestêÂ£o de agentes</a> (autonomia N0ê¢â¬âN4). Ajudam, mas nêÂ£o sêÂ£o obrigatêÂ³rios.</p>
         </div>
       </div>
     </section>

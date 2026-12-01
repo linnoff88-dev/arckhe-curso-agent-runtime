@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Time de trêÂªs papêÂ©is -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -63,7 +91,7 @@
           <defs>
             <pattern id="m32-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m32-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m32-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m32-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m32-arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m32-grid)"/>
@@ -71,14 +99,14 @@
             <rect x="20" y="75" width="100" height="56" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="70" y="100" fill="#e5e7eb" font-size="13">tarefa</text><text x="70" y="117" fill="#9ca3af" font-size="10">sua frase</text>
             <g filter="url(#m32-glow)"><rect x="160" y="65" width="160" height="76" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="240" y="92" fill="#c084fc" font-weight="600" font-size="14">planejador</text><text x="240" y="110" fill="#e9d5ff" font-size="11">opus êÂ· sêÂ³ lêÂª</text><text x="240" y="126" fill="#e9d5ff" font-size="10">plano + critêÂ©rios</text>
-            <rect class="wf-a" x="360" y="65" width="160" height="76" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="360" y="65" width="160" height="76" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="440" y="92" fill="#bae6fd" font-weight="600" font-size="14">executor</text><text x="440" y="110" fill="#7dd3fc" font-size="11">sonnet êÂ· altera (N3)</text><text x="440" y="126" fill="#7dd3fc" font-size="10">faz e mostra a prova</text>
-            <rect class="wf-a" x="560" y="65" width="160" height="76" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="560" y="65" width="160" height="76" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="640" y="92" fill="#bae6fd" font-weight="600" font-size="14">revisor</text><text x="640" y="110" fill="#7dd3fc" font-size="11">haiku êÂ· sêÂ³ lêÂª</text><text x="640" y="126" fill="#7dd3fc" font-size="10">roda os critêÂ©rios</text>
             <rect x="600" y="180" width="180" height="40" rx="10" fill="#1e1233" stroke="#c084fc" stroke-width="2"/><text x="690" y="205" fill="#e9d5ff" font-size="13" font-weight="600">APROVADO</text>
             <rect x="330" y="180" width="200" height="40" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="430" y="205" fill="#fca5a5" font-size="12">FALTA: lista do que corrigir</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2">
+          <g stroke="#697B93" stroke-width="2">
             <line class="wf-flow" x1="122" y1="103" x2="156" y2="103" marker-end="url(#m32-arrow)"/>
             <line class="wf-flow" x1="322" y1="103" x2="356" y2="103" marker-end="url(#m32-arrow)"/>
             <line class="wf-flow" x1="522" y1="103" x2="556" y2="103" marker-end="url(#m32-arrow)"/>
@@ -273,25 +301,25 @@ Custo da R2 em cota: equivalente a ~US$ 0,73 de API (nêÂ£o êÂ© cobran�
           <defs>
             <pattern id="m32b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m32b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m32b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m32b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="210" fill="url(#m32b-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <rect x="30" y="30" width="330" height="150" rx="14" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
             <text x="195" y="56" fill="#e5e7eb" font-weight="600" font-size="14">ê°Å¸âÂ¬ pela tela (claude)</text>
             <rect x="50" y="78" width="90" height="34" rx="8" fill="#1e1233" stroke="#c084fc" stroke-width="1.5"/><text x="95" y="100" fill="#e9d5ff" font-size="11">planejador</text>
-            <rect x="150" y="78" width="90" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="195" y="100" fill="#bae6fd" font-size="11">executor</text>
-            <rect x="250" y="78" width="90" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="295" y="100" fill="#bae6fd" font-size="11">revisor</text>
+            <rect x="150" y="78" width="90" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="195" y="100" fill="#bae6fd" font-size="11">executor</text>
+            <rect x="250" y="78" width="90" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="295" y="100" fill="#bae6fd" font-size="11">revisor</text>
             <text x="195" y="145" fill="#9ca3af" font-size="11">vocêÂª vêÂª cada passo e pode interromper</text>
             <text x="195" y="163" fill="#9ca3af" font-size="11">bom para aprender e para tarefas novas</text>
-            <rect x="420" y="88" width="80" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="460" y="110" fill="#bae6fd" font-size="11">1 linha</text>
+            <rect x="420" y="88" width="80" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="460" y="110" fill="#bae6fd" font-size="11">1 linha</text>
             <g filter="url(#m32b-glow)"><rect x="530" y="60" width="140" height="90" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="600" y="98" fill="#c084fc" font-weight="600" font-size="13">claude -p</text><text x="600" y="117" fill="#e9d5ff" font-size="10">3 papêÂ©is lêÂ¡ dentro</text>
-            <rect class="wf-a" x="700" y="88" width="80" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="740" y="110" fill="#bae6fd" font-size="11">resposta</text>
+            <rect class="wf-a" x="700" y="88" width="80" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="740" y="110" fill="#bae6fd" font-size="11">resposta</text>
             <text x="600" y="185" fill="#9ca3af" font-size="11">bom para repetir a mesma tarefa</text>
           </g>
-          <line class="wf-flow" x1="502" y1="105" x2="526" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m32b-arrow)"/>
-          <line class="wf-flow" x1="672" y1="105" x2="696" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m32b-arrow)"/>
+          <line class="wf-flow" x1="502" y1="105" x2="526" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m32b-arrow)"/>
+          <line class="wf-flow" x1="672" y1="105" x2="696" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m32b-arrow)"/>
         </svg>
       </div>
       <p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> êÂ  esquerda, os trêÂªs papêÂ©is ficam êÂ  vista na conversa. êâ¬ direita, eles rodam dentro da caixa roxa do <code>claude -p</code> e vocêÂª sêÂ³ vêÂª o que sai. Mesmo time, mesma cota; muda quanto vocêÂª acompanha.</p>

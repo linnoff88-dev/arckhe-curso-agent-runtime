@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Instalar e diagnosticar -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -112,21 +140,21 @@ cd meu-projeto</pre>
           <defs>
             <pattern id="m12-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m12-grid)"/>
           <rect x="40" y="80" width="200" height="80" rx="14" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="140" y="113" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13">ê¢ËÂê¯Â¸Â GitHub</text>
           <text x="140" y="135" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">linnoff88-dev/ARCKHê-agent-runtime</text>
-          <line class="wf-flow" x1="242" y1="120" x2="378" y2="120" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#m12-arrow)"/>
+          <line class="wf-flow" x1="242" y1="120" x2="378" y2="120" stroke="#697B93" stroke-width="2.5" marker-end="url(#m12-arrow)"/>
           <text x="310" y="106" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">git clone</text>
           <g filter="url(#m12-glow)"><rect x="385" y="30" width="370" height="180" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
           <text x="405" y="58" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">ê°Å¸âÂ meu-projeto (no seu computador)</text>
           <g font-family="Inter,sans-serif" font-size="12">
-            <rect class="wf-a" x="405" y="75" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="485" y="97" text-anchor="middle" fill="#bae6fd">runtime/</text>
-            <rect class="wf-a" x="575" y="75" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="655" y="97" text-anchor="middle" fill="#bae6fd">.claude/</text>
-            <rect x="405" y="120" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="485" y="142" text-anchor="middle" fill="#bae6fd">AGENTS.md</text>
-            <rect x="575" y="120" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="655" y="142" text-anchor="middle" fill="#bae6fd">CLAUDE.md</text>
+            <rect class="wf-a" x="405" y="75" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="485" y="97" text-anchor="middle" fill="#bae6fd">runtime/</text>
+            <rect class="wf-a" x="575" y="75" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="655" y="97" text-anchor="middle" fill="#bae6fd">.claude/</text>
+            <rect x="405" y="120" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="485" y="142" text-anchor="middle" fill="#bae6fd">AGENTS.md</text>
+            <rect x="575" y="120" width="160" height="34" rx="9" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="655" y="142" text-anchor="middle" fill="#bae6fd">CLAUDE.md</text>
           </g>
           <text x="570" y="188" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">regras, pontes e receitas jêÂ¡ no lugar</text>
         </svg>
@@ -182,22 +210,22 @@ PRONTO: siga para runtime/receitas/R1-claude-usa-codex.md</pre>
           <defs>
             <pattern id="m12b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m12b-grid)"/>
           <g filter="url(#m12b-glow)"><rect x="30" y="95" width="140" height="60" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
           <text x="100" y="122" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">doctor.mjs</text>
           <text x="100" y="140" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">sêÂ³ lêÂª versêÂµes</text>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect class="wf-a" x="240" y="20" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="325" y="44" fill="#bae6fd">node êÂ· precisa 18+</text>
-            <rect class="wf-a" x="240" y="78" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="325" y="102" fill="#bae6fd">claude êÂ· instalado?</text>
-            <rect class="wf-a" x="240" y="136" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="325" y="160" fill="#bae6fd">codex êÂ· logado?</text>
+            <rect class="wf-a" x="240" y="20" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="325" y="44" fill="#bae6fd">node êÂ· precisa 18+</text>
+            <rect class="wf-a" x="240" y="78" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="325" y="102" fill="#bae6fd">claude êÂ· instalado?</text>
+            <rect class="wf-a" x="240" y="136" width="170" height="38" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="325" y="160" fill="#bae6fd">codex êÂ· logado?</text>
             <rect x="240" y="194" width="170" height="38" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/><text x="325" y="218" fill="#9ca3af">ollama êÂ· opcional</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="1.5" opacity="0.6">
+          <g stroke="#697B93" stroke-width="1.5" opacity="0.6">
             <line x1="170" y1="115" x2="240" y2="39"/><line x1="170" y1="120" x2="240" y2="97"/><line x1="170" y1="130" x2="240" y2="155"/><line x1="170" y1="135" x2="240" y2="213" stroke-dasharray="4 4"/>
           </g>
-          <line class="wf-flow" x1="412" y1="97" x2="530" y2="75" stroke="#38bdf8" stroke-width="2" marker-end="url(#m12b-arrow)"/>
+          <line class="wf-flow" x1="412" y1="97" x2="530" y2="75" stroke="#697B93" stroke-width="2" marker-end="url(#m12b-arrow)"/>
           <line x1="412" y1="155" x2="530" y2="175" stroke="#f87171" stroke-width="2" stroke-dasharray="4 4"/>
           <rect x="535" y="45" width="230" height="60" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/>
           <text x="650" y="71" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="13">PRONTO êÂ· saêÂ­da 0</text>
@@ -300,22 +328,22 @@ PRONTO: siga para runtime/receitas/R1-claude-usa-codex.md</pre>
           <defs>
             <pattern id="m12c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m12c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m12c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m12c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m12c-grid)"/>
-          <rect x="30" y="30" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="30" y="30" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="105" y="63" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">Codex</text>
-          <rect x="620" y="30" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="620" y="30" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="695" y="63" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">Claude Code</text>
           <rect x="430" y="30" width="150" height="56" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="505" y="55" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13">CLAUDE.md</text>
           <text x="505" y="73" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">@AGENTS.md</text>
-          <line class="wf-flow" x1="618" y1="58" x2="584" y2="58" stroke="#38bdf8" stroke-width="2" marker-end="url(#m12c-arrow)"/>
+          <line class="wf-flow" x1="618" y1="58" x2="584" y2="58" stroke="#697B93" stroke-width="2" marker-end="url(#m12c-arrow)"/>
           <g filter="url(#m12c-glow)"><rect x="235" y="110" width="210" height="64" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g>
           <text x="340" y="138" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">AGENTS.md</text>
           <text x="340" y="158" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">as regras, escritas uma vez</text>
-          <path class="wf-flow" d="M105,88 C 110,140 170,142 232,142" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#m12c-arrow)"/>
-          <path class="wf-flow" d="M505,88 C 500,140 480,142 448,142" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#m12c-arrow)"/>
+          <path class="wf-flow" d="M105,88 C 110,140 170,142 232,142" fill="none" stroke="#697B93" stroke-width="2" marker-end="url(#m12c-arrow)"/>
+          <path class="wf-flow" d="M505,88 C 500,140 480,142 448,142" fill="none" stroke="#697B93" stroke-width="2" marker-end="url(#m12c-arrow)"/>
           <rect x="560" y="150" width="210" height="56" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
           <text x="665" y="175" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">.claude/settings.json</text>
           <text x="665" y="193" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">bloqueios, sêÂ³ no Claude Code</text>

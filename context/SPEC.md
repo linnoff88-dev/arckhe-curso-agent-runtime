@@ -306,5 +306,5 @@ Copiar `context/corpos/trilha1.html`: header com gradiente + hero SVG novo (tema
 | T3 | purple | `#c084fc` | `#e9d5ff` | `#1e1233` |
 | T4 | amber | `#fbbf24` | `#fde68a` | `#2a1d06` |
 
-Ciano `#38bdf8` (claro `#bae6fd`, fill `#0b1f2e`) êÂ© sempre a secundêÂ¡ria. Vermelho de alerta: stroke `#f87171`, fill `#2a0f0f`, texto `#fca5a5`.
+Ciano `#697B93` (claro `#bae6fd`, fill `#0b1f2e`) êÂ© sempre a secundêÂ¡ria. Vermelho de alerta: stroke `#f87171`, fill `#2a0f0f`, texto `#fca5a5`.
 BotêÂ£o sêÂ³lido: `bg-<cor>-600 hover:bg-<cor>-500 text-white`.

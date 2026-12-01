@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 3 êÂ· Rotear e executar -->
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="3">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -21,7 +49,7 @@
           <defs>
             <pattern id="t3h-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#c084fc" opacity="0.12"/></pattern>
             <filter id="t3h-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t3h-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="t3h-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t3h-grid)"/>
           <g font-family="Inter,sans-serif" font-size="10" text-anchor="middle">
@@ -31,12 +59,12 @@
             <g filter="url(#t3h-glow)"><rect x="20" y="120" width="70" height="22" rx="6" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="55" y="135" fill="#c084fc" font-weight="600">menor</text>
             <text x="55" y="165" fill="#e9d5ff" font-size="9">comece aqui</text>
-            <rect class="wf-a" x="125" y="45" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="180" y="62" fill="#bae6fd" font-size="11">ê°Å¸Â§Â­ planejador</text>
-            <rect class="wf-a" x="125" y="100" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="180" y="117" fill="#bae6fd" font-size="11">ê°Å¸âºÂ ê¯Â¸Â executor</text>
-            <rect class="wf-a" x="125" y="155" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="180" y="172" fill="#bae6fd" font-size="11">ê°Å¸âÂ revisor</text>
-            <line class="wf-flow" x1="237" y1="58" x2="282" y2="100" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
-            <line class="wf-flow" x1="237" y1="113" x2="282" y2="113" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
-            <line class="wf-flow" x1="237" y1="168" x2="282" y2="126" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
+            <rect class="wf-a" x="125" y="45" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="180" y="62" fill="#bae6fd" font-size="11">ê°Å¸Â§Â­ planejador</text>
+            <rect class="wf-a" x="125" y="100" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="180" y="117" fill="#bae6fd" font-size="11">ê°Å¸âºÂ ê¯Â¸Â executor</text>
+            <rect class="wf-a" x="125" y="155" width="110" height="26" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="180" y="172" fill="#bae6fd" font-size="11">ê°Å¸âÂ revisor</text>
+            <line class="wf-flow" x1="237" y1="58" x2="282" y2="100" stroke="#697B93" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
+            <line class="wf-flow" x1="237" y1="113" x2="282" y2="113" stroke="#697B93" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
+            <line class="wf-flow" x1="237" y1="168" x2="282" y2="126" stroke="#697B93" stroke-width="1.6" marker-end="url(#t3h-arrow)"/>
             <rect x="287" y="75" width="78" height="76" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2"/>
             <text x="326" y="105" fill="#c084fc" font-weight="600" font-size="11">verificar</text>
             <text x="326" y="125" fill="#e9d5ff" font-size="11">4/4 OK</text>

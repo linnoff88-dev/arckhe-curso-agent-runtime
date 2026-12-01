@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Claude usa o Codex -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -54,19 +82,19 @@
           <defs>
             <pattern id="m21-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m21-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m21-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m21-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m21-grid)"/>
           <rect x="30" y="80" width="160" height="70" rx="14" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="110" y="112" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-weight="600" font-size="14">Claude Code</text>
           <text x="110" y="132" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">decide e pede</text>
-          <line class="wf-flow" x1="192" y1="115" x2="285" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21-arrow)"/>
+          <line class="wf-flow" x1="192" y1="115" x2="285" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m21-arrow)"/>
           <g filter="url(#m21-glow)"><rect x="290" y="70" width="220" height="90" rx="14" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/></g>
           <text x="400" y="100" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="14">codex-exec.sh</text>
           <text x="400" y="120" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">confere o sandbox (POLITICA)</text>
           <text x="400" y="138" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">pedido pelo stdin êÂ· tempo limite</text>
-          <line class="wf-flow" x1="512" y1="115" x2="605" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21-arrow)"/>
-          <rect class="wf-a" x="610" y="80" width="160" height="70" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <line class="wf-flow" x1="512" y1="115" x2="605" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m21-arrow)"/>
+          <rect class="wf-a" x="610" y="80" width="160" height="70" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="690" y="112" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-weight="600" font-size="14">codex exec</text>
           <text x="690" y="132" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">pela assinatura</text>
           <path d="M690,152 C 690,215 110,215 110,152" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#m21-arrow)"/>
@@ -167,17 +195,17 @@ runtime/pontes/codex-exec.sh "Responda apenas PONG"</pre>
           <defs>
             <pattern id="m21b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m21b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m21b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m21b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m21b-grid)"/>
           <rect x="30" y="90" width="150" height="50" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="105" y="120" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13">ê°Å¸ââ README.md</text>
-          <line class="wf-flow" x1="182" y1="105" x2="295" y2="55" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21b-arrow)"/>
-          <line class="wf-flow" x1="182" y1="125" x2="295" y2="175" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21b-arrow)"/>
-          <rect class="wf-a" x="300" y="25" width="180" height="55" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <line class="wf-flow" x1="182" y1="105" x2="295" y2="55" stroke="#697B93" stroke-width="2" marker-end="url(#m21b-arrow)"/>
+          <line class="wf-flow" x1="182" y1="125" x2="295" y2="175" stroke="#697B93" stroke-width="2" marker-end="url(#m21b-arrow)"/>
+          <rect class="wf-a" x="300" y="25" width="180" height="55" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="390" y="50" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">leitura do Claude</text>
           <text x="390" y="68" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">primeira opiniêÂ£o</text>
-          <rect class="wf-a" x="300" y="150" width="180" height="55" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect class="wf-a" x="300" y="150" width="180" height="55" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="390" y="175" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">leitura do Codex</text>
           <text x="390" y="193" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">via codex-exec.sh</text>
           <line x1="482" y1="55" x2="575" y2="105" stroke="#60a5fa" stroke-width="2" marker-end="url(#m21b-arrow)"/>
@@ -292,23 +320,23 @@ cat notas.txt</pre>
           <defs>
             <pattern id="m21c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m21c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m21c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m21c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m21c-arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m21c-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <rect x="30" y="25" width="170" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="115" y="50" fill="#bae6fd">read-only</text>
-            <rect x="30" y="95" width="170" height="40" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="115" y="120" fill="#bae6fd">workspace-write</text>
+            <rect x="30" y="25" width="170" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="115" y="50" fill="#bae6fd">read-only</text>
+            <rect x="30" y="95" width="170" height="40" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="115" y="120" fill="#bae6fd">workspace-write</text>
             <rect x="30" y="165" width="170" height="40" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/><text x="115" y="190" fill="#fca5a5">danger-full-access</text>
           </g>
-          <line x1="202" y1="45" x2="315" y2="100" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21c-arrow)"/>
-          <line x1="202" y1="115" x2="315" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21c-arrow)"/>
+          <line x1="202" y1="45" x2="315" y2="100" stroke="#697B93" stroke-width="2" marker-end="url(#m21c-arrow)"/>
+          <line x1="202" y1="115" x2="315" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m21c-arrow)"/>
           <line x1="202" y1="185" x2="315" y2="135" stroke="#f87171" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#m21c-arrow-r)"/>
           <g filter="url(#m21c-glow)"><rect x="320" y="80" width="160" height="70" rx="14" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/></g>
           <text x="400" y="110" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="14">porteiro</text>
           <text x="400" y="130" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">confere o sandbox</text>
-          <line class="wf-flow" x1="482" y1="105" x2="590" y2="65" stroke="#38bdf8" stroke-width="2" marker-end="url(#m21c-arrow)"/>
-          <rect class="wf-a" x="595" y="35" width="170" height="50" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <line class="wf-flow" x1="482" y1="105" x2="590" y2="65" stroke="#697B93" stroke-width="2" marker-end="url(#m21c-arrow)"/>
+          <rect class="wf-a" x="595" y="35" width="170" height="50" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="680" y="65" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="12">segue para o Codex</text>
           <line x1="482" y1="130" x2="590" y2="165" stroke="#f87171" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#m21c-arrow-r)"/>
           <rect x="595" y="145" width="170" height="60" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/>

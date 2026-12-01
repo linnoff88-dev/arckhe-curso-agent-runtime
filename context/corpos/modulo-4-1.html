@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: PolêÂ­tica de autonomia -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -64,7 +92,7 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 240" class="w-full h-auto" role="img" aria-label="Cinco degraus de autonomia, do N0 ao N4, crescendo da esquerda para a direita. Embaixo de cada degrau, quem age: no N0 e no N1 êÂ© o humano, no N2 o agente depois do sim, no N3 e no N4 o agente sozinho. O N2 estêÂ¡ destacado como o ponto do padrêÂ£o prepara e pede.">
           <defs>
-            <pattern id="m41-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m41-grid)"/>
@@ -74,18 +102,18 @@
             <rect x="185" y="125" width="130" height="65" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
             <text x="250" y="152" fill="#e5e7eb" font-size="13">N1 êÂ· prepara</text>
             <text x="250" y="172" fill="#9ca3af" font-size="11">vocêÂª executa</text>
-            <g filter="url(#m41-glow)"><rect x="330" y="95" width="140" height="95" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="400" y="128" fill="#fbbf24" font-size="14" font-weight="600">N2 êÂ· pede</text>
-            <text x="400" y="148" fill="#fde68a" font-size="11">executa depois</text>
-            <text x="400" y="164" fill="#fde68a" font-size="11">do seu sim</text>
-            <rect class="wf-a" x="485" y="65" width="130" height="125" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <g filter="url(#m41-glow)"><rect x="330" y="95" width="140" height="95" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="400" y="128" fill="#AA85B1" font-size="14" font-weight="600">N2 êÂ· pede</text>
+            <text x="400" y="148" fill="#AA85B1" font-size="11">executa depois</text>
+            <text x="400" y="164" fill="#AA85B1" font-size="11">do seu sim</text>
+            <rect class="wf-a" x="485" y="65" width="130" height="125" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="550" y="98" fill="#bae6fd" font-size="13">N3 êÂ· avisa</text>
             <text x="550" y="118" fill="#7dd3fc" font-size="11">faz e conta</text>
-            <rect class="wf-a" x="630" y="35" width="130" height="155" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="630" y="35" width="130" height="155" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="695" y="68" fill="#bae6fd" font-size="13">N4 êÂ· silêÂªncio</text>
             <text x="695" y="88" fill="#7dd3fc" font-size="11">faz sem aviso</text>
             <text x="180" y="218" fill="#9ca3af" font-size="12">o humano age</text>
-            <text x="400" y="218" fill="#fde68a" font-size="12">padrêÂ£o "prepara e pede"</text>
+            <text x="400" y="218" fill="#AA85B1" font-size="12">padrêÂ£o "prepara e pede"</text>
             <text x="622" y="218" fill="#7dd3fc" font-size="12">o agente age sozinho</text>
           </g>
         </svg>
@@ -286,9 +314,9 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 250" class="w-full h-auto" role="img" aria-label="Dois pedidos chegam ao Claude Code mesmo no modo que libera tudo. O pedido touch passa pelo settings.json e roda. O pedido rm -rf bate na lista deny do settings.json e êÂ© negado. Resultado provado no CHANGELOG 0.1.0.">
           <defs>
-            <pattern id="m41b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m41b-arrow-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m41b-arrow-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m41b-arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m41b-grid)"/>
@@ -297,14 +325,14 @@
             <text x="110" y="70" fill="#e5e7eb" font-size="13">pedido: touch</text>
             <rect x="30" y="160" width="160" height="50" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
             <text x="110" y="190" fill="#e5e7eb" font-size="13">pedido: rm -rf</text>
-            <g filter="url(#m41b-glow)"><rect x="300" y="70" width="200" height="110" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="400" y="110" fill="#fbbf24" font-size="14" font-weight="600">.claude/settings.json</text>
-            <text x="400" y="132" fill="#fde68a" font-size="11">lista deny</text>
-            <text x="400" y="150" fill="#fde68a" font-size="11">vale atêÂ© no modo que libera tudo</text>
-            <line class="wf-flow" x1="192" y1="65" x2="298" y2="100" stroke="#38bdf8" stroke-width="2"/>
+            <g filter="url(#m41b-glow)"><rect x="300" y="70" width="200" height="110" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="400" y="110" fill="#AA85B1" font-size="14" font-weight="600">.claude/settings.json</text>
+            <text x="400" y="132" fill="#AA85B1" font-size="11">lista deny</text>
+            <text x="400" y="150" fill="#AA85B1" font-size="11">vale atêÂ© no modo que libera tudo</text>
+            <line class="wf-flow" x1="192" y1="65" x2="298" y2="100" stroke="#697B93" stroke-width="2"/>
             <line x1="192" y1="185" x2="298" y2="155" stroke="#f87171" stroke-width="2"/>
-            <line class="wf-flow" x1="502" y1="100" x2="598" y2="65" stroke="#38bdf8" stroke-width="2" marker-end="url(#m41b-arrow-c)"/>
-            <rect class="wf-a" x="602" y="40" width="170" height="50" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <line class="wf-flow" x1="502" y1="100" x2="598" y2="65" stroke="#697B93" stroke-width="2" marker-end="url(#m41b-arrow-c)"/>
+            <rect class="wf-a" x="602" y="40" width="170" height="50" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="687" y="70" fill="#bae6fd" font-size="13">roda ê¢Åâ</text>
             <line x1="502" y1="155" x2="598" y2="185" stroke="#f87171" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#m41b-arrow-r)"/>
             <rect x="602" y="160" width="170" height="50" rx="12" fill="#2a0f0f" stroke="#f87171" stroke-width="2"/>
@@ -438,9 +466,9 @@ esac</pre>
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Claude Code e Codex, cada um com o seu prêÂ³prio login de assinatura. A ponte entre eles leva sêÂ³ o pedido e a resposta. Uma seta riscada em vermelho mostra que a credencial nêÂ£o atravessa a ponte.">
           <defs>
-            <pattern id="m41c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m41c-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m41c-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m41c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m41c-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m41c-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
@@ -450,11 +478,11 @@ esac</pre>
             <rect x="580" y="50" width="180" height="80" rx="14" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
             <text x="670" y="85" fill="#e5e7eb" font-size="14">Codex CLI</text>
             <text x="670" y="107" fill="#9ca3af" font-size="11">login prêÂ³prio (assinatura)</text>
-            <g filter="url(#m41c-glow)"><rect x="300" y="60" width="200" height="60" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="400" y="88" fill="#fbbf24" font-size="13" font-weight="600">ponte codex-exec.sh</text>
-            <text x="400" y="106" fill="#fde68a" font-size="11">pedido e resposta</text>
-            <line class="wf-flow" x1="222" y1="90" x2="296" y2="90" stroke="#38bdf8" stroke-width="2" marker-end="url(#m41c-arrow)"/>
-            <line class="wf-flow" x1="502" y1="90" x2="576" y2="90" stroke="#38bdf8" stroke-width="2" marker-end="url(#m41c-arrow)"/>
+            <g filter="url(#m41c-glow)"><rect x="300" y="60" width="200" height="60" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="400" y="88" fill="#AA85B1" font-size="13" font-weight="600">ponte codex-exec.sh</text>
+            <text x="400" y="106" fill="#AA85B1" font-size="11">pedido e resposta</text>
+            <line class="wf-flow" x1="222" y1="90" x2="296" y2="90" stroke="#697B93" stroke-width="2" marker-end="url(#m41c-arrow)"/>
+            <line class="wf-flow" x1="502" y1="90" x2="576" y2="90" stroke="#697B93" stroke-width="2" marker-end="url(#m41c-arrow)"/>
             <rect x="250" y="160" width="300" height="44" rx="10" fill="#2a0f0f" stroke="#f87171" stroke-width="1.8"/>
             <text x="400" y="187" fill="#fca5a5" font-size="12">ê°Å¸ââ credencial nêÂ£o atravessa a ponte</text>
             <line x1="150" y1="132" x2="250" y2="175" stroke="#f87171" stroke-width="2" stroke-dasharray="4 4"/>

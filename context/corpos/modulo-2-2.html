@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Sua primeira ponte MCP -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -54,15 +82,15 @@
           <defs>
             <pattern id="m22-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m22-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m22-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m22-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m22-grid)"/>
           <rect x="30" y="45" width="160" height="60" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="110" y="80" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-weight="600" font-size="13">Claude Code</text>
           <rect x="30" y="155" width="160" height="60" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
           <text x="110" y="190" text-anchor="middle" fill="#e5e7eb" font-family="Inter,sans-serif" font-weight="600" font-size="13">Codex</text>
-          <line class="wf-flow" x1="192" y1="75" x2="295" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22-arrow)"/>
-          <line class="wf-flow" x1="192" y1="185" x2="295" y2="145" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22-arrow)"/>
+          <line class="wf-flow" x1="192" y1="75" x2="295" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m22-arrow)"/>
+          <line class="wf-flow" x1="192" y1="185" x2="295" y2="145" stroke="#697B93" stroke-width="2" marker-end="url(#m22-arrow)"/>
           <text x="243" y="135" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">MCP êÂ· stdio</text>
           <g filter="url(#m22-glow)"><rect x="300" y="85" width="200" height="90" rx="14" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/></g>
           <text x="400" y="115" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="14">ponte-modelo</text>
@@ -70,10 +98,10 @@
           <text x="400" y="153" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">sêÂ³ leitura (N4)</text>
           <line x1="502" y1="115" x2="595" y2="75" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#m22-arrow)"/>
           <line x1="502" y1="145" x2="595" y2="185" stroke="#60a5fa" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#m22-arrow)"/>
-          <rect class="wf-a" x="600" y="45" width="170" height="60" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect class="wf-a" x="600" y="45" width="170" height="60" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="685" y="72" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">ê°Å¸Â©Âº agenda.csv</text>
           <text x="685" y="90" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">clêÂ­nica da Clara</text>
-          <rect class="wf-a" x="600" y="155" width="170" height="60" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+          <rect class="wf-a" x="600" y="155" width="170" height="60" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
           <text x="685" y="182" text-anchor="middle" fill="#bae6fd" font-family="Inter,sans-serif" font-size="13">ê°Å¸Â§Â¾ erp-vendas.csv</text>
           <text x="685" y="200" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">ERP do cliente da SêÂ´nia</text>
           <text x="400" y="240" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">uma ponte, dois agentes, nenhuma API</text>
@@ -320,7 +348,7 @@ TOTAL: R$ 856.00</pre>
           <defs>
             <pattern id="m22b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m22b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m22b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m22b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m22b-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
@@ -332,18 +360,18 @@ TOTAL: R$ 856.00</pre>
             <text x="305" y="98" fill="#60a5fa" font-size="11" font-weight="600">2 êÂ· chamada</text>
             <text x="305" y="118" fill="#bfdbfe" font-size="11">listar_horarios_livres</text>
             <text x="305" y="135" fill="#bfdbfe" font-size="11">{ data: 2026-10-07 }</text>
-            <rect class="wf-a" x="420" y="70" width="170" height="80" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="420" y="70" width="170" height="80" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="505" y="98" fill="#7dd3fc" font-size="11">3 êÂ· ponte lêÂª o CSV</text>
             <text x="505" y="118" fill="#bae6fd" font-size="12">status = livre</text>
             <text x="505" y="135" fill="#bae6fd" font-size="12">e data = 07/10</text>
-            <rect class="wf-a" x="615" y="70" width="165" height="80" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="615" y="70" width="165" height="80" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="697" y="98" fill="#7dd3fc" font-size="11">4 êÂ· resposta</text>
             <text x="697" y="118" fill="#bae6fd" font-size="12">08:00 Dra. Ana</text>
             <text x="697" y="135" fill="#bae6fd" font-size="12">16:00 Dr. Bruno</text>
           </g>
-          <line class="wf-flow" x1="192" y1="110" x2="212" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22b-arrow)"/>
-          <line class="wf-flow" x1="397" y1="110" x2="417" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22b-arrow)"/>
-          <line class="wf-flow" x1="592" y1="110" x2="612" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22b-arrow)"/>
+          <line class="wf-flow" x1="192" y1="110" x2="212" y2="110" stroke="#697B93" stroke-width="2" marker-end="url(#m22b-arrow)"/>
+          <line class="wf-flow" x1="397" y1="110" x2="417" y2="110" stroke="#697B93" stroke-width="2" marker-end="url(#m22b-arrow)"/>
+          <line class="wf-flow" x1="592" y1="110" x2="612" y2="110" stroke="#697B93" stroke-width="2" marker-end="url(#m22b-arrow)"/>
           <text x="400" y="195" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">o modelo escolhe a ferramenta e o campo; a conta êÂ© feita pela ponte, sempre igual</text>
         </svg>
       </div>

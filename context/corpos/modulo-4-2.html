@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: O agente propêÂµe, vocêÂª aprova -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -51,25 +79,25 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Fluxo do aprendizado em trêÂªs passos: o agente propêÂµe uma linha na tabela Aprendizado, o humano aprova ou recusa, e o aprovado êÂ© incorporado nas Lessons do AGENTS.md. Uma seta de volta mostra que o agente passa a seguir a regra nova. Uma seta vermelha riscada mostra que o agente nêÂ£o escreve direto nas Lessons.">
           <defs>
-            <pattern id="m42-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m42-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m42-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m42-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m42-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
             <marker id="m42-arrow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m42-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
-            <rect class="wf-a" x="30" y="70" width="190" height="70" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="30" y="70" width="190" height="70" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="125" y="100" fill="#bae6fd" font-size="13">1 êÂ· agente propêÂµe</text>
             <text x="125" y="120" fill="#7dd3fc" font-size="11">linha na tabela Aprendizado</text>
-            <line class="wf-flow" x1="222" y1="105" x2="296" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m42-arrow)"/>
-            <g filter="url(#m42-glow)"><rect x="300" y="65" width="200" height="80" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="400" y="98" fill="#fbbf24" font-size="14" font-weight="600">2 êÂ· vocêÂª decide</text>
-            <text x="400" y="120" fill="#fde68a" font-size="11">aprovado ou recusado</text>
-            <line class="wf-flow" x1="502" y1="105" x2="576" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m42-arrow)"/>
-            <rect class="wf-a" x="580" y="70" width="190" height="70" rx="14" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <line class="wf-flow" x1="222" y1="105" x2="296" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m42-arrow)"/>
+            <g filter="url(#m42-glow)"><rect x="300" y="65" width="200" height="80" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="400" y="98" fill="#AA85B1" font-size="14" font-weight="600">2 êÂ· vocêÂª decide</text>
+            <text x="400" y="120" fill="#AA85B1" font-size="11">aprovado ou recusado</text>
+            <line class="wf-flow" x1="502" y1="105" x2="576" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m42-arrow)"/>
+            <rect class="wf-a" x="580" y="70" width="190" height="70" rx="14" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="675" y="100" fill="#bae6fd" font-size="13">3 êÂ· incorpora</text>
             <text x="675" y="120" fill="#7dd3fc" font-size="11">## Lessons do AGENTS.md</text>
-            <path d="M675,142 C 675,200 125,200 125,142" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 6" marker-end="url(#m42-arrow)"/>
+            <path d="M675,142 C 675,200 125,200 125,142" fill="none" stroke="#697B93" stroke-width="1.5" stroke-dasharray="4 6" marker-end="url(#m42-arrow)"/>
             <text x="400" y="218" fill="#9ca3af" font-size="11">o agente passa a seguir a regra aprovada</text>
             <path d="M125,68 C 125,20 675,20 675,68" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#m42-arrow-r)"/>
             <rect x="320" y="10" width="160" height="26" rx="8" fill="#2a0f0f" stroke="#f87171" stroke-width="1.5"/>
@@ -212,24 +240,24 @@ Quando o humano corrigir vocêÂª, ou vocêÂª notar um erro seu: proponha
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="A linha aprovada sai da tabela Aprendizado da POLITICA.md e entra nas Lessons do AGENTS.md. Do AGENTS.md saem duas setas: uma para o Codex, que lêÂª o arquivo direto, e outra para o CLAUDE.md, que puxa o AGENTS.md com a linha arroba AGENTS.md e entrega ao Claude Code.">
           <defs>
-            <pattern id="m42b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m42b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m42b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m42b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m42b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m42b-grid)"/>
           <g font-family="Inter,sans-serif" text-anchor="middle">
             <rect x="30" y="85" width="190" height="60" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/>
             <text x="125" y="111" fill="#e5e7eb" font-size="13">POLITICA.md</text>
             <text x="125" y="130" fill="#9ca3af" font-size="11">linha "aprovado"</text>
-            <line class="wf-flow" x1="222" y1="115" x2="296" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#m42b-arrow)"/>
-            <g filter="url(#m42b-glow)"><rect x="300" y="80" width="190" height="70" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="395" y="110" fill="#fbbf24" font-size="14" font-weight="600">AGENTS.md</text>
-            <text x="395" y="130" fill="#fde68a" font-size="11">## Lessons</text>
-            <line class="wf-flow" x1="492" y1="100" x2="576" y2="55" stroke="#38bdf8" stroke-width="2" marker-end="url(#m42b-arrow)"/>
-            <rect class="wf-a" x="580" y="30" width="190" height="50" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <line class="wf-flow" x1="222" y1="115" x2="296" y2="115" stroke="#697B93" stroke-width="2" marker-end="url(#m42b-arrow)"/>
+            <g filter="url(#m42b-glow)"><rect x="300" y="80" width="190" height="70" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="395" y="110" fill="#AA85B1" font-size="14" font-weight="600">AGENTS.md</text>
+            <text x="395" y="130" fill="#AA85B1" font-size="11">## Lessons</text>
+            <line class="wf-flow" x1="492" y1="100" x2="576" y2="55" stroke="#697B93" stroke-width="2" marker-end="url(#m42b-arrow)"/>
+            <rect class="wf-a" x="580" y="30" width="190" height="50" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="675" y="60" fill="#bae6fd" font-size="13">Codex lêÂª direto</text>
-            <line class="wf-flow" x1="492" y1="130" x2="576" y2="175" stroke="#38bdf8" stroke-width="2" marker-end="url(#m42b-arrow)"/>
-            <rect class="wf-a" x="580" y="150" width="190" height="50" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <line class="wf-flow" x1="492" y1="130" x2="576" y2="175" stroke="#697B93" stroke-width="2" marker-end="url(#m42b-arrow)"/>
+            <rect class="wf-a" x="580" y="150" width="190" height="50" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="675" y="172" fill="#bae6fd" font-size="13">CLAUDE.md ê¢â â Claude</text>
             <text x="675" y="189" fill="#7dd3fc" font-size="11">pela linha @AGENTS.md</text>
           </g>

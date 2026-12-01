@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: LaboratêÂ³rio e projeto final -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -41,18 +69,18 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 260" class="w-full h-auto" role="img" aria-label="Escada de sete vias descendo da esquerda para a direita: API, MCP, CLI, SDK, uso do computador, ponte local e engenharia reversa. Cada degrau tem um teste. O êÂºltimo degrau, engenharia reversa, estêÂ¡ em vermelho, separado por uma linha tracejada com o rêÂ³tulo laboratêÂ³rio.">
           <defs>
-            <pattern id="m44-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m44-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m44-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="260" fill="url(#m44-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <g filter="url(#m44-glow)"><rect x="20" y="20" width="120" height="34" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="80" y="42" fill="#fbbf24" font-weight="600">1 êÂ· API</text>
-            <rect x="120" y="50" width="120" height="34" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="180" y="72" fill="#fde68a">2 êÂ· MCP</text>
-            <rect x="220" y="80" width="120" height="34" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="280" y="102" fill="#fde68a">3 êÂ· CLI</text>
-            <rect class="wf-a" x="320" y="110" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="380" y="132" fill="#bae6fd">4 êÂ· SDK</text>
-            <rect class="wf-a" x="420" y="140" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="480" y="162" fill="#bae6fd">5 êÂ· computador</text>
-            <rect class="wf-a" x="520" y="170" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="580" y="192" fill="#bae6fd">6 êÂ· ponte local</text>
+            <g filter="url(#m44-glow)"><rect x="20" y="20" width="120" height="34" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="80" y="42" fill="#AA85B1" font-weight="600">1 êÂ· API</text>
+            <rect x="120" y="50" width="120" height="34" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="180" y="72" fill="#AA85B1">2 êÂ· MCP</text>
+            <rect x="220" y="80" width="120" height="34" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="280" y="102" fill="#AA85B1">3 êÂ· CLI</text>
+            <rect class="wf-a" x="320" y="110" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="380" y="132" fill="#bae6fd">4 êÂ· SDK</text>
+            <rect class="wf-a" x="420" y="140" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="480" y="162" fill="#bae6fd">5 êÂ· computador</text>
+            <rect class="wf-a" x="520" y="170" width="120" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="580" y="192" fill="#bae6fd">6 êÂ· ponte local</text>
             <rect x="640" y="210" width="140" height="34" rx="8" fill="#2a0f0f" stroke="#f87171" stroke-width="1.8" stroke-dasharray="4 3"/><text x="710" y="232" fill="#fca5a5">7 êÂ· eng. reversa</text>
           </g>
           <line x1="560" y1="206" x2="790" y2="206" stroke="#f87171" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -216,26 +244,26 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="As seis etapas do projeto final em sequêÂªncia: escolher o sistema, preencher o CAPACIDADES.md, escolher a via mais alta, construir a ponte, rodar o time de trêÂªs papêÂ©is com polêÂ­tica N2 e entregar com o verificar e uma liêÂ§êÂ£o aprovada. A êÂºltima etapa estêÂ¡ destacada.">
           <defs>
-            <pattern id="m44b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m44b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m44b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m44b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m44b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m44b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-            <rect class="wf-a" x="10" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="10" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="66" y="100" fill="#bae6fd" font-weight="600">1 êÂ· sistema</text><text x="66" y="118" fill="#7dd3fc">sem API</text>
-            <rect class="wf-a" x="140" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="140" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="196" y="100" fill="#bae6fd" font-weight="600">2 êÂ· mapa</text><text x="196" y="118" fill="#7dd3fc">CAPACIDADES</text>
-            <rect class="wf-a" x="270" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="270" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="326" y="100" fill="#bae6fd" font-weight="600">3 êÂ· via</text><text x="326" y="118" fill="#7dd3fc">a mais alta</text>
-            <rect class="wf-a" x="400" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="400" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="456" y="100" fill="#bae6fd" font-weight="600">4 êÂ· ponte</text><text x="456" y="118" fill="#7dd3fc">R3 ou R5</text>
-            <rect class="wf-a" x="530" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <rect class="wf-a" x="530" y="70" width="112" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="586" y="100" fill="#bae6fd" font-weight="600">5 êÂ· time</text><text x="586" y="118" fill="#7dd3fc">R2 êÂ· N2</text>
-            <g filter="url(#m44b-glow)"><rect x="660" y="60" width="130" height="90" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="725" y="94" fill="#fbbf24" font-weight="600">6 êÂ· entrega</text><text x="725" y="112" fill="#fde68a">verificar OK</text><text x="725" y="128" fill="#fde68a">+ 1 liêÂ§êÂ£o</text>
+            <g filter="url(#m44b-glow)"><rect x="660" y="60" width="130" height="90" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="725" y="94" fill="#AA85B1" font-weight="600">6 êÂ· entrega</text><text x="725" y="112" fill="#AA85B1">verificar OK</text><text x="725" y="128" fill="#AA85B1">+ 1 liêÂ§êÂ£o</text>
           </g>
-          <g stroke="#38bdf8" stroke-width="2">
+          <g stroke="#697B93" stroke-width="2">
             <line x1="122" y1="105" x2="138" y2="105" marker-end="url(#m44b-arrow)"/>
             <line x1="252" y1="105" x2="268" y2="105" marker-end="url(#m44b-arrow)"/>
             <line x1="382" y1="105" x2="398" y2="105" marker-end="url(#m44b-arrow)"/>
