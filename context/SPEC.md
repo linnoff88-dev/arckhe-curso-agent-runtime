@@ -1,21 +1,21 @@
-# SPEC ê¢â¬â ARCKHê Agent Runtime (formato-curso-v2)
+# SPEC ê¢â¬â ARCKHÉ Agent Runtime (formato-curso-v2)
 
-Curso ARCKHê AI (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/ARCKHê-agent-runtime`.
-TêÂ­tulo exato: **ARCKHê Agent Runtime ê¢â¬â faêÂ§a qualquer IA usar qualquer ferramenta**. courseId = `agrt`.
+Curso ARCKHÉ AI (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/ARCKHÉ-agent-runtime`.
+TêÂ­tulo exato: **ARCKHÉ Agent Runtime ê¢â¬â faêÂ§a qualquer IA usar qualquer ferramenta**. courseId = `agrt`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1ê¢â¬â#31 valem).
 
-Fonte da verdade do conteêÂºdo: o kit em `~/projetos/ARCKHê-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
+Fonte da verdade do conteêÂºdo: o kit em `~/projetos/ARCKHÉ-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
 **NêÂ£o editar nada no kit.** Ler êÂ  vontade.
 
 ## PêÂºblico e tom
 
-- Comunidade ARCKHê AI, 30+, jêÂ¡ usa chat de IA, ouviu falar em Claude Code/Codex, **nêÂ£o precisa ser programador**, mas vai usar o terminal: cada termo têÂ©cnico êÂ© definido na 1êÂª vez (box "ê°Å¸â â¢ Novo aqui?").
+- Comunidade ARCKHÉ AI, 30+, jêÂ¡ usa chat de IA, ouviu falar em Claude Code/Codex, **nêÂ£o precisa ser programador**, mas vai usar o terminal: cada termo têÂ©cnico êÂ© definido na 1êÂª vez (box "ê°Å¸â â¢ Novo aqui?").
 - Personagens fixos (usar nos exemplos):
   - **Clara, 47, dona de clêÂ­nica** com a agenda numa planilha. Profissionais da clêÂ­nica: **Dra. Ana** e **Dr. Bruno** (sêÂ£o os do `runtime/exemplos/agenda.csv`).
   - **SêÂ´nia, 51, contadora**. O cliente dela êÂ© uma distribuidora cujo **ERP nêÂ£o tem API**, sêÂ³ exporta CSV de vendas (`runtime/exemplos/erp-vendas.csv`: clientes Mercado Sol, Padaria Lua, EmpêÂ³rio Mar).
 - Tom: direto, frases curtas, parêÂ¡grafos de 2ê¢â¬â4 linhas, sem coachzinho, portuguêÂªs correto com acentos.
 - **NêÂ£o citar nomes de criadores, canais ou vêÂ­deos de terceiros.** Falar sêÂ³ "vêÂ­deos que circularam sobre mods do Claude Code".
-- Casos de falha do ARCKHê: anêÂ´nimos ("aconteceu num projeto nosso").
+- Casos de falha do ARCKHÉ: anêÂ´nimos ("aconteceu num projeto nosso").
 
 ## Tese (atravessa o curso)
 
@@ -42,7 +42,7 @@ Tier C = estêÂ¡ numa receita com linha "Prova" (Fase 2). Mostrar o comando 
 
 | Comando (verbatim) | Fonte | Tier | SaêÂ­da/prova |
 |---|---|---|---|
-| `git clone https://github.com/linnoff88-dev/ARCKHê-agent-runtime meu-projeto` / `cd meu-projeto` | README | ê¢â¬â | ê¢â¬â |
+| `git clone https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime meu-projeto` / `cd meu-projeto` | README | ê¢â¬â | ê¢â¬â |
 | `node runtime/scripts/doctor.mjs` | README, LEIA-ME | A | ver bloco DOCTOR |
 | `npm i -g @anthropic-ai/claude-code` êÂ· `npm i -g @openai/codex` êÂ· `codex login` | doctor.mjs (dicas) | ê¢â¬â | ê¢â¬â |
 | `claude` / `codex` (abrir na pasta) | README | ê¢â¬â | ê¢â¬â |
@@ -61,7 +61,7 @@ Tier C = estêÂ¡ numa receita com linha "Prova" (Fase 2). Mostrar o comando 
 | `PONTE_DADOS=/caminho/da/exportacao` (campo `env` do `.mcp.json`) | R3 | ê¢â¬â | ê¢â¬â |
 | `npm i -g agent-browser` êÂ· `agent-browser install` | R5 | C | ê¢â¬â |
 | `agent-browser open https://example.com` êÂ· `agent-browser get title` êÂ· `agent-browser close` | R5 | C | esperado: `Example Domain` |
-| `claude -p "Use o time (planejador, executor, revisor). Tarefa: crie saudacao.txt com a frase 'OlêÂ¡, comunidade ARCKHê'. Termine com a resposta do revisor."` | R2 | B | `saudacao.txt` correto, revisor `APROVADO`; custo ~US$ 0,73 equivalente de API (na assinatura êÂ© cota, nêÂ£o cobranêÂ§a) |
+| `claude -p "Use o time (planejador, executor, revisor). Tarefa: crie saudacao.txt com a frase 'OlêÂ¡, comunidade ARCKHÉ'. Termine com a resposta do revisor."` | R2 | B | `saudacao.txt` correto, revisor `APROVADO`; custo ~US$ 0,73 equivalente de API (na assinatura êÂ© cota, nêÂ£o cobranêÂ§a) |
 | `cat saudacao.txt` | R2 | B | a frase |
 | `claude --bg --permission-mode plan --name revisor "Leia runtime/POLITICA.md e responda em uma linha qual êÂ© o teto de 'Enviar'."` | R4 | C | ê¢â¬â |
 | `claude --bg --model sonnet --name executor "Crie resumo.md com 3 linhas sobre o que êÂ© este kit."` | R4 | C | ê¢â¬â |
@@ -71,18 +71,18 @@ Tier C = estêÂ¡ numa receita com linha "Prova" (Fase 2). Mostrar o comando 
 | `claude --help` êÂ· `codex --help` | ROTEAMENTO | ê¢â¬â | ê¢â¬â |
 | `claude --plugin-dir /caminho/do/kit/runtime/mods/runtime-guarda` (levar a guarda a outro projeto, sêÂ³ nesta sessêÂ£o) | R7 | B (0.3.0) | `rm -r pasta` barrado pelo "Raio", pasta intacta; Edit em arquivo de outra sessêÂ£o barrado pela "colisêÂ£o" |
 | prova do raio (R7, verbatim): `mkdir -p /tmp/teste-raio/x && echo a > /tmp/teste-raio/x/a && cd /tmp/teste-raio` e `printf '{"cwd":"%s","tool_name":"Bash","tool_input":{"command":"rm -r x"}}' "$PWD" \| node /caminho/do/kit/runtime/mods/runtime-guarda/hooks/raio.mjs` | R7 | B (0.3.0) | esperado: `"permissionDecision":"ask"` e `Raio: este comando apaga 1 arquivo(s)` |
-| `ARCKHê_COLISAO_MIN=60` (muda a janela de 30 min) | R7 | ê¢â¬â | ê¢â¬â |
+| `ARCKHÉ_COLISAO_MIN=60` (muda a janela de 30 min) | R7 | ê¢â¬â | ê¢â¬â |
 | `claude --plugin-dir runtime/mods/runtime-painel` e, na sessêÂ£o, `/painel` | R7 | B (0.3.0) | painel com sessêÂµes do `claude --bg`, botêÂµes Atualizar e Parar |
 | `claude plugin validate runtime/mods/runtime-painel` êÂ· `claude plugin test runtime/mods/runtime-painel` | R7 | B (0.3.0) | passa êÂ· `1 pass` |
 
 **Kit 0.3.0 (commit e36b7ed):** 7 receitas R1ê¢â¬âR7. O CHANGELOG agora tem as provas da 0.2.0 (R3ê¢â¬âR6: selftest, `claude mcp list` Connected, `claude -p` com 08:00 Dra. Ana e 16:00 Dr. Bruno, `claude --bg` + observar com sessêÂ£o `background ê¢â¬Â¦ done` que respondeu "N2", verificar 4/4 e FALHA saêÂ­da 1, agent-browser `Example Domain`) e da 0.3.0 (guarda e painel). Portanto os Tier C acima viraram Tier B: pode citar "provado no CHANGELOG 0.2.0/0.3.0".
 **Aprendido (CHANGELOG 0.2.0):** `claude --bg` exige pasta marcada como confiêÂ¡vel ê¢â¬â o aviso abre com **"No, exit" selecionado** (mude para "Yes, I trust this folder") ê¢â¬â e **nêÂ£o aceita `-p`** (`--bg and --print conflict`).
-**Guarda jêÂ¡ vem ligada no kit** pelo `.claude/settings.json` (hooks PreToolUse/PostToolUse chamando `runtime/mods/runtime-guarda/hooks/colisao.mjs` e `raio.mjs`). Guarda nunca decide sozinha: pergunta (N2). ColisêÂ£o: arquivo que outra sessêÂ£o editou, ou que mudou por fora, nos êÂºltimos 30 min ê¢â â pergunta seguir / worktree / cancelar. Raio: antes de `rm` ou `git clean` que apagaria arquivos existentes ê¢â â mostra quantos, tamanho e primeiros caminhos. Registro em `~/.local/state/ARCKHê-runtime/toques.json`, limpa apêÂ³s 24 h. Limite: o Codex ainda nêÂ£o tem gancho "antes de editar"; a colisêÂ£o **detecta** ediêÂ§êÂµes do Codex pela data do arquivo. Mods rodam com as permissêÂµes do Claude Code: ler o cêÂ³digo de mod de terceiro antes de instalar.
+**Guarda jêÂ¡ vem ligada no kit** pelo `.claude/settings.json` (hooks PreToolUse/PostToolUse chamando `runtime/mods/runtime-guarda/hooks/colisao.mjs` e `raio.mjs`). Guarda nunca decide sozinha: pergunta (N2). ColisêÂ£o: arquivo que outra sessêÂ£o editou, ou que mudou por fora, nos êÂºltimos 30 min ê¢â â pergunta seguir / worktree / cancelar. Raio: antes de `rm` ou `git clean` que apagaria arquivos existentes ê¢â â mostra quantos, tamanho e primeiros caminhos. Registro em `~/.local/state/ARCKHÉ-runtime/toques.json`, limpa apêÂ³s 24 h. Limite: o Codex ainda nêÂ£o tem gancho "antes de editar"; a colisêÂ£o **detecta** ediêÂ§êÂµes do Codex pela data do arquivo. Mods rodam com as permissêÂµes do Claude Code: ler o cêÂ³digo de mod de terceiro antes de instalar.
 
 Prompts para colar no agente (podem ser criados, desde que sêÂ³ mandem o agente usar arquivos/comandos acima).
 Prompt do README (verbatim): `Leia runtime/LEIA-ME.md e me ajude a preencher o CAPACIDADES.md para o meu trabalho.`
 Prompt de R1 (verbatim): `Use runtime/pontes/codex-exec.sh para pedir ao Codex uma revisêÂ£o do arquivo README.md: o que estêÂ¡ confuso para um iniciante? Depois compare com a sua opiniêÂ£o.`
-Prompt de R2 (verbatim): `Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: crie saudacao.txt com a frase "OlêÂ¡, comunidade ARCKHê".`
+Prompt de R2 (verbatim): `Use o time: o planejador planeja, o executor faz e o revisor confere. Tarefa: crie saudacao.txt com a frase "OlêÂ¡, comunidade ARCKHÉ".`
 Prompt de R5 (verbatim): `Use o agent-browser para abrir <site>, ler a tabela de preêÂ§os e me devolver em CSV. NêÂ£o clique em botêÂµes de envio ou compra: se precisar, pare e me pergunte.`
 Prompt de R6 (verbatim): `/goal Cumpra o goal em meu-goal.md. Depois de cada etapa rode node runtime/scripts/verificar.mjs meu-goal.md. SêÂ³ pare com todos OK ou num portêÂ£o humano do goal.`
 
@@ -257,15 +257,15 @@ Cada mêÂ³dulo: 6 têÂ³picos, `~35 min`, nêÂ­vel entre parêÂªn
 
 Cada pêÂ¡gina êÂ© montada por `python3 scripts/montar.py` a partir de partes:
 - `context/partes/` ê¢â¬â cabeêÂ§a, nav e cauda compartilhadas (NINGUêâ°M edita alêÂ©m do autor do curso).
-- Corpo de mêÂ³dulo: `context/corpos/modulo-X-Y.html`. ComeêÂ§a em `<nav aria-label="Trilha de navegaêÂ§êÂ£o"` e termina no fechamento `</div>` do grid (depois de `</aside>`). Depois do corpo, opcionalmente, uma linha `<!--CHECKS-->` seguida de JS puro com as chamadas `ARCKHê.registerCheck(...)` (sem `<script>`).
+- Corpo de mêÂ³dulo: `context/corpos/modulo-X-Y.html`. ComeêÂ§a em `<nav aria-label="Trilha de navegaêÂ§êÂ£o"` e termina no fechamento `</div>` do grid (depois de `</aside>`). Depois do corpo, opcionalmente, uma linha `<!--CHECKS-->` seguida de JS puro com as chamadas `ARCKHÉ.registerCheck(...)` (sem `<script>`).
 - Corpo de êÂ­ndice de trilha: `context/corpos/trilhaN.html`. ComeêÂ§a em `<header` e termina depois do êÂºltimo modal.
 - Primeira linha de todo corpo: `<!--TITLE: <têÂ­tulo da aba sem o sufixo> -->`.
 - MêÂ³dulo-modelo (CONGELADO, sêÂ³ ler): `context/corpos/modulo-1-1.html`. êÂndice-modelo (CONGELADO): `context/corpos/trilha1.html`. Copiar padrêÂµes cortando por marcador de texto, nunca por nêÂºmero de linha.
 
 ## Regras de cada mêÂ³dulo
 
-- 500ê¢â¬â850 linhas no HTML montado (ê¢â°Ë 330ê¢â¬â700 linhas de corpo). 6 `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6.
-- Cada seêÂ§êÂ£o: cêÂ­rculo numerado grande, h2 = têÂ­tulo do mapa acima (idêÂªntico), botêÂ£o "Tenho dêÂºvida" (`data-ARCKHê-doubt-toggle`), parêÂ¡grafos com `data-ARCKHê-block="mX-Y-tN-pK"`, botêÂ£o "Marcar como lido" no fim com `flex justify-start`.
+- 500ê¢â¬â850 linhas no HTML montado (ê¢â°Ë 330ê¢â¬â700 linhas de corpo). 6 `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6.
+- Cada seêÂ§êÂ£o: cêÂ­rculo numerado grande, h2 = têÂ­tulo do mapa acima (idêÂªntico), botêÂ£o "Tenho dêÂºvida" (`data-ARCKHÉ-doubt-toggle`), parêÂ¡grafos com `data-ARCKHÉ-block="mX-Y-tN-pK"`, botêÂ£o "Marcar como lido" no fim com `flex justify-start`.
 - VARIEDADE por mêÂ³dulo: ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ ou comparaêÂ§êÂ£o, ê¢â°Â¥1 timeline (passos numerados), ê¢â°Â¥2 tip boxes (`bg-primary/10 border-primary/30`), tabela quando couber, ê¢â°Â¥1 box "ê°Å¸â â¢ Novo aqui?" definindo termo na 1êÂª apariêÂ§êÂ£o, grid de 4 mini-cards "conceitos-chave" na maioria das seêÂ§êÂµes, 1 box de alerta vermelho quando fizer sentido.
 - **SVG:** ê¢â°Â¥2 SVGs inline por mêÂ³dulo (visual-first). Estilo do modelo: grid de pontos, glow `stdDeviation="1.8"` sêÂ³ na caixa-foco, `font-family="Inter,sans-serif"`, `role="img"` + `aria-label` descritivo, `class="w-full h-auto"`, **ids prefixados pelo mêÂ³dulo** (ex.: `m23-grid`, `m23b-arrow`). AnimaêÂ§êÂ£o sêÂ³ com as classes `wf-a`/`wf-flow`. Logo abaixo de cada SVG: `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> ê¢â¬Â¦</p>`.
 - **Terminal:** comando copiêÂ¡vel num code box "copy-run" (ver modelo, têÂ³pico 3): cabeêÂ§alho "ê°Å¸Å½Â¯ Objetivo: ê¢â¬Â¦", instruêÂ§êÂ£o de onde rodar, `<pre class="font-mono ê¢â¬Â¦">` com o comando REAL (sêÂ³ da tabela de comandos permitidos), rodapêÂ© "Como verificar:". SaêÂ­da real (Tier A) pode aparecer num segundo `<pre>` com rêÂ³tulo "SaêÂ­da real (05/10/2026)". Tier C: rêÂ³tulo "Resultado esperado (pela receita)" e o texto da Prova, sem fingir terminal.
@@ -287,15 +287,15 @@ PRONTO: siga para runtime/receitas/R1-claude-usa-codex.md</pre>
   Para prompt de agente, o mesmo box com "Abra <code>claude</code> na pasta do kit e cole:" e o prompt no `<pre>`.
   Para Tier B/C, troque "SaêÂ­da real" por "Resultado provado no CHANGELOG 0.x.0:" e escreva sêÂ³ o que o CHANGELOG/receita diz.
 - Escapar `<` e `>` dentro de `<pre>` como `&lt;` `&gt;`. VariêÂ¡veis como `&lt;assim&gt;`.
-- 1 checagem leve por mêÂ³dulo (`data-ARCKHê-check="modulo-X-Y#q1"`, 3 opêÂ§êÂµes) + `ARCKHê.registerCheck` depois de `<!--CHECKS-->`, com explicaêÂ§êÂ£o por opêÂ§êÂ£o.
-- TOC lateral (`data-ARCKHê-toc`) com os 6 têÂ³picos, têÂ­tulos curtos.
-- Meter do mêÂ³dulo no header (`data-ARCKHê-meter="modulo:X-Y"`, "0 de 6").
+- 1 checagem leve por mêÂ³dulo (`data-ARCKHÉ-check="modulo-X-Y#q1"`, 3 opêÂ§êÂµes) + `ARCKHÉ.registerCheck` depois de `<!--CHECKS-->`, com explicaêÂ§êÂ£o por opêÂ§êÂ£o.
+- TOC lateral (`data-ARCKHÉ-toc`) com os 6 têÂ³picos, têÂ­tulos curtos.
+- Meter do mêÂ³dulo no header (`data-ARCKHÉ-meter="modulo:X-Y"`, "0 de 6").
 - Resumo final (5 ê¢Åâ), "PrêÂ³ximo mêÂ³dulo", botêÂµes ê¢â Â trilha / prêÂ³ximo ê¢â â. êÅ¡ltimo mêÂ³dulo da trilha aponta para `../trilhaN+1/index.html`; o 4.4 aponta para `../../index.html` ("Voltar ao inêÂ­cio").
 - Breadcrumb: InêÂ­cio / Trilha N / MêÂ³dulo X.Y.
 
 ## Regras do êÂ­ndice de trilha
 
-Copiar `context/corpos/trilha1.html`: header com gradiente + hero SVG novo (tema da trilha, ids `tNh-ê¢â¬Â¦`) + stats (4 MêÂ³dulos, 24 TêÂ³picos, ~2h20, NêÂ­vel) + meter `trilha:N` ("0 de 24"); "Mapa da trilha" (4 cards-êÂ¢ncora, subtêÂ­tulo PUNCHY = o texto entre aspas do mapa, emoji no têÂ­tulo, `~35 min`); h2 "ConteêÂºdo detalhado"; um card por mêÂ³dulo com `id="modulo-X-Y" data-ARCKHê-module data-ARCKHê-track`, meter do mêÂ³dulo, 6 têÂ³picos expansêÂ­veis (cêÂ­rculo numerado, emoji, têÂ­tulo = MESMO têÂ­tulo do h2, subtêÂ­tulo curto, 3 partes "O que êÂ© / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` ê¢â â `id="tN-X-Y"` com N = nêÂºmero do têÂ³pico, ex. `t3-2-4`), botêÂµes "Ver em Modal" e "Ver Completo" êÂ  esquerda (`justify-start`); navegaêÂ§êÂ£o ê¢â Â trilha anterior / prêÂ³xima trilha ê¢â â; modais com iframe (um por mêÂ³dulo).
+Copiar `context/corpos/trilha1.html`: header com gradiente + hero SVG novo (tema da trilha, ids `tNh-ê¢â¬Â¦`) + stats (4 MêÂ³dulos, 24 TêÂ³picos, ~2h20, NêÂ­vel) + meter `trilha:N` ("0 de 24"); "Mapa da trilha" (4 cards-êÂ¢ncora, subtêÂ­tulo PUNCHY = o texto entre aspas do mapa, emoji no têÂ­tulo, `~35 min`); h2 "ConteêÂºdo detalhado"; um card por mêÂ³dulo com `id="modulo-X-Y" data-ARCKHÉ-module data-ARCKHÉ-track`, meter do mêÂ³dulo, 6 têÂ³picos expansêÂ­veis (cêÂ­rculo numerado, emoji, têÂ­tulo = MESMO têÂ­tulo do h2, subtêÂ­tulo curto, 3 partes "O que êÂ© / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` ê¢â â `id="tN-X-Y"` com N = nêÂºmero do têÂ³pico, ex. `t3-2-4`), botêÂµes "Ver em Modal" e "Ver Completo" êÂ  esquerda (`justify-start`); navegaêÂ§êÂ£o ê¢â Â trilha anterior / prêÂ³xima trilha ê¢â â; modais com iframe (um por mêÂ³dulo).
 
 ## Cores
 
