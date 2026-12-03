@@ -1,10 +1,10 @@
 # SPEC ê¢â¬â ARCKHÉ Agent Runtime (formato-curso-v2)
 
-Curso ARCKHÉ AI (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/ARCKHÉ-agent-runtime`.
+Curso ARCKHÉ AI (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/arckhe-inema-agent-runtime`.
 TêÂ­tulo exato: **ARCKHÉ Agent Runtime ê¢â¬â faêÂ§a qualquer IA usar qualquer ferramenta**. courseId = `agrt`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1ê¢â¬â#31 valem).
 
-Fonte da verdade do conteêÂºdo: o kit em `~/projetos/ARCKHÉ-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
+Fonte da verdade do conteêÂºdo: o kit em `~/projetos/arckhe-inema-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
 **NêÂ£o editar nada no kit.** Ler êÂ  vontade.
 
 ## PêÂºblico e tom
@@ -42,7 +42,7 @@ Tier C = estêÂ¡ numa receita com linha "Prova" (Fase 2). Mostrar o comando 
 
 | Comando (verbatim) | Fonte | Tier | SaêÂ­da/prova |
 |---|---|---|---|
-| `git clone https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime meu-projeto` / `cd meu-projeto` | README | ê¢â¬â | ê¢â¬â |
+| `git clone https://github.com/linnoff88-dev/arckhe-inema-agent-runtime meu-projeto` / `cd meu-projeto` | README | ê¢â¬â | ê¢â¬â |
 | `node runtime/scripts/doctor.mjs` | README, LEIA-ME | A | ver bloco DOCTOR |
 | `npm i -g @anthropic-ai/claude-code` êÂ· `npm i -g @openai/codex` êÂ· `codex login` | doctor.mjs (dicas) | ê¢â¬â | ê¢â¬â |
 | `claude` / `codex` (abrir na pasta) | README | ê¢â¬â | ê¢â¬â |
