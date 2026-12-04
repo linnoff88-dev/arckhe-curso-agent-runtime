@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Lint do curso v2 (PT): manifesto idêÂªntico, têÂ³picos = manifesto, têÂ­tulos h2 = SPEC, linhas, SVG,
-ids de SVG êÂºnicos, Mapa da trilha, Ver Completo, links relativos, comandos fora da lista.
-Uso: python3 scripts/lint.py [arquivo ...]   (sem argumento: todas as pêÂ¡ginas PT)"""
+"""Lint do curso v2 (PT): manifesto idêntico, tópicos = manifesto, títulos h2 = SPEC, linhas, SVG,
+ids de SVG únicos, Mapa da trilha, Ver Completo, links relativos, comandos fora da lista.
+Uso: python3 scripts/lint.py [arquivo ...]   (sem argumento: todas as páginas PT)"""
 import re, sys, json, os
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 spec = (RAIZ / 'context' / 'SPEC.md').read_text(encoding='utf-8')
 
-# têÂ­tulos dos têÂ³picos por mêÂ³dulo, lidos do mapa congelado da SPEC
+# títulos dos tópicos por módulo, lidos do mapa congelado da SPEC
 TOPICOS = {}
 atual = None
 for linha in spec.split('\n'):
@@ -34,7 +34,7 @@ for p in paginas:
     if 'https://ARCKHê.pro' not in txt: falha(rel, 'sem PRO')
     if not re.search(r'<a [^>]*text-sky-400[^>]*>ARCKHê AI</a>', txt): falha(rel, 'sem ARCKHê AI')
     if txt.find('ANTI-FOUC') > txt.find('cdn.tailwindcss.com'): falha(rel, 'anti-FOUC fora de ordem')
-    if re.search(r'justify-center space-x', txt): falha(rel, 'justify-center em botêÂµes')
+    if re.search(r'justify-center space-x', txt): falha(rel, 'justify-center em botões')
     ids = re.findall(r'<(?:pattern|filter|marker|linearGradient|radialGradient)[^>]*\sid="([^"]+)"', txt)
     dup = {i for i in ids if ids.count(i) > 1}
     if dup: falha(rel, f'ids de SVG repetidos: {sorted(dup)[:5]}')
@@ -50,10 +50,10 @@ for p in paginas:
         h2 = re.findall(r'<h2 class="text-2xl font-bold flex-1">(.*?)</h2>', txt)
         esperado = TOPICOS.get(mid, [])
         print(f'{str(rel):34} linhas={linhas:<4} topicos={n} svg={svg} copyrun={txt.count("Como verificar")} check={txt.count("registerCheck(")}')
-        if n != 6: falha(rel, f'{n} têÂ³picos (precisa 6)')
+        if n != 6: falha(rel, f'{n} tópicos (precisa 6)')
         if not 500 <= linhas <= 850: falha(rel, f'{linhas} linhas fora de 500-850')
-        if svg < 2: falha(rel, f'{svg} SVG (mêÂ­nimo 2)')
-        if [re.sub('<[^>]+>', '', x) for x in h2] != esperado: falha(rel, f'h2 ê¢â°Â  SPEC: {h2}')
+        if svg < 2: falha(rel, f'{svg} SVG (mínimo 2)')
+        if [re.sub('<[^>]+>', '', x) for x in h2] != esperado: falha(rel, f'h2 ≠ SPEC: {h2}')
         if 'registerCheck(' not in txt: falha(rel, 'sem checagem')
         if 'data-ARCKHê-toc' not in txt: falha(rel, 'sem TOC')
     elif p.name == 'index.html' and 'trilha' in str(p.parent):
@@ -62,11 +62,11 @@ for p in paginas:
         vc = txt.count('>Ver Completo<'); tp = txt.count('class="topic-item"')
         print(f'{str(rel):34} modulos={mods} ver_completo={vc} topicos={tp} svg={txt.count(chr(114)+"ole=\"img\"")}')
         if '>Mapa da trilha<' not in txt: falha(rel, 'sem Mapa da trilha')
-        if mods != 4 or vc != 4 or tp != 24: falha(rel, 'precisa 4 mêÂ³dulos, 4 Ver Completo, 24 têÂ³picos')
+        if mods != 4 or vc != 4 or tp != 24: falha(rel, 'precisa 4 módulos, 4 Ver Completo, 24 tópicos')
         for mid, tits in TOPICOS.items():
             if mid.startswith(tn):
                 for t in tits:
-                    if f'<span class="font-medium">{t}</span>' not in txt: falha(rel, f'têÂ³pico ausente/diferente: {mid} "{t}"')
+                    if f'<span class="font-medium">{t}</span>' not in txt: falha(rel, f'tópico ausente/diferente: {mid} "{t}"')
 
 for f in falhas: print('FALHA', f)
 print('LINT OK' if not falhas else f'LINT FALHOU ({len(falhas)})')

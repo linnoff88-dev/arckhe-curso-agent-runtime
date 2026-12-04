@@ -2,45 +2,44 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>Trilha 3 êÂ· Rotear e executar | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocêÂª jêÂ¡ tem, pela via mais estêÂ¡vel e com regras claras." name="description"/>
+<meta content="agrt" name="inema-course"/>
+<title>Trilha 3 · Rotear e executar | ARCKHÉ AI Agent Runtime</title>
+<meta content="Curso gratuito do ARCKHÉ AI.CLUB: use o kit ARCKHÉ AI Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -57,13 +56,13 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-inema-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -112,15 +111,15 @@
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .text-amber-400 { color: #92400e; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217, 119, 6, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217, 119, 6, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217, 119, 6, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13, 148, 136, 0.12); }
     html:not(.dark) .bg-teal-500\/10 { background-color: rgba(13, 148, 136, 0.08); }
@@ -133,17 +132,17 @@
 
     /* Light mode - remove gradientes e cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.22); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(185, 28, 28, 0.06); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185, 28, 28, 0.25); }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -153,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -169,28 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
+    .inema-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
+<link href="https://inematds.github.io/curso-agent-runtime/curso/trilha3/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/curso/trilha3/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/curso/trilha3/" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÅ</span>
+<span class="text-2xl">🔌</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span>
+<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparêÂªncia" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Aparência" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Aparência</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">SêÂ©pia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
+<div aria-label="Tema" class="inema-segment">
+<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
+<button data-inema-set-theme="claro" type="button">Claro</button>
+<button data-inema-set-theme="sepia" type="button">Sépia</button>
+<button data-inema-set-theme="foco" type="button">Foco</button>
+<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="inema-segment">
+<button data-inema-set-font="inter" type="button">Inter</button>
+<button data-inema-set-font="system" type="button">Sistema</button>
+<button data-inema-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="inema-segment">
+<button data-inema-set-fontscale="100" type="button">A</button>
+<button data-inema-set-fontscale="112" type="button">A+</button>
+<button data-inema-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">MêÂ©dio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="inema-segment">
+<button data-inema-set-linewidth="60" type="button">Estreito</button>
+<button data-inema-set-linewidth="68" type="button">Médio</button>
+<button data-inema-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
+<div aria-label="Entrelinha" class="inema-segment">
+<button data-inema-set-leading="1.45" type="button">Compacto</button>
+<button data-inema-set-leading="1.7" type="button">Confortável</button>
 </div>
 </div>
 </div>
@@ -250,29 +248,29 @@
 </div>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
 <div>
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">TRILHA 3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢Å¡â¢ê¯Â¸Â Rotear e executar</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Com as pontes ligadas, falta decidir quem faz o trabalho e como provar que terminou. Escolha o modelo certo para render a cota, monte um time de trêÂªs papêÂ©is, solte sessêÂµes em segundo plano e deixe um agente trabalhar por horas atêÂ© a verificaêÂ§êÂ£o passar.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">⚙️ Rotear e executar</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Com as pontes ligadas, falta decidir quem faz o trabalho e como provar que terminou. Escolha o modelo certo para render a cota, monte um time de três papéis, solte sessões em segundo plano e deixe um agente trabalhar por horas até a verificação passar.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">4</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">24</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~2h20</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">MêÂ©dio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">4</div><div class="text-xs text-neutral-400">Módulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">24</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~2h20</div><div class="text-xs text-neutral-400">Duração</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Médio</div><div class="text-xs text-neutral-400">Nível</div></div>
 </div>
-<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="trilha:3" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso da trilha 3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="trilha:3" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="mt-8 lg:mt-0 rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 overflow-hidden">
-<svg aria-label="Um seletor de quatro nêÂ­veis de modelo, de menor a super, com o menor aceso. Dele saem trêÂªs sessêÂµes em paralelo, planejador, executor e revisor, que passam por um portêÂ£o roxo de verificaêÂ§êÂ£o marcado 4 de 4 OK." class="w-full h-auto" role="img" viewbox="0 0 380 240">
+<svg aria-label="Um seletor de quatro níveis de modelo, de menor a super, com o menor aceso. Dele saem três sessões em paralelo, planejador, executor e revisor, que passam por um portão roxo de verificação marcado 4 de 4 OK." class="w-full h-auto" role="img" viewbox="0 0 380 240">
 <defs>
 <pattern height="28" id="t3h-grid" patternunits="userSpaceOnUse" width="28"><circle cx="1.2" cy="1.2" fill="#c084fc" opacity="0.12" r="1.2"></circle></pattern>
 <filter height="180%" id="t3h-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="t3h-arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker>
+<marker id="t3h-arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#t3h-grid)" height="240" width="380" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" font-size="10" text-anchor="middle">
@@ -282,69 +280,69 @@
 <g filter="url(#t3h-glow)"><rect fill="#1e1233" height="22" rx="6" stroke="#c084fc" stroke-width="2" width="70" x="20" y="120"></rect></g>
 <text fill="#c084fc" font-weight="600" x="55" y="135">menor</text>
 <text fill="#e9d5ff" font-size="9" x="55" y="165">comece aqui</text>
-<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#697B93" stroke-width="1.8" width="110" x="125" y="45"></rect><text fill="#bae6fd" font-size="11" x="180" y="62">ê°Å¸Â§Â­ planejador</text>
-<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#697B93" stroke-width="1.8" width="110" x="125" y="100"></rect><text fill="#bae6fd" font-size="11" x="180" y="117">ê°Å¸âºÂ ê¯Â¸Â executor</text>
-<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#697B93" stroke-width="1.8" width="110" x="125" y="155"></rect><text fill="#bae6fd" font-size="11" x="180" y="172">ê°Å¸âÂ revisor</text>
-<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#697B93" stroke-width="1.6" x1="237" x2="282" y1="58" y2="100"></line>
-<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#697B93" stroke-width="1.6" x1="237" x2="282" y1="113" y2="113"></line>
-<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#697B93" stroke-width="1.6" x1="237" x2="282" y1="168" y2="126"></line>
+<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#38bdf8" stroke-width="1.8" width="110" x="125" y="45"></rect><text fill="#bae6fd" font-size="11" x="180" y="62">🧭 planejador</text>
+<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#38bdf8" stroke-width="1.8" width="110" x="125" y="100"></rect><text fill="#bae6fd" font-size="11" x="180" y="117">🛠️ executor</text>
+<rect class="wf-a" fill="#0b1f2e" height="26" rx="8" stroke="#38bdf8" stroke-width="1.8" width="110" x="125" y="155"></rect><text fill="#bae6fd" font-size="11" x="180" y="172">🔍 revisor</text>
+<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#38bdf8" stroke-width="1.6" x1="237" x2="282" y1="58" y2="100"></line>
+<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#38bdf8" stroke-width="1.6" x1="237" x2="282" y1="113" y2="113"></line>
+<line class="wf-flow" marker-end="url(#t3h-arrow)" stroke="#38bdf8" stroke-width="1.6" x1="237" x2="282" y1="168" y2="126"></line>
 <rect fill="#1e1233" height="76" rx="12" stroke="#c084fc" stroke-width="2" width="78" x="287" y="75"></rect>
 <text fill="#c084fc" font-size="11" font-weight="600" x="326" y="105">verificar</text>
 <text fill="#e9d5ff" font-size="11" x="326" y="125">4/4 OK</text>
 </g>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="190" y="215">modelo certo êÂ· time em paralelo êÂ· pronto com prova</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="190" y="215">modelo certo · time em paralelo · pronto com prova</text>
 </svg>
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-track="3" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-track="3" id="conteudo">
 <section class="mb-12">
 <h2 class="text-2xl font-bold mb-6">Mapa da trilha</h2>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-1">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸Å½Å¡ê¯Â¸Â Modelo certo, cota rende</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🎚️ Modelo certo, cota rende</h3>
 <p class="text-xs text-neutral-400">Comece pelo menor</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸âÂ¥ Time de trêÂªs papêÂ©is</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">👥 Time de três papéis</h3>
 <p class="text-xs text-neutral-400">Planeja, faz, confere</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-3">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.3</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸Â§Âµ Time em segundo plano</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🧵 Time em segundo plano</h3>
 <p class="text-xs text-neutral-400">O Threads oficial</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-4">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.4</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê°Å¸Å½Â¯ Agente longo com verificaêÂ§êÂ£o</h3>
-<p class="text-xs text-neutral-400">Pronto êÂ© prova, nêÂ£o palpite</p>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">🎯 Agente longo com verificação</h3>
+<p class="text-xs text-neutral-400">Pronto é prova, não palpite</p>
 </a>
 </div>
 </section>
-<h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
+<h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
 <!-- ===== MODULO 3.1 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3" id="modulo-3-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-1" data-inema-track="3" id="modulo-3-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.1</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Å½Å¡ê¯Â¸Â Modelo certo, cota rende</h3>
-<p class="text-neutral-400 text-sm">O ROTEAMENTO.md: quatro nêÂ­veis de modelo no Claude Code, no Codex e no Ollama, e quatro regras para gastar menos cota sem perder qualidade.</p>
-<div aria-label="Progresso do mêÂ³dulo 3.1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-1" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">🎚️ Modelo certo, cota rende</h3>
+<p class="text-neutral-400 text-sm">O ROTEAMENTO.md: quatro níveis de modelo no Claude Code, no Codex e no Ollama, e quatro regras para gastar menos cota sem perder qualidade.</p>
+<div aria-label="Progresso do módulo 3.1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-1" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸âÂ³</span>
-<div><span class="font-medium">Entenda por que cota nêÂ£o êÂ© dêÂ³lar</span><span class="text-neutral-500 text-sm ml-2">- o limite da assinatura</span></div>
+<span class="text-lg">💳</span>
+<div><span class="font-medium">Entenda por que cota não é dólar</span><span class="text-neutral-500 text-sm ml-2">- o limite da assinatura</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cada chamada consome a cota da sua assinatura, o limite de uso por perêÂ­odo. NêÂ£o êÂ© cobranêÂ§a por uso, como na API.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cada chamada consome a cota da sua assinatura, o limite de uso por período. Não é cobrança por uso, como na API.</p></div>
 <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Usar sempre o modelo mais forte esgota a cota antes da hora e trava o trabalho do dia.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Cota, assinatura, API, consumo por chamada.</p></div>
 </div>
@@ -353,55 +351,55 @@
 <div class="topic-item">
 <button aria-controls="t2-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸âÂ¶</span>
-<div><span class="font-medium">Leia os quatro nêÂ­veis de modelo</span><span class="text-neutral-500 text-sm ml-2">- super, topo, executor, menor</span></div>
+<span class="text-lg">📶</span>
+<div><span class="font-medium">Leia os quatro níveis de modelo</span><span class="text-neutral-500 text-sm ml-2">- super, topo, executor, menor</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A tabela do ROTEAMENTO.md: quando usar cada nêÂ­vel e qual modelo corresponde a ele no Claude Code, no Codex e no Ollama (local, grêÂ¡tis).</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com a tabela êÂ  mêÂ£o, vocêÂª escolhe o modelo pela tarefa, e nêÂ£o pelo hêÂ¡bito.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">NêÂ­vel de modelo, esforêÂ§o, modelo local, Ollama.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A tabela do ROTEAMENTO.md: quando usar cada nível e qual modelo corresponde a ele no Claude Code, no Codex e no Ollama (local, grátis).</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Com a tabela à mão, você escolhe o modelo pela tarefa, e não pelo hábito.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Nível de modelo, esforço, modelo local, Ollama.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸ÂªÂ¶</span>
-<div><span class="font-medium">Comece pelo menor que resolve</span><span class="text-neutral-500 text-sm ml-2">- suba sêÂ³ se errar</span></div>
+<span class="text-lg">🪶</span>
+<div><span class="font-medium">Comece pelo menor que resolve</span><span class="text-neutral-500 text-sm ml-2">- suba só se errar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A regra 1: triagem, formataêÂ§êÂ£o e checagem vêÂ£o no menor modelo; vocêÂª sobe de nêÂ­vel sêÂ³ quando ele erra.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A maior parte das tarefas do dia a dia cabe nos nêÂ­veis de baixo, e a cota sobra para o que êÂ© difêÂ­cil.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Menor que resolve, subir de nêÂ­vel, triagem.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A regra 1: triagem, formatação e checagem vão no menor modelo; você sobe de nível só quando ele erra.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A maior parte das tarefas do dia a dia cabe nos níveis de baixo, e a cota sobra para o que é difícil.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Menor que resolve, subir de nível, triagem.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t4-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸âÂ</span>
-<div><span class="font-medium">PeêÂ§a revisêÂ£o a outro modelo</span><span class="text-neutral-500 text-sm ml-2">- Claude faz, Codex revisa</span></div>
+<span class="text-lg">🔁</span>
+<div><span class="font-medium">Peça revisão a outro modelo</span><span class="text-neutral-500 text-sm ml-2">- Claude faz, Codex revisa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A regra 3: a revisêÂ£o feita por outro modelo, como o Codex pela ponte da receita R1, pega erros que o mesmo modelo nêÂ£o vêÂª.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A regra 3: a revisão feita por outro modelo, como o Codex pela ponte da receita R1, pega erros que o mesmo modelo não vê.</p></div>
 <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um modelo tende a concordar consigo mesmo; um segundo olhar quebra esse ponto cego.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Segunda opiniêÂ£o, ponte codex-exec, ponto cego.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Segunda opinião, ponte codex-exec, ponto cego.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t5-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê¢Å¡âê¯Â¸Â</span>
-<div><span class="font-medium">Monte time sêÂ³ quando compensa</span><span class="text-neutral-500 text-sm ml-2">- trabalho maior que o custo</span></div>
+<span class="text-lg">⚖️</span>
+<div><span class="font-medium">Monte time só quando compensa</span><span class="text-neutral-500 text-sm ml-2">- trabalho maior que o custo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">As regras 2 e 4: time de agentes sêÂ³ quando o trabalho supera o custo de montar o time, e agente dentro de agente carrega as instruêÂ§êÂµes do projeto.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Time em tarefa pequena sêÂ³ multiplica o consumo; pasta enxuta ou o modo --bare deixam pontes simples mais leves.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">As regras 2 e 4: time de agentes só quando o trabalho supera o custo de montar o time, e agente dentro de agente carrega as instruções do projeto.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Time em tarefa pequena só multiplica o consumo; pasta enxuta ou o modo --bare deixam pontes simples mais leves.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Custo de montar o time, pasta enxuta, --bare.</p></div>
 </div>
 </div>
@@ -409,13 +407,13 @@
 <div class="topic-item">
 <button aria-controls="t6-3-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸ââê¯Â¸Â</span>
+<span class="text-lg">🗓️</span>
 <div><span class="font-medium">Mantenha a tabela atualizada</span><span class="text-neutral-500 text-sm ml-2">- os nomes mudam</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-3-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Conferir os nomes dos modelos com claude --help e codex --help e atualizar a tabela do ROTEAMENTO.md.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Modelos sêÂ£o renomeados e substituêÂ­dos; tabela velha manda o agente pedir um modelo que nêÂ£o existe mais.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Conferir os nomes dos modelos com claude --help e codex --help e atualizar a tabela do ROTEAMENTO.md.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Modelos são renomeados e substituídos; tabela velha manda o agente pedir um modelo que não existe mais.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">--help, nome de modelo, tabela viva.</p></div>
 </div>
 </div>
@@ -427,26 +425,26 @@
 </div>
 </div>
 <!-- ===== MODULO 3.2 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="modulo-3-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-2" data-inema-track="3" id="modulo-3-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.2</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ¥ Time de trêÂªs papêÂ©is</h3>
-<p class="text-neutral-400 text-sm">A receita R2: planejador, executor e revisor, cada um com o modelo que precisa, rodando numa sessêÂ£o sêÂ³ do Claude Code.</p>
-<div aria-label="Progresso do mêÂ³dulo 3.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">👥 Time de três papéis</h3>
+<p class="text-neutral-400 text-sm">A receita R2: planejador, executor e revisor, cada um com o modelo que precisa, rodando numa sessão só do Claude Code.</p>
+<div aria-label="Progresso do módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-2" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸âÂ¥</span>
-<div><span class="font-medium">ConheêÂ§a o planejador, o executor e o revisor</span><span class="text-neutral-500 text-sm ml-2">- opus, sonnet, haiku</span></div>
+<span class="text-lg">👥</span>
+<div><span class="font-medium">Conheça o planejador, o executor e o revisor</span><span class="text-neutral-500 text-sm ml-2">- opus, sonnet, haiku</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">TrêÂªs subagentes do Claude Code: o planejador (forte) planeja, o executor (mêÂ©dio) faz e o revisor (leve) confere.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Três subagentes do Claude Code: o planejador (forte) planeja, o executor (médio) faz e o revisor (leve) confere.</p></div>
 <div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada papel usa o modelo que precisa, e a cota rende mais do que com um modelo forte fazendo tudo.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Subagente, papel, planejador, executor, revisor.</p></div>
 </div>
@@ -455,13 +453,13 @@
 <div class="topic-item">
 <button aria-controls="t2-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸ââ</span>
-<div><span class="font-medium">Leia os arquivos dos papêÂ©is</span><span class="text-neutral-500 text-sm ml-2">- .claude/agents/</span></div>
+<span class="text-lg">📂</span>
+<div><span class="font-medium">Leia os arquivos dos papéis</span><span class="text-neutral-500 text-sm ml-2">- .claude/agents/</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Os trêÂªs arquivos em .claude/agents/, com nome, descriêÂ§êÂ£o, modelo, ferramentas e instruêÂ§êÂµes de cada papel.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Lendo os arquivos vocêÂª entende o que cada papel pode fazer: planejador e revisor sêÂ³ leem, o executor altera (N3).</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Os três arquivos em .claude/agents/, com nome, descrição, modelo, ferramentas e instruções de cada papel.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Lendo os arquivos você entende o que cada papel pode fazer: planejador e revisor só leem, o executor altera (N3).</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Arquivo de papel, model:, ferramentas, N3.</p></div>
 </div>
 </div>
@@ -469,56 +467,56 @@
 <div class="topic-item">
 <button aria-controls="t3-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸âÂ¬</span>
+<span class="text-lg">💬</span>
 <div><span class="font-medium">Rode o time pela tela do Claude</span><span class="text-neutral-500 text-sm ml-2">- saudacao.txt</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abrir o claude na pasta e pedir ao time que crie saudacao.txt com a frase "OlêÂ¡, comunidade ARCKHÉ".</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° o jeito mais fêÂ¡cil de ver os trêÂªs papêÂ©is trabalhando em sequêÂªncia, com o revisor fechando em APROVADO.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">SessêÂ£o interativa, prova, APROVADO.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Abrir o claude na pasta e pedir ao time que crie saudacao.txt com a frase "Olá, comunidade ARCKHÉ AI".</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o jeito mais fácil de ver os três papéis trabalhando em sequência, com o revisor fechando em APROVADO.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sessão interativa, prova, APROVADO.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t4-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê¢ÅÂ¨ê¯Â¸Â</span>
+<span class="text-lg">⌨️</span>
 <div><span class="font-medium">Rode o time sem abrir a tela</span><span class="text-neutral-500 text-sm ml-2">- claude -p</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O mesmo pedido num comando sêÂ³, com claude -p, terminando com a resposta do revisor.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem tela, o time pode ser chamado por script; a prova do kit custou o equivalente a ~US$ 0,73 de API, que na assinatura êÂ© cota.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">-p, execuêÂ§êÂ£o sem tela, cat saudacao.txt, cota.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O mesmo pedido num comando só, com claude -p, terminando com a resposta do revisor.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem tela, o time pode ser chamado por script; a prova do kit custou o equivalente a ~US$ 0,73 de API, que na assinatura é cota.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">-p, execução sem tela, cat saudacao.txt, cota.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t5-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸Â§Â¾</span>
+<span class="text-lg">🧾</span>
 <div><span class="font-medium">Use o time no seu trabalho</span><span class="text-neutral-500 text-sm ml-2">- ERP e agenda</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Trocar a tarefa: a SêÂ´nia resume o CSV do ERP com o revisor conferindo os totais; a Clara lista horêÂ¡rios livres e o revisor confere que nenhum ocupado apareceu.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O time sêÂ³ vale a pena quando resolve o seu trabalho real, com uma conferêÂªncia que vocêÂª entende.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Tarefa real, conferêÂªncia, totais, horêÂ¡rio ocupado.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Trocar a tarefa: a Sônia resume o CSV do ERP com o revisor conferindo os totais; a Clara lista horários livres e o revisor confere que nenhum ocupado apareceu.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O time só vale a pena quando resolve o seu trabalho real, com uma conferência que você entende.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Tarefa real, conferência, totais, horário ocupado.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t6-3-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸âÂ§</span>
-<div><span class="font-medium">Troque modelos e crie papêÂ©is</span><span class="text-neutral-500 text-sm ml-2">- a linha model:</span></div>
+<span class="text-lg">🔧</span>
+<div><span class="font-medium">Troque modelos e crie papéis</span><span class="text-neutral-500 text-sm ml-2">- a linha model:</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-3-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Editar a linha model: de um papel (haiku, sonnet, opus ou inherit) e copiar um arquivo de .claude/agents/ para criar um papel novo.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O time se ajusta ao seu caso sem programar: êÂ© sêÂ³ editar texto.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">model:, inherit, papel novo, descriêÂ§êÂ£o.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Editar a linha model: de um papel (haiku, sonnet, opus ou inherit) e copiar um arquivo de .claude/agents/ para criar um papel novo.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O time se ajusta ao seu caso sem programar: é só editar texto.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">model:, inherit, papel novo, descrição.</p></div>
 </div>
 </div>
 </div>
@@ -529,55 +527,55 @@
 </div>
 </div>
 <!-- ===== MODULO 3.3 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3" id="modulo-3-3">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-3" data-inema-track="3" id="modulo-3-3">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.3</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Âµ Time em segundo plano</h3>
-<p class="text-neutral-400 text-sm">A receita R4: vêÂ¡rias sessêÂµes com claude --bg, cada uma com nome, modo e modelo, acompanhadas pelo observar.mjs.</p>
-<div aria-label="Progresso do mêÂ³dulo 3.3" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-3" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">🧵 Time em segundo plano</h3>
+<p class="text-neutral-400 text-sm">A receita R4: várias sessões com claude --bg, cada uma com nome, modo e modelo, acompanhadas pelo observar.mjs.</p>
+<div aria-label="Progresso do módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-3" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸Â§Âµ</span>
-<div><span class="font-medium">Entenda a versêÂ£o oficial das sessêÂµes paralelas</span><span class="text-neutral-500 text-sm ml-2">- claude --bg</span></div>
+<span class="text-lg">🧵</span>
+<div><span class="font-medium">Entenda a versão oficial das sessões paralelas</span><span class="text-neutral-500 text-sm ml-2">- claude --bg</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A versêÂ£o oficial do que vêÂ­deos de mods chamavam de "Threads": sessêÂµes que trabalham sozinhas, em segundo plano.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° comando documentado: nêÂ£o quebra na prêÂ³xima atualizaêÂ§êÂ£o como o fio improvisado dos vêÂ­deos.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">SessêÂ£o, segundo plano, id, via oficial.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A versão oficial do que vídeos de mods chamavam de "Threads": sessões que trabalham sozinhas, em segundo plano.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É comando documentado: não quebra na próxima atualização como o fio improvisado dos vídeos.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sessão, segundo plano, id, via oficial.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê¢Åâ¦</span>
-<div><span class="font-medium">Marque a pasta como confiêÂ¡vel</span><span class="text-neutral-500 text-sm ml-2">- o "No, exit" vem marcado</span></div>
+<span class="text-lg">✅</span>
+<div><span class="font-medium">Marque a pasta como confiável</span><span class="text-neutral-500 text-sm ml-2">- o "No, exit" vem marcado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abrir o claude na pasta uma vez e trocar a opêÂ§êÂ£o "No, exit" por "Yes, I trust this folder".</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem isso, o --bg responde Workspace not trusted e nenhuma sessêÂ£o nasce.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pasta confiêÂ¡vel, aviso de confianêÂ§a, Workspace not trusted.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Abrir o claude na pasta uma vez e trocar a opção "No, exit" por "Yes, I trust this folder".</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem isso, o --bg responde Workspace not trusted e nenhuma sessão nasce.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Pasta confiável, aviso de confiança, Workspace not trusted.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸Å¡â¬</span>
-<div><span class="font-medium">Solte as sessêÂµes em segundo plano</span><span class="text-neutral-500 text-sm ml-2">- revisor e executor</span></div>
+<span class="text-lg">🚀</span>
+<div><span class="font-medium">Solte as sessões em segundo plano</span><span class="text-neutral-500 text-sm ml-2">- revisor e executor</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Duas linhas de comando: um revisor em modo plano, que sêÂ³ lêÂª, e um executor no sonnet, que cria resumo.md.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Nome, modo e modelo por sessêÂ£o aplicam a POLITICA e o ROTEAMENTO; e -p junto com --bg o Claude recusa.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Duas linhas de comando: um revisor em modo plano, que só lê, e um executor no sonnet, que cria resumo.md.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Nome, modo e modelo por sessão aplicam a POLITICA e o ROTEAMENTO; e -p junto com --bg o Claude recusa.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">--bg, --permission-mode plan, --model, --name.</p></div>
 </div>
 </div>
@@ -585,13 +583,13 @@
 <div class="topic-item">
 <button aria-controls="t4-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸ââ¬</span>
+<span class="text-lg">👀</span>
 <div><span class="font-medium">Acompanhe com o observar</span><span class="text-neutral-500 text-sm ml-2">- uma tabela, sem gastar cota</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O observar.mjs mostra id, tipo, nome, estado e idade de cada sessêÂ£o desta pasta (ou de todas, com --todas).</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Em segundo plano ninguêÂ©m vêÂª uma sessêÂ£o travar; a coluna estado mostra working, idle, done, blocked ou failed.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O observar.mjs mostra id, tipo, nome, estado e idade de cada sessão desta pasta (ou de todas, com --todas).</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Em segundo plano ninguém vê uma sessão travar; a coluna estado mostra working, idle, done, blocked ou failed.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">observar.mjs, estado, blocked, --todas.</p></div>
 </div>
 </div>
@@ -599,13 +597,13 @@
 <div class="topic-item">
 <button aria-controls="t5-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê¢Åâ¹</span>
-<div><span class="font-medium">Entre, leia e pare uma sessêÂ£o</span><span class="text-neutral-500 text-sm ml-2">- logs, attach, stop</span></div>
+<span class="text-lg">✋</span>
+<div><span class="font-medium">Entre, leia e pare uma sessão</span><span class="text-neutral-500 text-sm ml-2">- logs, attach, stop</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">TrêÂªs comandos com o id da tabela: claude logs lêÂª a tela, claude attach entra na sessêÂ£o e claude stop para.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">VocêÂª destrava um blocked, lêÂª a resposta de um done e corta uma sessêÂ£o que sêÂ³ gasta cota.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Três comandos com o id da tabela: claude logs lê a tela, claude attach entra na sessão e claude stop para.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Você destrava um blocked, lê a resposta de um done e corta uma sessão que só gasta cota.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">logs, attach, stop, /painel.</p></div>
 </div>
 </div>
@@ -613,14 +611,14 @@
 <div class="topic-item">
 <button aria-controls="t6-3-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸Â§Â©</span>
+<span class="text-lg">🧩</span>
 <div><span class="font-medium">Junte os resultados sem estourar a cota</span><span class="text-neutral-500 text-sm ml-2">- um chefe no fim</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-3-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cada sessêÂ£o grava em arquivo e uma sessêÂ£o chefe (ou o time da R2) consolida e confere no fim.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada sessêÂ£o consome cota: comece pela R2 e sêÂ³ solte sessêÂµes paralelas quando o trabalho compensar.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Arquivo por sessêÂ£o, sessêÂ£o chefe, consolidar, cota.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Cada sessão grava em arquivo e uma sessão chefe (ou o time da R2) consolida e confere no fim.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cada sessão consome cota: comece pela R2 e só solte sessões paralelas quando o trabalho compensar.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Arquivo por sessão, sessão chefe, consolidar, cota.</p></div>
 </div>
 </div>
 </div>
@@ -631,98 +629,98 @@
 </div>
 </div>
 <!-- ===== MODULO 3.4 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3" id="modulo-3-4">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="3-4" data-inema-track="3" id="modulo-3-4">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold">3.4</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Å½Â¯ Agente longo com verificaêÂ§êÂ£o</h3>
-<p class="text-neutral-400 text-sm">A receita R6: um goal com critêÂ©rios comando ê¢â â saêÂ­da, o verificar.mjs como juiz e portêÂµes humanos escritos no prêÂ³prio goal.</p>
-<div aria-label="Progresso do mêÂ³dulo 3.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:3-4" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">🎯 Agente longo com verificação</h3>
+<p class="text-neutral-400 text-sm">A receita R6: um goal com critérios comando → saída, o verificar.mjs como juiz e portões humanos escritos no próprio goal.</p>
+<div aria-label="Progresso do módulo 3.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:3-4" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸Â¤â</span>
-<div><span class="font-medium">Entenda por que o agente acha que terminou</span><span class="text-neutral-500 text-sm ml-2">- palpite êâ prova</span></div>
+<span class="text-lg">🤔</span>
+<div><span class="font-medium">Entenda por que o agente acha que terminou</span><span class="text-neutral-500 text-sm ml-2">- palpite × prova</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Em tarefas de horas, o agente perde detalhes e declara "pronto" cedo; a R6 sêÂ³ aceita o fim quando os critêÂ©rios provam.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O erro descoberto sêÂ³ no uso custa mais que uma checagem automêÂ¡tica a cada etapa.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Goal, critêÂ©rio, saêÂ­da 0 e 1, portêÂ£o humano.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Em tarefas de horas, o agente perde detalhes e declara "pronto" cedo; a R6 só aceita o fim quando os critérios provam.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O erro descoberto só no uso custa mais que uma checagem automática a cada etapa.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Goal, critério, saída 0 e 1, portão humano.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê¢ÅÂê¯Â¸Â</span>
-<div><span class="font-medium">Escreva critêÂ©rios comando ê¢â â saêÂ­da</span><span class="text-neutral-500 text-sm ml-2">- o goal-exemplo.md</span></div>
+<span class="text-lg">✍️</span>
+<div><span class="font-medium">Escreva critérios comando → saída</span><span class="text-neutral-500 text-sm ml-2">- o goal-exemplo.md</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Uma linha de lista por critêÂ©rio, com o comando e o texto esperado entre crases, separados por uma seta.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Bom critêÂ©rio êÂ© sim ou nêÂ£o e impossêÂ­vel de passar sem o trabalho; "deixar bom" nêÂ£o êÂ© critêÂ©rio.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CritêÂ©rio verificêÂ¡vel, texto esperado, goal de exemplo.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Uma linha de lista por critério, com o comando e o texto esperado entre crases, separados por uma seta.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Bom critério é sim ou não e impossível de passar sem o trabalho; "deixar bom" não é critério.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Critério verificável, texto esperado, goal de exemplo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸Â§Â®</span>
-<div><span class="font-medium">Rode o verificar no goal de exemplo</span><span class="text-neutral-500 text-sm ml-2">- 4/4 critêÂ©rios OK</span></div>
+<span class="text-lg">🧮</span>
+<div><span class="font-medium">Rode o verificar no goal de exemplo</span><span class="text-neutral-500 text-sm ml-2">- 4/4 critérios OK</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Rodar o verificar.mjs no goal de exemplo, que confere a ponte da agenda da Clara, o total da SêÂ´nia e o doctor.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O script nêÂ£o chama modelo nem gasta cota: vocêÂª testa o juiz antes de entregar o goal ao agente.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">verificar.mjs, OK, contagem, saêÂ­da 0.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Rodar o verificar.mjs no goal de exemplo, que confere a ponte da agenda da Clara, o total da Sônia e o doctor.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O script não chama modelo nem gasta cota: você testa o juiz antes de entregar o goal ao agente.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">verificar.mjs, OK, contagem, saída 0.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t4-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸âÂ¥</span>
-<div><span class="font-medium">Quebre um critêÂ©rio de propêÂ³sito</span><span class="text-neutral-500 text-sm ml-2">- FALHA e saêÂ­da 1</span></div>
+<span class="text-lg">💥</span>
+<div><span class="font-medium">Quebre um critério de propósito</span><span class="text-neutral-500 text-sm ml-2">- FALHA e saída 1</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Mudar um valor esperado numa cêÂ³pia do goal e ver a linha virar FALHA, com saêÂ­da 1, como provado no CHANGELOG 0.2.0.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um juiz que nunca reprova nêÂ£o serve; vocêÂª confirma que ele pega o erro.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">CêÂ³pia do goal, FALHA, esperado, saêÂ­da 1.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Mudar um valor esperado numa cópia do goal e ver a linha virar FALHA, com saída 1, como provado no CHANGELOG 0.2.0.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um juiz que nunca reprova não serve; você confirma que ele pega o erro.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Cópia do goal, FALHA, esperado, saída 1.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t5-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸âÂ</span>
-<div><span class="font-medium">Rode o agente atêÂ© passar</span><span class="text-neutral-500 text-sm ml-2">- /goal com verificaêÂ§êÂ£o</span></div>
+<span class="text-lg">🔁</span>
+<div><span class="font-medium">Rode o agente até passar</span><span class="text-neutral-500 text-sm ml-2">- /goal com verificação</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O pedido /goal da R6: cumprir o goal, rodar o verificar depois de cada etapa e sêÂ³ parar com todos OK ou num portêÂ£o humano.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Funciona no Claude Code e no Codex, porque o juiz êÂ© o mesmo script para os dois.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">/goal, laêÂ§o faz-verifica-corrige, execuêÂ§êÂ£o longa.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O pedido /goal da R6: cumprir o goal, rodar o verificar depois de cada etapa e só parar com todos OK ou num portão humano.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Funciona no Claude Code e no Codex, porque o juiz é o mesmo script para os dois.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">/goal, laço faz-verifica-corrige, execução longa.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t6-3-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸Å¡Â§</span>
-<div><span class="font-medium">Coloque portêÂµes humanos e anote falhas</span><span class="text-neutral-500 text-sm ml-2">- gasto, envio, apagar, publicar</span></div>
+<span class="text-lg">🚧</span>
+<div><span class="font-medium">Coloque portões humanos e anote falhas</span><span class="text-neutral-500 text-sm ml-2">- gasto, envio, apagar, publicar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-3-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Frases de parada escritas no goal para gasto, envio, apagar e publicar, e uma linha no FALHAS.md ou no LIMITES.md a cada problema.</p></div>
-<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Agente que persegue o OK por horas nêÂ£o pode decidir sozinho o que êÂ© irreversêÂ­vel.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">PortêÂ£o humano, teto da POLITICA, FALHAS.md, LIMITES.md.</p></div>
+<div><span class="text-purple-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Frases de parada escritas no goal para gasto, envio, apagar e publicar, e uma linha no FALHAS.md ou no LIMITES.md a cada problema.</p></div>
+<div><span class="text-purple-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Agente que persegue o OK por horas não pode decidir sozinho o que é irreversível.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Portão humano, teto da POLITICA, FALHAS.md, LIMITES.md.</p></div>
 </div>
 </div>
 </div>
@@ -733,8 +731,8 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">ê¢â Â Trilha anterior: Conectar</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/index.html">PrêÂ³xima trilha: Governar e aprender ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha2/index.html">← Trilha anterior: Conectar</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="../trilha4/index.html">Próxima trilha: Governar e aprender →</a>
 </div>
 </main>
 <!-- MODAIS (iframe carrega a pagina do modulo) -->
@@ -742,42 +740,42 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.1</span><span class="font-semibold" id="modal-3-1-title">Modelo certo, cota rende</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-1.html" title="MêÂ³dulo 3.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-1.html" title="Módulo 3.1"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-3-2-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-3-2" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold" id="modal-3-2-title">Time de trêÂªs papêÂ©is</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold" id="modal-3-2-title">Time de três papéis</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-2.html" title="MêÂ³dulo 3.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-2.html" title="Módulo 3.2"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-3-3-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-3-3" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.3</span><span class="font-semibold" id="modal-3-3-title">Time em segundo plano</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-3.html" title="MêÂ³dulo 3.3"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-3.html" title="Módulo 3.3"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-3-4-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-3-4" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.4</span><span class="font-semibold" id="modal-3-4-title">Agente longo com verificaêÂ§êÂ£o</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.4</span><span class="font-semibold" id="modal-3-4-title">Agente longo com verificação</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-4.html" title="MêÂ³dulo 3.4"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-3-4.html" title="Módulo 3.4"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime" target="_blank">github.com/linnoff88-dev/arckhe-inema-agent-runtime</a></p>
+<p>ARCKHÉ AI Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/linnoff88-dev/inema-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -788,7 +786,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHÉ AI && ARCKHÉ AI.setPref) { ARCKHÉ AI.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -809,7 +807,7 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>

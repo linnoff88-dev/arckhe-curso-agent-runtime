@@ -2,45 +2,44 @@
 
 <html class="dark" lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>Equipo en segundo plano | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito de ARCKHÉ AI: usa el kit ARCKHÉ Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma mêÂ¡s estable y con reglas claras." name="description"/>
+<meta content="agrt" name="inema-course"/>
+<title>Equipo en segundo plano | ARCKHÉ AI Agent Runtime</title>
+<meta content="Curso gratuito de ARCKHÉ AI.CLUB: usa el kit ARCKHÉ AI Agent Runtime para que Claude Code y Codex descubran, conecten y usen las herramientas que ya tienes, de la forma más estable y con reglas claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -57,13 +56,13 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-inema-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -112,15 +111,15 @@
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .text-amber-400 { color: #92400e; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217, 119, 6, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217, 119, 6, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217, 119, 6, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13, 148, 136, 0.12); }
     html:not(.dark) .bg-teal-500\/10 { background-color: rgba(13, 148, 136, 0.08); }
@@ -133,17 +132,17 @@
 
     /* Light mode - remove gradientes e cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.22); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(185, 28, 28, 0.06); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185, 28, 28, 0.25); }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -153,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -169,28 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
+    .inema-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<link href="https://inematds.github.io/curso-agent-runtime/curso/trilha3/modulo-3-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/curso/trilha3/modulo-3-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/curso/trilha3/modulo-3-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÅ</span>
+<span class="text-2xl">🔌</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Gobernar y aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Mi recorrido" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Recorrido</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Mi recorrido" type="button">
+<span aria-hidden="true">◷</span><span class="hidden md:inline">Recorrido</span>
+<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="Apariencia" type="button">
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Apariencia" type="button">
 <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Apariencia</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Oscuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">Sepia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Enfoque</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
+<div aria-label="Tema" class="inema-segment">
+<button data-inema-set-theme="inema-dark" type="button">Oscuro</button>
+<button data-inema-set-theme="claro" type="button">Claro</button>
+<button data-inema-set-theme="sepia" type="button">Sepia</button>
+<button data-inema-set-theme="foco" type="button">Enfoque</button>
+<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fuente" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Lectura</button>
+<div aria-label="Fuente" class="inema-segment">
+<button data-inema-set-font="inter" type="button">Inter</button>
+<button data-inema-set-font="system" type="button">Sistema</button>
+<button data-inema-set-font="leitura" type="button">Lectura</button>
 </div>
-<div aria-label="TamaêÂ±o del texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamaño del texto" class="inema-segment">
+<button data-inema-set-fontscale="100" type="button">A</button>
+<button data-inema-set-fontscale="112" type="button">A+</button>
+<button data-inema-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Ancho de lêÂ­nea" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estrecho</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">Medio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Ancho</button>
+<div aria-label="Ancho de línea" class="inema-segment">
+<button data-inema-set-linewidth="60" type="button">Estrecho</button>
+<button data-inema-set-linewidth="68" type="button">Medio</button>
+<button data-inema-set-linewidth="75" type="button">Ancho</button>
 </div>
-<div aria-label="Entre lêÂ­neas" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">CêÂ³modo</button>
+<div aria-label="Entre líneas" class="inema-segment">
+<button data-inema-set-leading="1.45" type="button">Compacto</button>
+<button data-inema-set-leading="1.7" type="button">Cómodo</button>
 </div>
 </div>
 </div>
@@ -250,47 +248,47 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Ruta de navegaciêÂ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Ruta de navegación" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-purple-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Ruta de aprendizaje 3</a><span>/</span>
-<span class="text-purple-400">MêÂ³dulo 3.3</span>
+<span class="text-purple-400">Módulo 3.3</span>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3">
+<header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="3-3" data-inema-track="3">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Âµ Equipo en segundo plano</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Varias sesiones de Claude trabajando al mismo tiempo, cada una con nombre, rol y modelo, y têÂº las sigues desde un solo lugar. Es la versiêÂ³n oficial de lo que los videos sobre mods llamaban "Threads", y funciona con la receta R4 del kit.</p>
+<span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🧵 Equipo en segundo plano</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Varias sesiones de Claude trabajando al mismo tiempo, cada una con nombre, rol y modelo, y tú las sigues desde un solo lugar. Es la versión oficial de lo que los videos sobre mods llamaban "Threads", y funciona con la receta R4 del kit.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Medio</div><div class="text-xs text-neutral-400">Nivel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡ctico</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Práctico</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progreso del mêÂ³dulo 3.3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:3-3" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progreso del módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="modulo:3-3" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-<main class="min-w-0" data-ARCKHÉ-module="3-3" data-ARCKHÉ-track="3" id="conteudo">
+<main class="min-w-0" data-inema-module="3-3" data-inema-track="3" id="conteudo">
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-1" id="topico-1">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-1" id="topico-1">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold flex-1">Entiende la versiêÂ³n oficial de las sesiones paralelas</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Entiende la versión oficial de las sesiones paralelas</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p1">En los videos sobre mods, varias sesiones de Claude trabajaban juntas, con un panel que mostraba quiêÂ©n estaba activo y quiêÂ©n se habêÂ­a bloqueado. Se hacêÂ­a mediante ingenierêÂ­a inversa y se rompêÂ­a con cada actualizaciêÂ³n.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p2">Hoy, Claude Code lo hace por la vêÂ­a oficial: <code>claude --bg</code> libera una sesiêÂ³n que trabaja sola, sin bloquear tu terminal. Por debajo, Claude lista estas sesiones con <code>claude agents</code>. El kit envuelve la lectura de esa lista en un script corto, el <code>observar.mjs</code>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t1-p1">En los videos sobre mods, varias sesiones de Claude trabajaban juntas, con un panel que mostraba quién estaba activo y quién se había bloqueado. Se hacía mediante ingeniería inversa y se rompía con cada actualización.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t1-p2">Hoy, Claude Code lo hace por la vía oficial: <code>claude --bg</code> libera una sesión que trabaja sola, sin bloquear tu terminal. Por debajo, Claude lista estas sesiones con <code>claude agents</code>. El kit envuelve la lectura de esa lista en un script corto, el <code>observar.mjs</code>.</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> êÂ¿Eres nuevo aquêÂ­? Tres palabras de este mêÂ³dulo</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🆕</span> ¿Eres nuevo aquí? Tres palabras de este módulo</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>SesiêÂ³n</strong> ê¢â¬â una conversaciêÂ³n de Claude Code con memoria propia. Cada vez que abres <code>claude</code>, se inicia una sesiêÂ³n.</li>
-<li><strong>Segundo plan</strong> ê¢â¬â la sesiêÂ³n se ejecuta sin que tengas una pantalla delante. La dejas correr, vuelves a la terminal y lo revisas despuêÂ©s, como cuando dejas la lavadora funcionando.</li>
-<li><strong>id</strong> ê¢â¬â el cêÂ³digo corto, como <code>d6816239</code>, que identifica la sesiêÂ³n. Usas el id para leer, entrar o detener.</li>
+<li><strong>Sesión</strong> — una conversación de Claude Code con memoria propia. Cada vez que abres <code>claude</code>, se inicia una sesión.</li>
+<li><strong>Segundo plan</strong> — la sesión se ejecuta sin que tengas una pantalla delante. La dejas correr, vuelves a la terminal y lo revisas después, como cuando dejas la lavadora funcionando.</li>
+<li><strong>id</strong> — el código corto, como <code>d6816239</code>, que identifica la sesión. Usas el id para leer, entrar o detener.</li>
 </ul>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
@@ -299,70 +297,70 @@
 <pattern height="32" id="m33-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m33-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <marker id="m33-arrow" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#c084fc"></path></marker>
-<marker id="m33-arrow-c" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker>
+<marker id="m33-arrow-c" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#m33-grid)" height="270" width="800" x="0" y="0"></rect>
 <g filter="url(#m33-glow)"><rect fill="#1e1233" height="70" rx="14" stroke="#c084fc" stroke-width="2" width="150" x="30" y="100"></rect></g>
-<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="105" y="131">têÂº</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="105" y="131">tú</text>
 <text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="105" y="151">claude --bg</text>
 <path d="M182,120 C 230,70 260,60 300,60" fill="none" marker-end="url(#m33-arrow)" stroke="#c084fc" stroke-width="2"></path>
 <path d="M182,150 C 230,200 260,210 300,210" fill="none" marker-end="url(#m33-arrow)" stroke="#c084fc" stroke-width="2"></path>
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#697B93" stroke-width="2" width="200" x="305" y="30"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="405" y="56">ê°Å¸âÂ revisor</text>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="405" y="75">modo de plan êÂ· solo lectura</text>
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#697B93" stroke-width="2" width="200" x="305" y="180"></rect>
-<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="405" y="206">ê°Å¸âºÂ ê¯Â¸Â executor</text>
-<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="405" y="225">sonnet êÂ· crea resumen.md</text>
-<line class="wf-flow" marker-end="url(#m33-arrow-c)" stroke="#697B93" stroke-width="2" x1="507" x2="600" y1="60" y2="120"></line>
-<line class="wf-flow" marker-end="url(#m33-arrow-c)" stroke="#697B93" stroke-width="2" x1="507" x2="600" y1="210" y2="150"></line>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="200" x="305" y="30"></rect>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="405" y="56">🔍 revisor</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="405" y="75">modo de plan · solo lectura</text>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="200" x="305" y="180"></rect>
+<text fill="#bae6fd" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="405" y="206">🛠️ executor</text>
+<text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="405" y="225">sonnet · crea resumen.md</text>
+<line class="wf-flow" marker-end="url(#m33-arrow-c)" stroke="#38bdf8" stroke-width="2" x1="507" x2="600" y1="60" y2="120"></line>
+<line class="wf-flow" marker-end="url(#m33-arrow-c)" stroke="#38bdf8" stroke-width="2" x1="507" x2="600" y1="210" y2="150"></line>
 <rect fill="#1e1233" height="70" rx="14" stroke="#c084fc" stroke-width="2" width="165" x="605" y="100"></rect>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="687" y="131">observar.mjs</text>
-<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="687" y="151">tabla: id êÂ· nombre êÂ· estado</text>
+<text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="687" y="151">tabla: id · nombre · estado</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="405" y="140">al mismo tiempo</text>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> las flechas moradas son los comandos que das. Las cajas azules son las sesiones que trabajan por su cuenta, una al lado de la otra. El <code>observar.mjs</code> solo observa: no detiene ni altera ninguna sesiêÂ³n.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Cómo leer el diagrama:</strong> las flechas moradas son los comandos que das. Las cajas azules son las sesiones que trabajan por su cuenta, una al lado de la otra. El <code>observar.mjs</code> solo observa: no detiene ni altera ninguna sesión.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-<h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ VêÂ­a oficial (R4)</h3>
+<h3 class="font-semibold text-purple-400 mb-3">✓ Vía oficial (R4)</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢Åâ Comando documentado: <code>claude --bg</code></li>
-<li>ê¢Åâ Cada sesiêÂ³n con su propio nombre, modelo y modo</li>
-<li>ê¢Åâ Sigue la misma POLêÂTICA del kit</li>
-<li>ê¢Åâ Sigue funcionando cuando Claude se actualiza</li>
+<li>✓ Comando documentado: <code>claude --bg</code></li>
+<li>✓ Cada sesión con su propio nombre, modelo y modo</li>
+<li>✓ Sigue la misma POLÍTICA del kit</li>
+<li>✓ Sigue funcionando cuando Claude se actualiza</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ El êÂ«ThreadsêÂ» de los videos</h3>
+<h3 class="font-semibold text-red-400 mb-3">✗ El «Threads» de los videos</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢Åâ Hilo improvisado dentro de la aplicaciêÂ³n</li>
-<li>ê¢Åâ Desaparece en la prêÂ³xima actualizaciêÂ³n</li>
-<li>ê¢Åâ Nadie garantiza lo que puede hacer</li>
-<li>ê¢Åâ Solo quien lo armêÂ³ sabe arreglarlo</li>
+<li>✗ Hilo improvisado dentro de la aplicación</li>
+<li>✗ Desaparece en la próxima actualización</li>
+<li>✗ Nadie garantiza lo que puede hacer</li>
+<li>✗ Solo quien lo armó sabe arreglarlo</li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Â§Âµ</div><div class="text-sm font-semibold text-purple-400">claude --bg</div><p class="text-xs text-neutral-400 mt-1">libera la sesiêÂ³n</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÂÂ·ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">--name</div><p class="text-xs text-neutral-400 mt-1">el papel de cada una</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ¬</div><div class="text-sm font-semibold text-purple-400">observar</div><p class="text-xs text-neutral-400 mt-1">un solo lugar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">Cuota</div><p class="text-xs text-neutral-400 mt-1">cada sesiêÂ³n consume</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🧵</div><div class="text-sm font-semibold text-purple-400">claude --bg</div><p class="text-xs text-neutral-400 mt-1">libera la sesión</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🏷️</div><div class="text-sm font-semibold text-purple-400">--name</div><p class="text-xs text-neutral-400 mt-1">el papel de cada una</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👀</div><div class="text-sm font-semibold text-purple-400">observar</div><p class="text-xs text-neutral-400 mt-1">un solo lugar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎚️</div><div class="text-sm font-semibold text-purple-400">Cuota</div><p class="text-xs text-neutral-400 mt-1">cada sesión consume</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-2" id="topico-2">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-2" id="topico-2">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold flex-1">Marca la carpeta como confiable</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p1">Una sesiêÂ³n en segundo plano trabaja sin que têÂº la estêÂ©s mirando. Por eso Claude solo acepta iniciarla en una carpeta en la que ya dijiste que confêÂ­as. Es un paso êÂºnico por carpeta.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p2">Sin este paso, el <code>--bg</code> responde <code>Workspace not trusted</code> y no hace nada. La receta R4 empieza exactamente aquêÂ­.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t2-p1">Una sesión en segundo plano trabaja sin que tú la estés mirando. Por eso Claude solo acepta iniciarla en una carpeta en la que ya dijiste que confías. Es un paso único por carpeta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t2-p2">Sin este paso, el <code>--bg</code> responde <code>Workspace not trusted</code> y no hace nada. La receta R4 empieza exactamente aquí.</p>
 <div class="space-y-5 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
@@ -370,131 +368,131 @@
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">FêÂ­jate en la opciêÂ³n ya seleccionada</h4><p class="text-neutral-300 text-sm">El aviso empieza con <strong>"No, exit"</strong> marcado. Si presionas Enter directamente, Claude se cierra y la carpeta sigue sin ser de confianza.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Fíjate en la opción ya seleccionada</h4><p class="text-neutral-300 text-sm">El aviso empieza con <strong>"No, exit"</strong> marcado. Si presionas Enter directamente, Claude se cierra y la carpeta sigue sin ser de confianza.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Cambia a "Yes, I trust this folder"</h4><p class="text-neutral-300 text-sm">Cambia la selecciêÂ³n a <strong>"Yes, I trust this folder"</strong> y presiona Enter. Listo: la carpeta queda marcada.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Cambia a "Yes, I trust this folder"</h4><p class="text-neutral-300 text-sm">Cambia la selección a <strong>"Yes, I trust this folder"</strong> y presiona Enter. Listo: la carpeta queda marcada.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Sal y vuelve a la terminal</h4><p class="text-neutral-300 text-sm">Puedes cerrar la sesiêÂ³n. La marca queda guardada y las sesiones en segundo plano ya pueden iniciarse en esta carpeta.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">Sal y vuelve a la terminal</h4><p class="text-neutral-300 text-sm">Puedes cerrar la sesión. La marca queda guardada y las sesiones en segundo plano ya pueden iniciarse en esta carpeta.</p></div>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: marcar la carpeta del kit como confiable</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">🎯 Objetivo: marcar la carpeta del kit como confiable</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">En la terminal, dentro de la carpeta del kit:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">En el aviso que aparece:</p>
-<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">"No, exit"                       ê¢â Â vem selecionado: NêÆO aperte Enter aqui
-"Yes, I trust this folder"       ê¢â Â escolha esta</pre>
+<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">"No, exit"                       ← vem selecionado: NÃO aperte Enter aqui
+"Yes, I trust this folder"       ← escolha esta</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">CêÂ³mo verificar:</strong> Claude se abre normalmente en la carpeta. Si se cerrêÂ³ justo despuêÂ©s del aviso, confirmaste êÂ«No, exitêÂ»: êÂ¡brelo de nuevo y cambia la opciêÂ³n.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Cómo verificar:</strong> Claude se abre normalmente en la carpeta. Si se cerró justo después del aviso, confirmaste «No, exit»: ábrelo de nuevo y cambia la opción.</div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> ConfêÂ­a solo en carpetas que conozcas</h3>
-<p class="text-neutral-300 text-sm">Confiar en una carpeta permite que Claude lea las instrucciones y los archivos que estêÂ¡n allêÂ­. Marca la carpeta del kit y tus carpetas de trabajo. Si descargaste una carpeta de un tercero, lêÂ©ela antes (el mêÂ³dulo 4.3 habla de esto).</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> Confía solo en carpetas que conozcas</h3>
+<p class="text-neutral-300 text-sm">Confiar en una carpeta permite que Claude lea las instrucciones y los archivos que están allí. Marca la carpeta del kit y tus carpetas de trabajo. Si descargaste una carpeta de un tercero, léela antes (el módulo 4.3 habla de esto).</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-purple-400">Una vez</div><p class="text-xs text-neutral-400 mt-1">por carpeta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Âª</div><div class="text-sm font-semibold text-purple-400">No, salir</div><p class="text-xs text-neutral-400 mt-1">viene marcado</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¦</div><div class="text-sm font-semibold text-purple-400">Yes, I trust</div><p class="text-xs text-neutral-400 mt-1">la elecciêÂ³n correcta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢âºâ</div><div class="text-sm font-semibold text-purple-400">not trusted</div><p class="text-xs text-neutral-400 mt-1">el error si lo olvidas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📁</div><div class="text-sm font-semibold text-purple-400">Una vez</div><p class="text-xs text-neutral-400 mt-1">por carpeta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🚪</div><div class="text-sm font-semibold text-purple-400">No, salir</div><p class="text-xs text-neutral-400 mt-1">viene marcado</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✅</div><div class="text-sm font-semibold text-purple-400">Yes, I trust</div><p class="text-xs text-neutral-400 mt-1">la elección correcta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">⛔</div><div class="text-sm font-semibold text-purple-400">not trusted</div><p class="text-xs text-neutral-400 mt-1">el error si lo olvidas</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-3" id="topico-3">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-3" id="topico-3">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold flex-1">Libera las sesiones en segundo plano</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p1">La receta R4 inicia dos sesiones. Un <strong class="text-purple-400">revisor</strong> que solo lee y responde una pregunta sobre la POLêÂTICA. Y un <strong class="text-purple-400">ejecutor</strong>, en un modelo mêÂ¡s ligero, que crea un archivo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p2">Cada lêÂ­nea devuelve el terminal de inmediato. Las dos sesiones siguen trabajando por su cuenta, al mismo tiempo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t3-p1">La receta R4 inicia dos sesiones. Un <strong class="text-purple-400">revisor</strong> que solo lee y responde una pregunta sobre la POLÍTICA. Y un <strong class="text-purple-400">ejecutor</strong>, en un modelo más ligero, que crea un archivo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t3-p2">Cada línea devuelve el terminal de inmediato. Las dos sesiones siguen trabajando por su cuenta, al mismo tiempo.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: iniciar un revisor y un ejecutor en segundo plano</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">🎯 Objetivo: iniciar un revisor y un ejecutor en segundo plano</span></div>
 <div class="p-5">
-<p class="text-sm text-neutral-400 mb-3">En la terminal, dentro de la carpeta del kit (ya marcada como confiable), una lêÂ­nea a la vez:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude --bg --permission-mode plan --name revisor "Lee runtime/POLITICA.md y responde en una lêÂ­nea cuêÂ¡l es el lêÂ­mite de 'Enviar'."
-claude --bg --model sonnet --name executor "Crea resumen.md con 3 lêÂ­neas sobre quêÂ© es este kit."</pre>
+<p class="text-sm text-neutral-400 mb-3">En la terminal, dentro de la carpeta del kit (ya marcada como confiable), una línea a la vez:</p>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude --bg --permission-mode plan --name revisor "Lee runtime/POLITICA.md y responde en una línea cuál es el límite de 'Enviar'."
+claude --bg --model sonnet --name executor "Crea resumen.md con 3 líneas sobre qué es este kit."</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Resultado comprobado en CHANGELOG 0.2.0:</p>
-<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">sessêÂ£o listada como background ê¢â¬Â¦ done; respondeu "N2" lendo a POLITICA</pre>
+<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">sessão listada como background … done; respondeu "N2" lendo a POLITICA</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">CêÂ³mo verificar:</strong> ejecuta observar (tema 4). Las dos sesiones aparecen con el tipo <code>background</code>. La respuesta correcta del revisor es N2, que es el lêÂ­mite de ê¢â¬ÅEnviarê¢â¬Â en la tabla de POLITICA.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Cómo verificar:</strong> ejecuta observar (tema 4). Las dos sesiones aparecen con el tipo <code>background</code>. La respuesta correcta del revisor es N2, que es el límite de “Enviar” en la tabla de POLITICA.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Fragmento del comando</th><th class="px-4 py-3 font-semibold">QuêÂ© hace</th><th class="px-4 py-3 font-semibold">Por quêÂ© aquêÂ­</th></tr></thead>
+<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Fragmento del comando</th><th class="px-4 py-3 font-semibold">Qué hace</th><th class="px-4 py-3 font-semibold">Por qué aquí</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--bg</code></td><td class="px-4 py-3 text-neutral-300">libera la sesiêÂ³n en segundo plano</td><td class="px-4 py-3 text-neutral-300">el terminal queda libre de inmediato</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--permission-mode plan</code></td><td class="px-4 py-3 text-neutral-300">la sesiêÂ³n solo lee y planifica, no modifica nada</td><td class="px-4 py-3 text-neutral-300">el revisor no necesita modificar archivos</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--model sonnet</code></td><td class="px-4 py-3 text-neutral-300">elige un modelo mêÂ¡s ligero</td><td class="px-4 py-3 text-neutral-300">tres lêÂ­neas de resumen no requieren el nivel mêÂ¡ximo</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--name</code></td><td class="px-4 py-3 text-neutral-300">le da nombre a la sesiêÂ³n</td><td class="px-4 py-3 text-neutral-300">es el nombre que aparece en la tabla de observar</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--bg</code></td><td class="px-4 py-3 text-neutral-300">libera la sesión en segundo plano</td><td class="px-4 py-3 text-neutral-300">el terminal queda libre de inmediato</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--permission-mode plan</code></td><td class="px-4 py-3 text-neutral-300">la sesión solo lee y planifica, no modifica nada</td><td class="px-4 py-3 text-neutral-300">el revisor no necesita modificar archivos</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--model sonnet</code></td><td class="px-4 py-3 text-neutral-300">elige un modelo más ligero</td><td class="px-4 py-3 text-neutral-300">tres líneas de resumen no requieren el nivel máximo</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>--name</code></td><td class="px-4 py-3 text-neutral-300">le da nombre a la sesión</td><td class="px-4 py-3 text-neutral-300">es el nombre que aparece en la tabla de observar</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuêÂ© revisar en la tabla:</strong> el modo y el modelo siguen las reglas de <code>ROTEAMENTO.md</code> y de la <code>POLITICA.md</code> que viste en el mêÂ³dulo 3.1. Quien solo lee se ejecuta en modo plano. Quien hace poco se ejecuta en el modelo mêÂ¡s pequeêÂ±o que lo resuelve.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Qué revisar en la tabla:</strong> el modo y el modelo siguen las reglas de <code>ROTEAMENTO.md</code> y de la <code>POLITICA.md</code> que viste en el módulo 3.1. Quien solo lee se ejecuta en modo plano. Quien hace poco se ejecuta en el modelo más pequeño que lo resuelve.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢âºâ</span> No unas <code>-p</code> con <code>--bg</code></h3>
-<p class="text-neutral-300 text-sm">O <code>-p</code> (que usaste en R2) responde y termina. El <code>--bg</code> libera y dêÂ©jalo ejecutêÂ¡ndose. Claude rechaza ambos juntos, con el mensaje <code>--bg and --print conflict</code>. Esto se aprendiêÂ³ en la prueba de la versiêÂ³n 0.2.0 del kit.</p>
+<h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⛔</span> No unas <code>-p</code> con <code>--bg</code></h3>
+<p class="text-neutral-300 text-sm">O <code>-p</code> (que usaste en R2) responde y termina. El <code>--bg</code> libera y déjalo ejecutándose. Claude rechaza ambos juntos, con el mensaje <code>--bg and --print conflict</code>. Esto se aprendió en la prueba de la versión 0.2.0 del kit.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ</div><div class="text-sm font-semibold text-purple-400">revisor</div><p class="text-xs text-neutral-400 mt-1">modo de plan</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âºÂ ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">ejecutor</div><p class="text-xs text-neutral-400 mt-1">sonnet, crea un archivo</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Â¦</div><div class="text-sm font-semibold text-purple-400">N2</div><p class="text-xs text-neutral-400 mt-1">la respuesta correcta</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Å¡Â¡</div><div class="text-sm font-semibold text-purple-400">Sin -p</div><p class="text-xs text-neutral-400 mt-1">entra en conflicto con --bg</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔍</div><div class="text-sm font-semibold text-purple-400">revisor</div><p class="text-xs text-neutral-400 mt-1">modo de plan</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🛠️</div><div class="text-sm font-semibold text-purple-400">ejecutor</div><p class="text-xs text-neutral-400 mt-1">sonnet, crea un archivo</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🚦</div><div class="text-sm font-semibold text-purple-400">N2</div><p class="text-xs text-neutral-400 mt-1">la respuesta correcta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">⚡</div><div class="text-sm font-semibold text-purple-400">Sin -p</div><p class="text-xs text-neutral-400 mt-1">entra en conflicto con --bg</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 4 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-4" id="topico-4">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-4" id="topico-4">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold flex-1">Supervisa con observar</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p1">O <code>runtime/scripts/observar.mjs</code> muestra en una tabla las sesiones en segundo plano de esta carpeta. Solo lee la lista que Claude devuelve en <code>claude agents --json</code>. No detiene ni altera ninguna sesiêÂ³n.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p2">EjecêÂºtalo cuantas veces quieras: no llama a ningêÂºn modelo ni consume cuota.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t4-p1">O <code>runtime/scripts/observar.mjs</code> muestra en una tabla las sesiones en segundo plano de esta carpeta. Solo lee la lista que Claude devuelve en <code>claude agents --json</code>. No detiene ni altera ninguna sesión.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t4-p2">Ejecútalo cuantas veces quieras: no llama a ningún modelo ni consume cuota.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: ver al equipo en segundo plano en un solo lugar</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">🎯 Objetivo: ver al equipo en segundo plano en un solo lugar</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">En la terminal, dentro de la carpeta del kit:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">node runtime/scripts/observar.mjs</pre>
-<p class="text-xs text-neutral-500 mt-4 mb-2">Salida real (05/10/2026, Linux). En la prueba del kit, la sesiêÂ³n se llamaba <code>r4-revisor</code>; con <code>--name revisor</code>, la tuya aparece como <code>revisor</code>:</p>
-<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">id        tipo        nome        estado  iniciada hêÂ¡
+<p class="text-xs text-neutral-500 mt-4 mb-2">Salida real (05/10/2026, Linux). En la prueba del kit, la sesión se llamaba <code>r4-revisor</code>; con <code>--name revisor</code>, la tuya aparece como <code>revisor</code>:</p>
+<pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">id        tipo        nome        estado  iniciada há
 d6816239  background  r4-revisor  done    7 min
 
-ver saêÂ­da: claude logs &lt;id&gt; êÂ· entrar: claude attach &lt;id&gt; êÂ· parar: claude stop &lt;id&gt;</pre>
+ver saída: claude logs &lt;id&gt; · entrar: claude attach &lt;id&gt; · parar: claude stop &lt;id&gt;</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">CêÂ³mo verificar:</strong> aparece una lêÂ­nea por sesiêÂ³n, con <code>tipo</code> = <code>background</code> y el nombre que le diste. Para ver las sesiones de todas las carpetas, ejecuta <code>node runtime/scripts/observar.mjs --todas</code>.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Cómo verificar:</strong> aparece una línea por sesión, con <code>tipo</code> = <code>background</code> y el nombre que le diste. Para ver las sesiones de todas las carpetas, ejecuta <code>node runtime/scripts/observar.mjs --todas</code>.</div>
 </div>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Los cinco estados de una sesiêÂ³n en la columna estado de observar. Working, trabajando. Idle, inactiva y esperando. Done, finalizada. Blocked, bloqueada y esperando que intervengas. Failed, con error. Blocked y failed aparecen en rojo porque requieren que actêÂºes." class="w-full h-auto" role="img" viewbox="0 0 800 230">
+<svg aria-label="Los cinco estados de una sesión en la columna estado de observar. Working, trabajando. Idle, inactiva y esperando. Done, finalizada. Blocked, bloqueada y esperando que intervengas. Failed, con error. Blocked y failed aparecen en rojo porque requieren que actúes." class="w-full h-auto" role="img" viewbox="0 0 800 230">
 <defs>
 <pattern height="32" id="m33b-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#c084fc" opacity="0.10" r="1.3"></circle></pattern>
 <filter height="180%" id="m33b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="m33b-arrow" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker>
+<marker id="m33b-arrow" markerheight="7" markerwidth="7" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#m33b-grid)" height="230" width="800" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" text-anchor="middle">
-<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#697B93" stroke-width="2" width="150" x="40" y="40"></rect>
+<rect class="wf-a" fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="40" y="40"></rect>
 <text fill="#bae6fd" font-size="14" font-weight="600" x="115" y="66">working</text><text fill="#7dd3fc" font-size="11" x="115" y="85">trabajando</text>
-<line class="wf-flow" marker-end="url(#m33b-arrow)" stroke="#697B93" stroke-width="2" x1="192" x2="290" y1="70" y2="70"></line>
-<rect fill="#0b1f2e" height="60" rx="12" stroke="#697B93" stroke-width="2" width="150" x="295" y="40"></rect>
+<line class="wf-flow" marker-end="url(#m33b-arrow)" stroke="#38bdf8" stroke-width="2" x1="192" x2="290" y1="70" y2="70"></line>
+<rect fill="#0b1f2e" height="60" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="295" y="40"></rect>
 <text fill="#bae6fd" font-size="14" font-weight="600" x="370" y="66">idle</text><text fill="#7dd3fc" font-size="11" x="370" y="85">detenida, esperando</text>
-<line class="wf-flow" marker-end="url(#m33b-arrow)" stroke="#697B93" stroke-width="2" x1="447" x2="545" y1="70" y2="70"></line>
+<line class="wf-flow" marker-end="url(#m33b-arrow)" stroke="#38bdf8" stroke-width="2" x1="447" x2="545" y1="70" y2="70"></line>
 <g filter="url(#m33b-glow)"><rect fill="#1e1233" height="60" rx="12" stroke="#c084fc" stroke-width="2" width="200" x="550" y="40"></rect></g>
-<text fill="#c084fc" font-size="14" font-weight="600" x="650" y="66">done</text><text fill="#e9d5ff" font-size="11" x="650" y="85">terminêÂ³: lee el resultado</text>
+<text fill="#c084fc" font-size="14" font-weight="600" x="650" y="66">done</text><text fill="#e9d5ff" font-size="11" x="650" y="85">terminó: lee el resultado</text>
 <rect fill="#2a0f0f" height="56" rx="12" stroke="#f87171" stroke-width="2" width="200" x="140" y="150"></rect>
 <text fill="#fca5a5" font-size="14" font-weight="600" x="240" y="174">blocked</text><text fill="#fca5a5" font-size="11" x="240" y="192">bloqueada: te necesita</text>
 <rect fill="#2a0f0f" height="56" rx="12" stroke="#f87171" stroke-width="2" width="200" x="460" y="150"></rect>
@@ -504,167 +502,167 @@ ver saêÂ­da: claude logs &lt;id&gt; êÂ· entrar: claude attach &lt;id&g
 <line stroke="#f87171" stroke-dasharray="4 4" stroke-width="1.5" x1="115" x2="500" y1="102" y2="148"></line>
 </svg>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">CêÂ³mo leer el diagrama:</strong> el buen camino va de izquierda a derecha hasta <code>done</code>. Las lêÂ­neas rojas discontinuas son las desviaciones: una sesiêÂ³n puede bloquearse mientras espera un permiso (<code>blocked</code>) o fallar (<code>failed</code>). En ambos casos, depende de ti.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Cómo leer el diagrama:</strong> el buen camino va de izquierda a derecha hasta <code>done</code>. Las líneas rojas discontinuas son las desviaciones: una sesión puede bloquearse mientras espera un permiso (<code>blocked</code>) o fallar (<code>failed</code>). En ambos casos, depende de ti.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por quêÂ© ocurre êÂ«blockedêÂ»</h3>
-<p class="text-neutral-300 text-sm">Cada sesiêÂ³n sigue la POLITICA. Si quien ejecuta necesita algo con lêÂ­mite N2, como un comando que modifica el sistema, se detiene y lo pide. En segundo plano nadie ve la solicitud de inmediato: por eso existe observar.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Por qué ocurre «blocked»</h3>
+<p class="text-neutral-300 text-sm">Cada sesión sigue la POLITICA. Si quien ejecuta necesita algo con límite N2, como un comando que modifica el sistema, se detiene y lo pide. En segundo plano nadie ve la solicitud de inmediato: por eso existe observar.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ¬</div><div class="text-sm font-semibold text-purple-400">Solo lee</div><p class="text-xs text-neutral-400 mt-1">no para nada</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸â â</div><div class="text-sm font-semibold text-purple-400">id</div><p class="text-xs text-neutral-400 mt-1">cêÂ³digo corto</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Â¥</div><div class="text-sm font-semibold text-purple-400">Estado</div><p class="text-xs text-neutral-400 mt-1">5 valores</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ÅÂ</div><div class="text-sm font-semibold text-purple-400">--todas</div><p class="text-xs text-neutral-400 mt-1">todas las carpetas</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👀</div><div class="text-sm font-semibold text-purple-400">Solo lee</div><p class="text-xs text-neutral-400 mt-1">no para nada</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🆔</div><div class="text-sm font-semibold text-purple-400">id</div><p class="text-xs text-neutral-400 mt-1">código corto</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🚥</div><div class="text-sm font-semibold text-purple-400">Estado</div><p class="text-xs text-neutral-400 mt-1">5 valores</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🌐</div><div class="text-sm font-semibold text-purple-400">--todas</div><p class="text-xs text-neutral-400 mt-1">todas las carpetas</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-5" id="topico-5">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-5" id="topico-5">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold flex-1">Entra, lee y detêÂ©n una sesiêÂ³n</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<h2 class="text-2xl font-bold flex-1">Entra, lee y detén una sesión</h2>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p1">El propio pie de pêÂ¡gina de observar recuerda los tres comandos. Todos usan el <strong class="text-purple-400">id</strong> de la primera columna de la tabla, por ejemplo <code>d6816239</code>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p2">Leer siempre es seguro. Iniciar sesiêÂ³n sirve para desbloquear una sesiêÂ³n <code>blocked</code>. Detenerse es la salida cuando consume cuota sin llegar a ninguna parte.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t5-p1">El propio pie de página de observar recuerda los tres comandos. Todos usan el <strong class="text-purple-400">id</strong> de la primera columna de la tabla, por ejemplo <code>d6816239</code>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t5-p2">Leer siempre es seguro. Iniciar sesión sirve para desbloquear una sesión <code>blocked</code>. Detenerse es la salida cuando consume cuota sin llegar a ninguna parte.</p>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
 <thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Comando</th><th class="px-4 py-3 font-semibold">Hace</th><th class="px-4 py-3 font-semibold">Usa cuando</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude logs &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">muestra la pantalla de la sesiêÂ³n</td><td class="px-4 py-3 text-neutral-300">ver la respuesta de uno <code>done</code> o el error de uno <code>failed</code></td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude attach &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">entra en la sesiêÂ³n para conversar</td><td class="px-4 py-3 text-neutral-300">responder la solicitud de un <code>blocked</code></td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude stop &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">para la sesiêÂ³n</td><td class="px-4 py-3 text-neutral-300">sesiêÂ³n que da vueltas en cêÂ­rculo o solicitud incorrecta</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude logs &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">muestra la pantalla de la sesión</td><td class="px-4 py-3 text-neutral-300">ver la respuesta de uno <code>done</code> o el error de uno <code>failed</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude attach &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">entra en la sesión para conversar</td><td class="px-4 py-3 text-neutral-300">responder la solicitud de un <code>blocked</code></td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100"><code>claude stop &lt;id&gt;</code></td><td class="px-4 py-3 text-neutral-300">para la sesión</td><td class="px-4 py-3 text-neutral-300">sesión que da vueltas en círculo o solicitud incorrecta</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuêÂ© revisar en la tabla:</strong> cambia <code>&lt;id&gt;</code> por el cêÂ³digo que mostrêÂ³ observar. Sin los signos menor y mayor.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Qué revisar en la tabla:</strong> cambia <code>&lt;id&gt;</code> por el código que mostró observar. Sin los signos menor y mayor.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: leer la respuesta del revisor</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">🎯 Objetivo: leer la respuesta del revisor</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">En la terminal, cambiando <code>&lt;id&gt;</code> por el ID del revisor en la tabla de observar:</p>
 <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">claude logs &lt;id&gt;</pre>
 <p class="text-xs text-neutral-500 mt-4 mb-2">Resultado comprobado en CHANGELOG 0.2.0:</p>
 <pre class="font-mono text-xs text-neutral-400 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">o revisor respondeu "N2" lendo a POLITICA</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">CêÂ³mo verificar:</strong> la pantalla de la sesiêÂ³n termina con una lêÂ­nea que cita N2. Consulta la tabla "LêÂ­mite por tipo de acciêÂ³n" del <code>runtime/POLITICA.md</code>: la lêÂ­nea "Enviar" dice N2.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Cómo verificar:</strong> la pantalla de la sesión termina con una línea que cita N2. Consulta la tabla "Límite por tipo de acción" del <code>runtime/POLITICA.md</code>: la línea "Enviar" dice N2.</div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
-<h3 class="font-semibold text-purple-400 mb-3">ê¢Åâ Detente sin miedo cuando</h3>
+<h3 class="font-semibold text-purple-400 mb-3">✓ Detente sin miedo cuando</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢Åâ El pedido saliêÂ³ mal y quieres rehacerlo</li>
-<li>ê¢Åâ La sesiêÂ³n repite el mismo intento</li>
-<li>ê¢Åâ Ella continêÂºa <code>working</code> mucho mêÂ¡s de lo esperado</li>
-<li>ê¢Åâ Iniciaste demasiadas sesiones a la vez</li>
+<li>✓ El pedido salió mal y quieres rehacerlo</li>
+<li>✓ La sesión repite el mismo intento</li>
+<li>✓ Ella continúa <code>working</code> mucho más de lo esperado</li>
+<li>✓ Iniciaste demasiadas sesiones a la vez</li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl p-6 border border-red-500/30">
-<h3 class="font-semibold text-red-400 mb-3">ê¢Åâ No hagas</h3>
+<h3 class="font-semibold text-red-400 mb-3">✗ No hagas</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢Åâ Aprobar todo al entrar en un <code>blocked</code> sin leer la solicitud</li>
-<li>ê¢Åâ Dejar <code>failed</code> sin abrir el registro</li>
-<li>ê¢Åâ Detener una sesiêÂ³n de otro proyecto desde la opciêÂ³n vista <code>--todas</code></li>
-<li>ê¢Åâ Volver a lanzar la misma tarea sin detener la anterior</li>
+<li>✗ Aprobar todo al entrar en un <code>blocked</code> sin leer la solicitud</li>
+<li>✗ Dejar <code>failed</code> sin abrir el registro</li>
+<li>✗ Detener una sesión de otro proyecto desde la opción vista <code>--todas</code></li>
+<li>✗ Volver a lanzar la misma tarea sin detener la anterior</li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> êÂ¿Prefieres botones?</h3>
-<p class="text-neutral-300 text-sm">El kit incluye un mod opcional, el <code>runtime-painel</code>. Dentro de Claude Code, el comando <code>/painel</code> muestra las mismas sesiones con los botones <strong>Actualizar</strong> e <strong>Detener</strong>. Solo tu clic para una sesiêÂ³n. Lo configuras en el mêÂ³dulo 4.3.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> ¿Prefieres botones?</h3>
+<p class="text-neutral-300 text-sm">El kit incluye un mod opcional, el <code>runtime-painel</code>. Dentro de Claude Code, el comando <code>/painel</code> muestra las mismas sesiones con los botones <strong>Actualizar</strong> e <strong>Detener</strong>. Solo tu clic para una sesión. Lo configuras en el módulo 4.3.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ</div><div class="text-sm font-semibold text-purple-400">logs</div><p class="text-xs text-neutral-400 mt-1">leer la pantalla</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å¡Âª</div><div class="text-sm font-semibold text-purple-400">attach</div><p class="text-xs text-neutral-400 mt-1">entrar y conversar</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¹</div><div class="text-sm font-semibold text-purple-400">stop</div><p class="text-xs text-neutral-400 mt-1">detener la sesiêÂ³n</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¥ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">/painel</div><p class="text-xs text-neutral-400 mt-1">la versiêÂ³n con botones</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📜</div><div class="text-sm font-semibold text-purple-400">logs</div><p class="text-xs text-neutral-400 mt-1">leer la pantalla</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🚪</div><div class="text-sm font-semibold text-purple-400">attach</div><p class="text-xs text-neutral-400 mt-1">entrar y conversar</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">✋</div><div class="text-sm font-semibold text-purple-400">stop</div><p class="text-xs text-neutral-400 mt-1">detener la sesión</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🖥️</div><div class="text-sm font-semibold text-purple-400">/painel</div><p class="text-xs text-neutral-400 mt-1">la versión con botones</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-6" id="topico-6">
+<section class="mb-16" data-inema-topic="modulo-3-3#topico-6" id="topico-6">
 <div class="flex flex-wrap items-center gap-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold flex-1">Combina los resultados sin exceder la cuota</h2>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span>Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p1">Cada sesiêÂ³n guarda el resultado en un archivo, como el <code>resumo.md</code> del ejecutor. Al final, una sesiêÂ³n "jefe" (o el equipo de R2) lee estos archivos y consolida todo en una sola respuesta.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p2">El cuidado es la <strong class="text-purple-400">cuota</strong>: cada sesiêÂ³n consume la de tu suscripciêÂ³n. La propia R4 avisa: empieza por la R2, que se ejecuta en una sola sesiêÂ³n, y abre sesiones paralelas cuando el ahorro de tiempo lo justifique.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t6-p1">Cada sesión guarda el resultado en un archivo, como el <code>resumo.md</code> del ejecutor. Al final, una sesión "jefe" (o el equipo de R2) lee estos archivos y consolida todo en una sola respuesta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t6-p2">El cuidado es la <strong class="text-purple-400">cuota</strong>: cada sesión consume la de tu suscripción. La propia R4 avisa: empieza por la R2, que se ejecuta en una sola sesión, y abre sesiones paralelas cuando el ahorro de tiempo lo justifique.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: consolidar y revisar lo que hizo el ejecutor</span></div>
+<div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">🎯 Objetivo: consolidar y revisar lo que hizo el ejecutor</span></div>
 <div class="p-5">
 <p class="text-sm text-neutral-400 mb-3">Abre <code>claude</code> en la carpeta del kit y pega:</p>
-<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time (planejador, executor, revisor) para ler resumo.md, conferir se ele tem 3 linhas sobre o que êÂ© este kit e me dizer APROVADO ou o que falta. NêÂ£o altere outros arquivos.</pre>
+<pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">Use o time (planejador, executor, revisor) para ler resumo.md, conferir se ele tem 3 linhas sobre o que é este kit e me dizer APROVADO ou o que falta. Não altere outros arquivos.</pre>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">CêÂ³mo verificar:</strong> la respuesta termina con <code>APROVADO</code> o con <code>FALTA:</code> y la lista de lo que hay que corregir, que es el formato del revisor en <code>.claude/agents/revisor.md</code>.</div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Cómo verificar:</strong> la respuesta termina con <code>APROVADO</code> o con <code>FALTA:</code> y la lista de lo que hay que corregir, que es el formato del revisor en <code>.claude/agents/revisor.md</code>.</div>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">SituaciêÂ³n</th><th class="px-4 py-3 font-semibold">Usa</th><th class="px-4 py-3 font-semibold">Por quêÂ©</th></tr></thead>
+<thead class="bg-dark-700/60 text-purple-400"><tr><th class="px-4 py-3 font-semibold">Situación</th><th class="px-4 py-3 font-semibold">Usa</th><th class="px-4 py-3 font-semibold">Por qué</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Clara quiere que se verifiquen los horarios disponibles de la semana</td><td class="px-4 py-3 text-neutral-300">R2, una sesiêÂ³n</td><td class="px-4 py-3 text-neutral-300">tarea corta: el equipo cabe en una conversaciêÂ³n</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">SêÂ´nia cierra el mes de varios clientes, cada uno con su CSV</td><td class="px-4 py-3 text-neutral-300">R4, una sesiêÂ³n por cliente</td><td class="px-4 py-3 text-neutral-300">partes independientes que van juntas</td></tr>
-<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Una sola pregunta sobre la POLêÂTICA</td><td class="px-4 py-3 text-neutral-300">una sesiêÂ³n con el modelo mêÂ¡s pequeêÂ±o</td><td class="px-4 py-3 text-neutral-300">el equipo ahêÂ­ solo consume cuota</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Clara quiere que se verifiquen los horarios disponibles de la semana</td><td class="px-4 py-3 text-neutral-300">R2, una sesión</td><td class="px-4 py-3 text-neutral-300">tarea corta: el equipo cabe en una conversación</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Sônia cierra el mes de varios clientes, cada uno con su CSV</td><td class="px-4 py-3 text-neutral-300">R4, una sesión por cliente</td><td class="px-4 py-3 text-neutral-300">partes independientes que van juntas</td></tr>
+<tr class="bg-dark-800"><td class="px-4 py-3 text-neutral-100">Una sola pregunta sobre la POLÍTICA</td><td class="px-4 py-3 text-neutral-300">una sesión con el modelo más pequeño</td><td class="px-4 py-3 text-neutral-300">el equipo ahí solo consume cuota</td></tr>
 </tbody>
 </table>
 </div>
-<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">QuêÂ© revisar en la tabla:</strong> es la regla 2 del <code>ROTEAMENTO.md</code> en la prêÂ¡ctica. Usa un equipo de agentes solo cuando el trabajo sea mêÂ¡s grande que el costo de armar el equipo.</p>
+<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Qué revisar en la tabla:</strong> es la regla 2 del <code>ROTEAMENTO.md</code> en la práctica. Usa un equipo de agentes solo cuando el trabajo sea más grande que el costo de armar el equipo.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dos sesiones, un archivo: ten cuidado</h3>
-<p class="text-neutral-300 text-sm">Si dos sesiones editan el mismo archivo, una puede deshacer lo que hizo la otra. Dale a cada sesiêÂ³n su propio archivo de salida. La protecciêÂ³n contra colisiones del kit pregunta antes de que ocurra ese daêÂ±o (mêÂ³dulo 4.3).</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Dos sesiones, un archivo: ten cuidado</h3>
+<p class="text-neutral-300 text-sm">Si dos sesiones editan el mismo archivo, una puede deshacer lo que hizo la otra. Dale a cada sesión su propio archivo de salida. La protección contra colisiones del kit pregunta antes de que ocurra ese daño (módulo 4.3).</p>
 </div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-3#q1">
-<p class="font-medium mb-4">Prueba rêÂ¡pida (opcional): ejecutaste <code>claude --bg</code> y recibiêÂ³ <code>Workspace not trusted</code>. êÂ¿QuêÂ© hacer?</p>
+<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-inema-check="modulo-3-3#q1">
+<p class="font-medium mb-4">Prueba rápida (opcional): ejecutaste <code>claude --bg</code> y recibió <code>Workspace not trusted</code>. ¿Qué hacer?</p>
 <div class="space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Agregar <code>-p</code> al comando.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Abrir <code>claude</code> en la carpeta y elige "Yes, I trust this folder" en el aviso.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Ejecutar <code>node runtime/scripts/observar.mjs --todas</code>.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Agregar <code>-p</code> al comando.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Abrir <code>claude</code> en la carpeta y elige "Yes, I trust this folder" en el aviso.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Ejecutar <code>node runtime/scripts/observar.mjs --todas</code>.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-purple-400">Un archivo</div><p class="text-xs text-neutral-400 mt-1">por sesiêÂ³n</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸ââ</div><div class="text-sm font-semibold text-purple-400">Jefe</div><p class="text-xs text-neutral-400 mt-1">consolida al final</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">R2 primero</div><p class="text-xs text-neutral-400 mt-1">una sola sesiêÂ³n</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âºÂ¡ê¯Â¸Â</div><div class="text-sm font-semibold text-purple-400">ColisiêÂ³n</div><p class="text-xs text-neutral-400 mt-1">el guardiêÂ¡n pregunta</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📄</div><div class="text-sm font-semibold text-purple-400">Un archivo</div><p class="text-xs text-neutral-400 mt-1">por sesión</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👑</div><div class="text-sm font-semibold text-purple-400">Jefe</div><p class="text-xs text-neutral-400 mt-1">consolida al final</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎚️</div><div class="text-sm font-semibold text-purple-400">R2 primero</div><p class="text-xs text-neutral-400 mt-1">una sola sesión</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🛡️</div><div class="text-sm font-semibold text-purple-400">Colisión</div><p class="text-xs text-neutral-400 mt-1">el guardián pregunta</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como leêÂ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumen del mêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumen del módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">êÂ«ThreadsêÂ» ahora es oficial</strong><span class="text-neutral-400"> ê¢â¬â claude --bg libera sesiones que trabajan juntas.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Carpeta confiable antes que nada</strong><span class="text-neutral-400"> ê¢â¬â cambia el "No, exit" por "Yes, I trust this folder".</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Nombre, modo y modelo por sesiêÂ³n</strong><span class="text-neutral-400"> ê¢â¬â y nunca uses -p junto con --bg.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">El comando observar solo lee</strong><span class="text-neutral-400"> ê¢â¬â los logs, attach y stop usan el id de la tabla.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Un archivo por sesiêÂ³n, un responsable al final</strong><span class="text-neutral-400"> ê¢â¬â y R2 primero para ahorrar cuota.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">«Threads» ahora es oficial</strong><span class="text-neutral-400"> — claude --bg libera sesiones que trabajan juntas.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Carpeta confiable antes que nada</strong><span class="text-neutral-400"> — cambia el "No, exit" por "Yes, I trust this folder".</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Nombre, modo y modelo por sesión</strong><span class="text-neutral-400"> — y nunca uses -p junto con --bg.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">El comando observar solo lee</strong><span class="text-neutral-400"> — los logs, attach y stop usan el id de la tabla.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Un archivo por sesión, un responsable al final</strong><span class="text-neutral-400"> — y R2 primero para ahorrar cuota.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
-<p class="text-neutral-300">3.4 ê¢â¬â Agente de larga duraciêÂ³n con verificaciêÂ³n</p>
+<h3 class="font-semibold text-purple-400 mb-2">Próximo módulo:</h3>
+<p class="text-neutral-300">3.4 — Agente de larga duración con verificación</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-4.html">MêÂ³dulo 3.4 ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors" href="modulo-3-4.html">Módulo 3.4 →</a>
 </div>
 </div>
 </section>
 </main>
 <aside class="hidden lg:block">
-<nav aria-label="êÂndice de la pêÂ¡gina" class="sticky top-24" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter="">SecciêÂ³n 1 de 6</span></p>
+<nav aria-label="Índice de la página" class="sticky top-24" data-inema-toc="">
+<p class="text-sm text-neutral-400 mb-3"><span data-inema-section-counter="">Sección 1 de 6</span></p>
 <ol class="space-y-2 text-sm">
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-1">1. Sesiones paralelas oficiales</a></li>
 <li><a class="text-neutral-400 hover:text-purple-400" href="#topico-2">2. Carpeta confiable</a></li>
@@ -678,8 +676,8 @@ ver saêÂ­da: claude logs &lt;id&gt; êÂ· entrar: claude attach &lt;id&g
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime" target="_blank">github.com/linnoff88-dev/arckhe-inema-agent-runtime</a></p>
+<p>ARCKHÉ AI Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit utilizado en el curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/linnoff88-dev/inema-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -690,7 +688,7 @@ ver saêÂ­da: claude logs &lt;id&gt; êÂ· entrar: claude attach &lt;id&g
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHÉ AI && ARCKHÉ AI.setPref) { ARCKHÉ AI.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -711,16 +709,16 @@ ver saêÂ­da: claude logs &lt;id&gt; êÂ· entrar: claude attach &lt;id&g
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      if (window.ARCKHÉ AI && ARCKHÉ AI.registerCheck) {
 
-        ARCKHÉ.registerCheck('modulo-3-3#q1', { answer: 1, explain: {
-          '0': 'NêÂ£o. O -p nem combina com o --bg (o Claude recusa com "--bg and --print conflict"). O problema êÂ© a confianêÂ§a da pasta.',
+        ARCKHÉ AI.registerCheck('modulo-3-3#q1', { answer: 1, explain: {
+          '0': 'Não. O -p nem combina com o --bg (o Claude recusa com "--bg and --print conflict"). O problema é a confiança da pasta.',
           '1': 'Isso. O aviso abre com "No, exit" selecionado; troque para "Yes, I trust this folder" uma vez e o --bg passa a funcionar nesta pasta.',
-          '2': 'NêÂ£o resolve: o observar sêÂ³ lêÂª a lista de sessêÂµes. Como a sessêÂ£o nem nasceu, nêÂ£o hêÂ¡ o que listar.'
+          '2': 'Não resolve: o observar só lê a lista de sessões. Como a sessão nem nasceu, não há o que listar.'
         } });
       }
     });

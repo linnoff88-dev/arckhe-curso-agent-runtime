@@ -2,45 +2,44 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="agrt" name="ARCKHÉ-course"/>
-<title>Trilha 4 êÂ· Governar e aprender | ARCKHÉ Agent Runtime</title>
-<meta content="Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que vocêÂª jêÂ¡ tem, pela via mais estêÂ¡vel e com regras claras." name="description"/>
+<meta content="agrt" name="inema-course"/>
+<title>Trilha 4 · Governar e aprender | ARCKHÉ AI Agent Runtime</title>
+<meta content="Curso gratuito do ARCKHÉ AI.CLUB: use o kit ARCKHÉ AI Agent Runtime para fazer Claude Code e Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras." name="description"/>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -57,13 +56,13 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa nêÂ£o êÂ© produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com polêÂ­tica","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de trêÂªs papêÂ©is","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificaêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"PolêÂ­tica de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propêÂµe, vocêÂª aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"LaboratêÂ³rio e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
+<script data-inema-manifest="" type="application/json">
+  {"course":"agrt","tracks":[{"n":"1","title":"Descobrir","modules":[{"id":"1-1","title":"Engenharia reversa não é produto","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Instalar e diagnosticar","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A escada das vias","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"O mapa de capacidades","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Conectar","modules":[{"id":"2-1","title":"Claude usa o Codex","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Sua primeira ponte MCP","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"A ponte do seu sistema","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Navegador com política","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Rotear e executar","modules":[{"id":"3-1","title":"Modelo certo, cota rende","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Time de três papéis","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"Time em segundo plano","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Agente longo com verificação","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Governar e aprender","modules":[{"id":"4-1","title":"Política de autonomia","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"O agente propõe, você aprova","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Guarda e painel","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Laboratório e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -112,15 +111,15 @@
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .text-amber-400 { color: #92400e; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217, 119, 6, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217, 119, 6, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217, 119, 6, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13, 148, 136, 0.12); }
     html:not(.dark) .bg-teal-500\/10 { background-color: rgba(13, 148, 136, 0.08); }
@@ -133,17 +132,17 @@
 
     /* Light mode - remove gradientes e cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.22); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(185, 28, 28, 0.06); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185, 28, 28, 0.25); }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -153,7 +152,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-inema-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -169,28 +168,27 @@
     /* Topicos expansiveis */
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHÉ-appearance-pop { right: 0; }
+    /* Popover de aparência ancorado à direita e fora do layout quando fechado (sem transbordo) */
+    .inema-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .inema-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha4/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha4/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
+<link href="https://inematds.github.io/curso-agent-runtime/curso/trilha4/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/en/curso/trilha4/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-agent-runtime/es/curso/trilha4/" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha4/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha4/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-primary focus:text-black focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-1.5 sm:space-x-3">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸âÅ</span>
+<span class="text-2xl">🔌</span>
 <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
 </a>
 <span class="text-neutral-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="text-neutral-600">-</span>
-<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a>
+<a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a>
 </div>
 <div class="flex items-center sm:space-x-1">
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -205,40 +203,40 @@
 <a class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html">
 <span class="xl:hidden">T4</span><span class="hidden xl:inline">Governar e aprender</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">◷</span><span class="hidden md:inline">Jornada</span>
+<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
 </button>
 <div class="relative">
-<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-ARCKHÉ-appearance-toggle="#aparencia" title="AparêÂªncia" type="button">
-<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
+<button aria-controls="aparencia" aria-expanded="false" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" data-inema-appearance-toggle="#aparencia" title="Aparência" type="button">
+<span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">Aparência</span>
 </button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" id="aparencia">
-<div aria-label="Tema" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">SêÂ©pia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<div class="inema-appearance-pop" data-inema-appearance="" id="aparencia">
+<div aria-label="Tema" class="inema-segment">
+<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
+<button data-inema-set-theme="claro" type="button">Claro</button>
+<button data-inema-set-theme="sepia" type="button">Sépia</button>
+<button data-inema-set-theme="foco" type="button">Foco</button>
+<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="inema-segment">
+<button data-inema-set-font="inter" type="button">Inter</button>
+<button data-inema-set-font="system" type="button">Sistema</button>
+<button data-inema-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="inema-segment">
+<button data-inema-set-fontscale="100" type="button">A</button>
+<button data-inema-set-fontscale="112" type="button">A+</button>
+<button data-inema-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">MêÂ©dio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="inema-segment">
+<button data-inema-set-linewidth="60" type="button">Estreito</button>
+<button data-inema-set-linewidth="68" type="button">Médio</button>
+<button data-inema-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHÉ-segment">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
+<div aria-label="Entrelinha" class="inema-segment">
+<button data-inema-set-leading="1.45" type="button">Compacto</button>
+<button data-inema-set-leading="1.7" type="button">Confortável</button>
 </div>
 </div>
 </div>
@@ -250,157 +248,157 @@
 </div>
 </div>
 </nav>
-<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="4">
+<header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="4">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
 <div>
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">TRILHA 4</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âºÂ¡ê¯Â¸Â Governar e aprender</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Agente solto precisa de regra escrita. Defina o que ele faz sozinho e o que pede antes, deixe que ele proponha regras novas sêÂ³ com o seu sim, ligue a guarda que pergunta antes do estrago e feche com o projeto final: sua ponte e seu time.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🛡️ Governar e aprender</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Agente solto precisa de regra escrita. Defina o que ele faz sozinho e o que pede antes, deixe que ele proponha regras novas só com o seu sim, ligue a guarda que pergunta antes do estrago e feche com o projeto final: sua ponte e seu time.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">4</div><div class="text-xs text-neutral-400">MêÂ³dulos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">24</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">~2h20</div><div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Projeto</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">4</div><div class="text-xs text-neutral-400">Módulos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">24</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">~2h20</div><div class="text-xs text-neutral-400">Duração</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Projeto</div><div class="text-xs text-neutral-400">Nível</div></div>
 </div>
-<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="trilha:4" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 24</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso da trilha 4" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="trilha:4" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 24</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="mt-8 lg:mt-0 rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 overflow-hidden">
-<svg aria-label="Um escudo êÂ¢mbar no centro com os nêÂ­veis N0 a N4. êâ¬ esquerda, o agente propêÂµe uma regra; êÂ  direita, o humano aprova; abaixo, a regra aprovada entra nas Lessons. Uma faixa vermelha embaixo lembra: apagar e gastar nunca sozinho." class="w-full h-auto" role="img" viewbox="0 0 380 240">
+<svg aria-label="Um escudo âmbar no centro com os níveis N0 a N4. À esquerda, o agente propõe uma regra; à direita, o humano aprova; abaixo, a regra aprovada entra nas Lessons. Uma faixa vermelha embaixo lembra: apagar e gastar nunca sozinho." class="w-full h-auto" role="img" viewbox="0 0 380 240">
 <defs>
-<pattern height="28" id="t4h-grid" patternunits="userSpaceOnUse" width="28"><circle cx="1.2" cy="1.2" fill="#AA85B1" opacity="0.12" r="1.2"></circle></pattern>
+<pattern height="28" id="t4h-grid" patternunits="userSpaceOnUse" width="28"><circle cx="1.2" cy="1.2" fill="#fbbf24" opacity="0.12" r="1.2"></circle></pattern>
 <filter height="180%" id="t4h-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<marker id="t4h-arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"></path></marker>
+<marker id="t4h-arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#t4h-grid)" height="240" width="380" x="0" y="0"></rect>
-<g filter="url(#t4h-glow)"><path d="M190,20 L250,42 L250,100 C250,140 222,162 190,175 C158,162 130,140 130,100 L130,42 Z" fill="#2a1d06" stroke="#AA85B1" stroke-width="2.5"></path></g>
+<g filter="url(#t4h-glow)"><path d="M190,20 L250,42 L250,100 C250,140 222,162 190,175 C158,162 130,140 130,100 L130,42 Z" fill="#2a1d06" stroke="#fbbf24" stroke-width="2.5"></path></g>
 <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
-<text fill="#AA85B1" font-weight="600" x="190" y="60">POLITICA</text>
-<text fill="#AA85B1" x="190" y="80">N0 êÂ· N1 êÂ· N2</text>
-<text fill="#AA85B1" x="190" y="97">N3 êÂ· N4</text>
-<text fill="#AA85B1" x="190" y="122">prepara e pede</text>
-<rect class="wf-a" fill="#0b1f2e" height="40" rx="8" stroke="#697B93" stroke-width="1.8" width="96" x="12" y="60"></rect>
-<text fill="#bae6fd" x="60" y="78">agente</text><text fill="#7dd3fc" x="60" y="93">propêÂµe</text>
-<rect class="wf-a" fill="#0b1f2e" height="40" rx="8" stroke="#697B93" stroke-width="1.8" width="96" x="272" y="60"></rect>
-<text fill="#bae6fd" x="320" y="78">vocêÂª</text><text fill="#7dd3fc" x="320" y="93">aprova</text>
-<rect fill="#0b1f2e" height="22" rx="6" stroke="#697B93" stroke-width="1.5" width="100" x="140" y="186"></rect>
+<text fill="#fbbf24" font-weight="600" x="190" y="60">POLITICA</text>
+<text fill="#fde68a" x="190" y="80">N0 · N1 · N2</text>
+<text fill="#fde68a" x="190" y="97">N3 · N4</text>
+<text fill="#fde68a" x="190" y="122">prepara e pede</text>
+<rect class="wf-a" fill="#0b1f2e" height="40" rx="8" stroke="#38bdf8" stroke-width="1.8" width="96" x="12" y="60"></rect>
+<text fill="#bae6fd" x="60" y="78">agente</text><text fill="#7dd3fc" x="60" y="93">propõe</text>
+<rect class="wf-a" fill="#0b1f2e" height="40" rx="8" stroke="#38bdf8" stroke-width="1.8" width="96" x="272" y="60"></rect>
+<text fill="#bae6fd" x="320" y="78">você</text><text fill="#7dd3fc" x="320" y="93">aprova</text>
+<rect fill="#0b1f2e" height="22" rx="6" stroke="#38bdf8" stroke-width="1.5" width="100" x="140" y="186"></rect>
 <text fill="#bae6fd" x="190" y="201">Lessons</text>
 <rect fill="#2a0f0f" height="20" rx="6" stroke="#f87171" stroke-width="1.5" width="300" x="40" y="214"></rect>
 <text fill="#fca5a5" font-size="10" x="190" y="228">apagar e gastar: nunca sozinho</text>
 </g>
-<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#697B93" stroke-width="2" x1="110" x2="128" y1="80" y2="80"></line>
-<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#697B93" stroke-width="2" x1="252" x2="270" y1="80" y2="80"></line>
-<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#697B93" stroke-width="1.5" x1="320" x2="242" y1="102" y2="194"></line>
+<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#38bdf8" stroke-width="2" x1="110" x2="128" y1="80" y2="80"></line>
+<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#38bdf8" stroke-width="2" x1="252" x2="270" y1="80" y2="80"></line>
+<line class="wf-flow" marker-end="url(#t4h-arrow)" stroke="#38bdf8" stroke-width="1.5" x1="320" x2="242" y1="102" y2="194"></line>
 </svg>
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-track="4" id="conteudo">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-track="4" id="conteudo">
 <section class="mb-12">
 <h2 class="text-2xl font-bold mb-6">Mapa da trilha</h2>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-1">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold text-sm">4.1</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">ê°Å¸Å¡Â¦ PolêÂ­tica de autonomia</h3>
+<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">🚦 Política de autonomia</h3>
 <p class="text-xs text-neutral-400">Prepara e pede</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-2">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold text-sm">4.2</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">ê°Å¸âÅ¡ O agente propêÂµe, vocêÂª aprova</h3>
-<p class="text-xs text-neutral-400">Regra nova sêÂ³ com seu sim</p>
+<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">📚 O agente propõe, você aprova</h3>
+<p class="text-xs text-neutral-400">Regra nova só com seu sim</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-3">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold text-sm">4.3</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">ê°Å¸Â§Â± Guarda e painel</h3>
+<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">🧱 Guarda e painel</h3>
 <p class="text-xs text-neutral-400">Pergunta antes do estrago</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-amber-500/30 p-5 transition-all" href="#modulo-4-4">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold text-sm">4.4</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">ê°Å¸Â§Âª LaboratêÂ³rio e projeto final</h3>
+<h3 class="font-semibold mb-1 group-hover:text-amber-400 transition-colors">🧪 Laboratório e projeto final</h3>
 <p class="text-xs text-neutral-400">Sua ponte e seu time</p>
 </a>
 </div>
 </section>
-<h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
+<h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
 <!-- ===== MODULO 4.1 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4" id="modulo-4-1">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-1" data-inema-track="4" id="modulo-4-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold">4.1</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Å¡Â¦ PolêÂ­tica de autonomia</h3>
-<p class="text-neutral-400 text-sm">A POLITICA.md: cinco nêÂ­veis de autonomia, um teto para cada tipo de aêÂ§êÂ£o e como o Claude Code e o Codex aplicam as mesmas regras.</p>
-<div aria-label="Progresso do mêÂ³dulo 4.1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:4-1" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">🚦 Política de autonomia</h3>
+<p class="text-neutral-400 text-sm">A POLITICA.md: cinco níveis de autonomia, um teto para cada tipo de ação e como o Claude Code e o Codex aplicam as mesmas regras.</p>
+<div aria-label="Progresso do módulo 4.1" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:4-1" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸Å½Å¡ê¯Â¸Â</span>
-<div><span class="font-medium">Leia os cinco nêÂ­veis de autonomia</span><span class="text-neutral-500 text-sm ml-2">- de N0 a N4</span></div>
+<span class="text-lg">🎚️</span>
+<div><span class="font-medium">Leia os cinco níveis de autonomia</span><span class="text-neutral-500 text-sm ml-2">- de N0 a N4</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">N0 sêÂ³ conversa, N1 prepara e o humano executa, N2 executa depois de pedir, N3 executa e avisa, N4 executa sem aviso.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° a rêÂ©gua que diz quanto o agente pode fazer sem vocêÂª. O padrêÂ£o do kit êÂ© "prepara e pede".</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Autonomia, N0ê¢â¬âN4, prepara e pede, impacto da aêÂ§êÂ£o.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">N0 só conversa, N1 prepara e o humano executa, N2 executa depois de pedir, N3 executa e avisa, N4 executa sem aviso.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É a régua que diz quanto o agente pode fazer sem você. O padrão do kit é "prepara e pede".</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Autonomia, N0–N4, prepara e pede, impacto da ação.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸âÂ</span>
-<div><span class="font-medium">Use o teto por tipo de aêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- ler, alterar, enviar, gastar</span></div>
+<span class="text-lg">📏</span>
+<div><span class="font-medium">Use o teto por tipo de ação</span><span class="text-neutral-500 text-sm ml-2">- ler, alterar, enviar, gastar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A tabela da POLITICA.md: ler vai atêÂ© N4, alterar arquivo atêÂ© N3, comando no sistema e enviar atêÂ© N2, gastar e apagar sêÂ³ N1.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quanto maior o impacto da aêÂ§êÂ£o, mais vocêÂª participa. A tabela decide isso antes de o agente comeêÂ§ar.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Teto, tipo de aêÂ§êÂ£o, enviar, gastar crêÂ©dito, apagar com backup.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A tabela da POLITICA.md: ler vai até N4, alterar arquivo até N3, comando no sistema e enviar até N2, gastar e apagar só N1.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quanto maior o impacto da ação, mais você participa. A tabela decide isso antes de o agente começar.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Teto, tipo de ação, enviar, gastar crédito, apagar com backup.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸ââ</span>
-<div><span class="font-medium">Entenda por que "sempre permitir" tem teto</span><span class="text-neutral-500 text-sm ml-2">- o clique nêÂ£o sobe o nêÂ­vel</span></div>
+<span class="text-lg">🔒</span>
+<div><span class="font-medium">Entenda por que "sempre permitir" tem teto</span><span class="text-neutral-500 text-sm ml-2">- o clique não sobe o nível</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A regra da POLITICA.md: uma permissêÂ£o "sempre permitir" nunca passa do teto da aêÂ§êÂ£o.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um clique apressado nêÂ£o pode transformar "enviar" ou "apagar" em aêÂ§êÂ£o automêÂ¡tica.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sempre permitir, teto, permissêÂ£o acumulada.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A regra da POLITICA.md: uma permissão "sempre permitir" nunca passa do teto da ação.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um clique apressado não pode transformar "enviar" ou "apagar" em ação automática.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sempre permitir, teto, permissão acumulada.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t4-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê¢âºâ</span>
+<span class="text-lg">⛔</span>
 <div><span class="font-medium">Veja o bloqueio no Claude Code</span><span class="text-neutral-500 text-sm ml-2">- o settings.json</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O .claude/settings.json do kit nega rm -rf, git push --force, git push -f e git reset --hard.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">No CHANGELOG 0.1.0, atêÂ© no modo que libera tudo, o touch rodou e o rm -rf foi negado.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">PermissêÂµes, deny, acceptEdits, bloqueio escrito.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O .claude/settings.json do kit nega rm -rf, git push --force, git push -f e git reset --hard.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">No CHANGELOG 0.1.0, até no modo que libera tudo, o touch rodou e o rm -rf foi negado.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Permissões, deny, acceptEdits, bloqueio escrito.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t5-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸Â§Â°</span>
-<div><span class="font-medium">Aplique a polêÂ­tica no Codex</span><span class="text-neutral-500 text-sm ml-2">- as opêÂ§êÂµes -s</span></div>
+<span class="text-lg">🧰</span>
+<div><span class="font-medium">Aplique a política no Codex</span><span class="text-neutral-500 text-sm ml-2">- as opções -s</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">No Codex a polêÂ­tica vira sandbox: read-only para ler, workspace-write para alterar, e sem auto-aprovaêÂ§êÂ£o para o resto.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">No Codex a política vira sandbox: read-only para ler, workspace-write para alterar, e sem auto-aprovação para o resto.</p></div>
 <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A ponte codex-exec.sh recusa danger-full-access: a mesma regra vale para os dois agentes.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Sandbox, read-only, workspace-write, recusa pela POLITICA.</p></div>
 </div>
@@ -409,14 +407,14 @@
 <div class="topic-item">
 <button aria-controls="t6-4-1" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸Â¤Â</span>
-<div><span class="font-medium">Siga as trêÂªs regras de integraêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- oficial, credencial, laboratêÂ³rio</span></div>
+<span class="text-lg">🤝</span>
+<div><span class="font-medium">Siga as três regras de integração</span><span class="text-neutral-500 text-sm ml-2">- oficial, credencial, laboratório</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-4-1">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">SêÂ³ ferramentas oficiais pela assinatura, nunca passar credencial de uma ferramenta para outra, engenharia reversa sêÂ³ em laboratêÂ³rio.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">SêÂ£o as trêÂªs linhas que protegem a sua conta e os seus dados ao ligar uma ferramenta na outra.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Assinatura, credencial, LIMITES.md, produêÂ§êÂ£o.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Só ferramentas oficiais pela assinatura, nunca passar credencial de uma ferramenta para outra, engenharia reversa só em laboratório.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">São as três linhas que protegem a sua conta e os seus dados ao ligar uma ferramenta na outra.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Assinatura, credencial, LIMITES.md, produção.</p></div>
 </div>
 </div>
 </div>
@@ -427,55 +425,55 @@
 </div>
 </div>
 <!-- ===== MODULO 4.2 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4" id="modulo-4-2">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-2" data-inema-track="4" id="modulo-4-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold">4.2</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸âÅ¡ O agente propêÂµe, vocêÂª aprova</h3>
+<h3 class="text-2xl font-bold mb-2">📚 O agente propõe, você aprova</h3>
 <p class="text-neutral-400 text-sm">O ciclo de aprendizado do kit: a tabela Aprendizado, as Lessons do AGENTS.md, o FALHAS.md e o LIMITES.md, uma linha de cada vez.</p>
-<div aria-label="Progresso do mêÂ³dulo 4.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:4-2" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso do módulo 4.2" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:4-2" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸â¢â¦</span>
-<div><span class="font-medium">Entenda por que o agente nêÂ£o muda as prêÂ³prias regras</span><span class="text-neutral-500 text-sm ml-2">- quem aprova êÂ© vocêÂª</span></div>
+<span class="text-lg">🙅</span>
+<div><span class="font-medium">Entenda por que o agente não muda as próprias regras</span><span class="text-neutral-500 text-sm ml-2">- quem aprova é você</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A regra do AGENTS.md: o agente nêÂ£o muda as regras; para propor, acrescenta uma linha na tabela Aprendizado.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um agente que reescreve as prêÂ³prias regras pode se dar mais liberdade do que vocêÂª deu.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">PropêÂµe, aprova, incorpora; separaêÂ§êÂ£o de papêÂ©is.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A regra do AGENTS.md: o agente não muda as regras; para propor, acrescenta uma linha na tabela Aprendizado.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Um agente que reescreve as próprias regras pode se dar mais liberdade do que você deu.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Propõe, aprova, incorpora; separação de papéis.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸âÂ</span>
+<span class="text-lg">📝</span>
 <div><span class="font-medium">Preencha a tabela Aprendizado</span><span class="text-neutral-500 text-sm ml-2">- quatro colunas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Data, o que aconteceu com evidêÂªncia, proposta em uma linha e status: proposto, aprovado ou recusado.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Proposta com evidêÂªncia vocêÂª aprova em segundos; sem evidêÂªncia, nêÂ£o dêÂ¡ para decidir.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">EvidêÂªncia, proposta de uma linha, status.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Data, o que aconteceu com evidência, proposta em uma linha e status: proposto, aprovado ou recusado.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Proposta com evidência você aprova em segundos; sem evidência, não dá para decidir.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Evidência, proposta de uma linha, status.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê¢Â¬â ê¯Â¸Â</span>
+<span class="text-lg">⬆️</span>
 <div><span class="font-medium">Promova o aprovado para as Lessons</span><span class="text-neutral-500 text-sm ml-2">- uma regra por linha</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O que vocêÂª aprovou vira regra na seêÂ§êÂ£o Lessons do AGENTS.md, que o Claude e o Codex leem.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A liêÂ§êÂ£o passa a valer nas prêÂ³ximas sessêÂµes, para os dois agentes, sem vocêÂª repetir.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">O que você aprovou vira regra na seção Lessons do AGENTS.md, que o Claude e o Codex leem.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A lição passa a valer nas próximas sessões, para os dois agentes, sem você repetir.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Lessons, AGENTS.md, CLAUDE.md, regra aprovada.</p></div>
 </div>
 </div>
@@ -483,27 +481,27 @@
 <div class="topic-item">
 <button aria-controls="t4-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸Â©Â¹</span>
+<span class="text-lg">🩹</span>
 <div><span class="font-medium">Anote cada falha em uma linha</span><span class="text-neutral-500 text-sm ml-2">- o FALHAS.md</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Data, o que quebrou, a menor correêÂ§êÂ£o e se foi prompt ou infra. Exemplo real do kit: o doctor lia sêÂ³ o stdout do Codex.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Depois de algumas linhas o padrêÂ£o aparece, e vocêÂª para de reconstruir o que sêÂ³ precisava de uma proteêÂ§êÂ£o.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Menor correêÂ§êÂ£o, prompt êâ infra, uma linha.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Data, o que quebrou, a menor correção e se foi prompt ou infra. Exemplo real do kit: o doctor lia só o stdout do Codex.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Depois de algumas linhas o padrão aparece, e você para de reconstruir o que só precisava de uma proteção.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Menor correção, prompt × infra, uma linha.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t5-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸Å¡Â§</span>
+<span class="text-lg">🚧</span>
 <div><span class="font-medium">Anote o que o ambiente barrou</span><span class="text-neutral-500 text-sm ml-2">- o LIMITES.md</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Data, o que tentou, o que barrou, o contorno e o status. Bug vai no FALHAS.md; limite do ambiente vai aqui.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cota, permissêÂ£o ou rede bloqueada nêÂ£o somem sozinhas: anotadas, viram uma lista para resolver.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Data, o que tentou, o que barrou, o contorno e o status. Bug vai no FALHAS.md; limite do ambiente vai aqui.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Cota, permissão ou rede bloqueada não somem sozinhas: anotadas, viram uma lista para resolver.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Limite de ambiente, contorno, status aberto ou aceito.</p></div>
 </div>
 </div>
@@ -511,14 +509,14 @@
 <div class="topic-item">
 <button aria-controls="t6-4-2" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸ââê¯Â¸Â</span>
-<div><span class="font-medium">FaêÂ§a a revisêÂ£o da semana com o agente</span><span class="text-neutral-500 text-sm ml-2">- propostas na mesa</span></div>
+<span class="text-lg">🗓️</span>
+<div><span class="font-medium">Faça a revisão da semana com o agente</span><span class="text-neutral-500 text-sm ml-2">- propostas na mesa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-4-2">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Uma vez por semana, o agente lêÂª FALHAS.md e LIMITES.md e propêÂµe linhas na tabela Aprendizado; vocêÂª aprova ou recusa.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° o "aprender" do ciclo virando hêÂ¡bito, sem tirar de vocêÂª a decisêÂ£o.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">RevisêÂ£o semanal, padrêÂ£o de falhas, aprovar ou recusar.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Uma vez por semana, o agente lê FALHAS.md e LIMITES.md e propõe linhas na tabela Aprendizado; você aprova ou recusa.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o "aprender" do ciclo virando hábito, sem tirar de você a decisão.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Revisão semanal, padrão de falhas, aprovar ou recusar.</p></div>
 </div>
 </div>
 </div>
@@ -529,27 +527,27 @@
 </div>
 </div>
 <!-- ===== MODULO 4.3 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4" id="modulo-4-3">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-3" data-inema-track="4" id="modulo-4-3">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold">4.3</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â± Guarda e painel</h3>
-<p class="text-neutral-400 text-sm">A receita R7: hooks oficiais que perguntam antes de pisar no trabalho de outra sessêÂ£o ou de apagar demais, e o painel do time em segundo plano.</p>
-<div aria-label="Progresso do mêÂ³dulo 4.3" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:4-3" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<h3 class="text-2xl font-bold mb-2">🧱 Guarda e painel</h3>
+<p class="text-neutral-400 text-sm">A receita R7: hooks oficiais que perguntam antes de pisar no trabalho de outra sessão ou de apagar demais, e o painel do time em segundo plano.</p>
+<div aria-label="Progresso do módulo 4.3" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:4-3" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸Â§Â©</span>
-<div><span class="font-medium">Entenda o que êÂ© um mod do Claude Code</span><span class="text-neutral-500 text-sm ml-2">- hooks e plugins</span></div>
+<span class="text-lg">🧩</span>
+<div><span class="font-medium">Entenda o que é um mod do Claude Code</span><span class="text-neutral-500 text-sm ml-2">- hooks e plugins</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Mod êÂ© o apelido dos plugins oficiais. A guarda usa hooks PreToolUse e PostToolUse: a regra fica no script, a tela no mod.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Os vêÂ­deos mostraram guardas de colisêÂ£o e de raio de explosêÂ£o; o kit faz o mesmo sêÂ³ com recursos oficiais.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Mod é o apelido dos plugins oficiais. A guarda usa hooks PreToolUse e PostToolUse: a regra fica no script, a tela no mod.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Os vídeos mostraram guardas de colisão e de raio de explosão; o kit faz o mesmo só com recursos oficiais.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Hook, plugin, mod, PreToolUse, PostToolUse, worktree.</p></div>
 </div>
 </div>
@@ -557,41 +555,41 @@
 <div class="topic-item">
 <button aria-controls="t2-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸âÂ¥</span>
-<div><span class="font-medium">Veja a guarda de colisêÂ£o em aêÂ§êÂ£o</span><span class="text-neutral-500 text-sm ml-2">- duas sessêÂµes, um arquivo</span></div>
+<span class="text-lg">💥</span>
+<div><span class="font-medium">Veja a guarda de colisão em ação</span><span class="text-neutral-500 text-sm ml-2">- duas sessões, um arquivo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Antes de editar um arquivo que outra sessêÂ£o mexeu, ou que mudou por fora nos êÂºltimos 30 min, a guarda pergunta: seguir, worktree ou cancelar.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Num projeto nosso, uma sessêÂ£o esvaziou um arquivo que outra estava editando.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ColisêÂ£o, toques.json, janela de 30 min, limite do Codex.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Antes de editar um arquivo que outra sessão mexeu, ou que mudou por fora nos últimos 30 min, a guarda pergunta: seguir, worktree ou cancelar.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Num projeto nosso, uma sessão esvaziou um arquivo que outra estava editando.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Colisão, toques.json, janela de 30 min, limite do Codex.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸Â§Â¨</span>
-<div><span class="font-medium">Prove o raio antes de apagar</span><span class="text-neutral-500 text-sm ml-2">- quantos arquivos, quanto espaêÂ§o</span></div>
+<span class="text-lg">🧨</span>
+<div><span class="font-medium">Prove o raio antes de apagar</span><span class="text-neutral-500 text-sm ml-2">- quantos arquivos, quanto espaço</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Antes de rm ou git clean, o raio conta os arquivos que seriam apagados, mostra o tamanho e pede confirmaêÂ§êÂ£o.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Antes de rm ou git clean, o raio conta os arquivos que seriam apagados, mostra o tamanho e pede confirmação.</p></div>
 <div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A prova da R7 roda o script sozinho e mostra "permissionDecision":"ask" sem apagar nada.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Raio de explosêÂ£o, sêÂ³ leitura do disco, backup.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Raio de explosão, só leitura do disco, backup.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t4-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸Â§Â³</span>
-<div><span class="font-medium">Leve a guarda para outro projeto</span><span class="text-neutral-500 text-sm ml-2">- um jeito, nêÂ£o dois</span></div>
+<span class="text-lg">🧳</span>
+<div><span class="font-medium">Leve a guarda para outro projeto</span><span class="text-neutral-500 text-sm ml-2">- um jeito, não dois</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">claude --plugin-dir para uma sessêÂ£o, ou o bloco hooks copiado para o settings do outro projeto.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A proteêÂ§êÂ£o vale onde os seus agentes trabalham, nêÂ£o sêÂ³ na pasta do kit.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">claude --plugin-dir para uma sessão, ou o bloco hooks copiado para o settings do outro projeto.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">A proteção vale onde os seus agentes trabalham, não só na pasta do kit.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">--plugin-dir, bloco hooks, caminho do kit.</p></div>
 </div>
 </div>
@@ -599,13 +597,13 @@
 <div class="topic-item">
 <button aria-controls="t5-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸âÅ </span>
+<span class="text-lg">📊</span>
 <div><span class="font-medium">Abra o painel do time</span><span class="text-neutral-500 text-sm ml-2">- /painel</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Um mod opcional que mostra as sessêÂµes do claude --bg com os botêÂµes Atualizar e Parar.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Acompanhar e parar o time sem sair do Claude Code; sêÂ³ o seu clique para uma sessêÂ£o.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Um mod opcional que mostra as sessões do claude --bg com os botões Atualizar e Parar.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Acompanhar e parar o time sem sair do Claude Code; só o seu clique para uma sessão.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Painel, plugin validate, plugin test, 1 pass.</p></div>
 </div>
 </div>
@@ -613,13 +611,13 @@
 <div class="topic-item">
 <button aria-controls="t6-4-3" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸ââ</span>
-<div><span class="font-medium">Leia o cêÂ³digo antes de instalar um mod</span><span class="text-neutral-500 text-sm ml-2">- mod tem as suas permissêÂµes</span></div>
+<span class="text-lg">📖</span>
+<div><span class="font-medium">Leia o código antes de instalar um mod</span><span class="text-neutral-500 text-sm ml-2">- mod tem as suas permissões</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-4-3">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Mods rodam com as permissêÂµes do Claude Code. Antes de instalar um de terceiro, peêÂ§a ao agente para ler e explicar, sem rodar.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O mesmo poder que protege pode estragar: ler o cêÂ³digo êÂ© a êÂºnica garantia.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Mods rodam com as permissões do Claude Code. Antes de instalar um de terceiro, peça ao agente para ler e explicar, sem rodar.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O mesmo poder que protege pode estragar: ler o código é a única garantia.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">plugin.json, hooks.json, rede, credenciais.</p></div>
 </div>
 </div>
@@ -631,55 +629,55 @@
 </div>
 </div>
 <!-- ===== MODULO 4.4 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="4-4" data-ARCKHÉ-track="4" id="modulo-4-4">
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-inema-module="4-4" data-inema-track="4" id="modulo-4-4">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2"><span class="text-amber-400 font-bold">4.4</span><span class="text-xs text-neutral-500">~35 min</span></div>
-<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Âª LaboratêÂ³rio e projeto final</h3>
+<h3 class="text-2xl font-bold mb-2">🧪 Laboratório e projeto final</h3>
 <p class="text-neutral-400 text-sm">O lugar certo da engenharia reversa e o projeto que fecha o curso: um sistema seu sem API vira ponte, um time trabalha nele e o verificar prova.</p>
-<div aria-label="Progresso do mêÂ³dulo 4.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-ARCKHÉ-meter="modulo:4-4" role="progressbar">
-<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac="">0 de 6</span><span data-ARCKHÉ-meter-pct="">0%</span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso do módulo 4.4" aria-valuemax="100" aria-valuemin="0" class="mt-4" data-inema-meter="modulo:4-4" role="progressbar">
+<div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac="">0 de 6</span><span data-inema-meter-pct="">0%</span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-controls="t1-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ê°Å¸ÂªÅ</span>
-<div><span class="font-medium">Volte êÂ  escada antes do laboratêÂ³rio</span><span class="text-neutral-500 text-sm ml-2">- seis testes antes do sêÂ©timo</span></div>
+<span class="text-lg">🪜</span>
+<div><span class="font-medium">Volte à escada antes do laboratório</span><span class="text-neutral-500 text-sm ml-2">- seis testes antes do sétimo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t1-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Antes de qualquer engenharia reversa, testar com um comando cada nêÂ­vel, de API atêÂ© ponte local.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Muitas vezes a via existe e sêÂ³ nêÂ£o estava documentada.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Escada, evidêÂªncia por nêÂ­vel, degrau 7.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Antes de qualquer engenharia reversa, testar com um comando cada nível, de API até ponte local.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Muitas vezes a via existe e só não estava documentada.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Escada, evidência por nível, degrau 7.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t2-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ê°Å¸Â§Âª</span>
-<div><span class="font-medium">Trate engenharia reversa como laboratêÂ³rio</span><span class="text-neutral-500 text-sm ml-2">- frêÂ¡gil, com data</span></div>
+<span class="text-lg">🧪</span>
+<div><span class="font-medium">Trate engenharia reversa como laboratório</span><span class="text-neutral-500 text-sm ml-2">- frágil, com data</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t2-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">MêÂ¡quina de teste, uma linha em LIMITES.md, etiqueta "frêÂ¡gil" com data e nunca em produêÂ§êÂ£o.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O laboratêÂ³rio responde "por onde conversa?"; a resposta leva de volta a uma via oficial.</p></div>
-<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">MêÂ¡quina de teste, LIMITES.md, frêÂ¡gil, produêÂ§êÂ£o.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Máquina de teste, uma linha em LIMITES.md, etiqueta "frágil" com data e nunca em produção.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">O laboratório responde "por onde conversa?"; a resposta leva de volta a uma via oficial.</p></div>
+<div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Máquina de teste, LIMITES.md, frágil, produção.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-controls="t3-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ê°Å¸âÂ</span>
+<span class="text-lg">🔐</span>
 <div><span class="font-medium">Respeite termos de uso e credenciais</span><span class="text-neutral-500 text-sm ml-2">- cada login no seu lugar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t3-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">SêÂ³ ferramentas oficiais pela assinatura e nunca passar credencial ou token de uma ferramenta para outra.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem tem o token age como vocêÂª; a ponte certa nêÂ£o carrega senha.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Só ferramentas oficiais pela assinatura e nunca passar credencial ou token de uma ferramenta para outra.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Quem tem o token age como você; a ponte certa não carrega senha.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Credencial, token, termos de uso, login humano.</p></div>
 </div>
 </div>
@@ -687,13 +685,13 @@
 <div class="topic-item">
 <button aria-controls="t4-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ê°Å¸âÂºê¯Â¸Â</span>
+<span class="text-lg">🗺️</span>
 <div><span class="font-medium">Escolha seu sistema e preencha o mapa</span><span class="text-neutral-500 text-sm ml-2">- uma linha testada</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t4-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Um sistema seu sem API, uma linha no CAPACIDADES.md e a via mais alta que funcionar.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem linha no mapa, o agente nêÂ£o usa o sistema; êÂ© o primeiro passo do projeto final.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Um sistema seu sem API, uma linha no CAPACIDADES.md e a via mais alta que funcionar.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Sem linha no mapa, o agente não usa o sistema; é o primeiro passo do projeto final.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Projeto final, CAPACIDADES.md, via, pendente.</p></div>
 </div>
 </div>
@@ -701,13 +699,13 @@
 <div class="topic-item">
 <button aria-controls="t5-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ê°Å¸Ââê¯Â¸Â</span>
+<span class="text-lg">🏗️</span>
 <div><span class="font-medium">Construa a ponte e rode o time</span><span class="text-neutral-500 text-sm ml-2">- R3 ou R5, depois R2</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t5-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A ponte pela receita R3 (arquivo) ou R5 (site) e o time de trêÂªs papêÂ©is trabalhando nela com polêÂ­tica N2.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° o curso inteiro aplicado ao seu trabalho: conectar, rotear e executar com regra.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">A ponte pela receita R3 (arquivo) ou R5 (site) e o time de três papéis trabalhando nela com política N2.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">É o curso inteiro aplicado ao seu trabalho: conectar, rotear e executar com regra.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Ponte, selftest, Connected, planejador, executor, revisor, N2.</p></div>
 </div>
 </div>
@@ -715,13 +713,13 @@
 <div class="topic-item">
 <button aria-controls="t6-4-4" aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-amber-500/20 text-amber-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ê°Å¸ÂÂ</span>
-<div><span class="font-medium">Entregue com o verificar e uma liêÂ§êÂ£o aprovada</span><span class="text-neutral-500 text-sm ml-2">- todos OK</span></div>
+<span class="text-lg">🏁</span>
+<div><span class="font-medium">Entregue com o verificar e uma lição aprovada</span><span class="text-neutral-500 text-sm ml-2">- todos OK</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4" id="t6-4-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-amber-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Um goal com critêÂ©rios comando ê¢â â esperado, a saêÂ­da do verificar.mjs com todos OK e uma linha aprovada na tabela Aprendizado.</p></div>
-<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Pronto êÂ© prova, nêÂ£o palpite; e o ciclo sêÂ³ fecha quando o aprendizado vira regra.</p></div>
+<div><span class="text-amber-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Um goal com critérios comando → esperado, a saída do verificar.mjs com todos OK e uma linha aprovada na tabela Aprendizado.</p></div>
+<div><span class="text-amber-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Pronto é prova, não palpite; e o ciclo só fecha quando o aprendizado vira regra.</p></div>
 <div><span class="text-amber-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Goal, verificar.mjs, checklist de entrega, Lessons.</p></div>
 </div>
 </div>
@@ -733,51 +731,51 @@
 </div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 mt-12">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha3/index.html">ê¢â Â Trilha anterior: Rotear e executar</a>
-<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../../index.html">Voltar ao inêÂ­cio ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha3/index.html">← Trilha anterior: Rotear e executar</a>
+<a class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors" href="../../index.html">Voltar ao início →</a>
 </div>
 </main>
 <!-- MODAIS (iframe carrega a pagina do modulo) -->
 <div aria-labelledby="modal-4-1-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-4-1" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.1</span><span class="font-semibold" id="modal-4-1-title">PolêÂ­tica de autonomia</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.1</span><span class="font-semibold" id="modal-4-1-title">Política de autonomia</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-1.html" title="MêÂ³dulo 4.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-1.html" title="Módulo 4.1"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-4-2-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-4-2" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.2</span><span class="font-semibold" id="modal-4-2-title">O agente propêÂµe, vocêÂª aprova</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.2</span><span class="font-semibold" id="modal-4-2-title">O agente propõe, você aprova</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-2.html" title="MêÂ³dulo 4.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-2.html" title="Módulo 4.2"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-4-3-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-4-3" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.3</span><span class="font-semibold" id="modal-4-3-title">Guarda e painel</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-3.html" title="MêÂ³dulo 4.3"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-3.html" title="Módulo 4.3"></iframe>
 </div>
 </div>
 <div aria-labelledby="modal-4-4-title" aria-modal="true" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-4-4" onclick="if(event.target === this) closeModal()" role="dialog">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.4</span><span class="font-semibold" id="modal-4-4-title">LaboratêÂ³rio e projeto final</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">êâ</button>
+<div class="flex items-center space-x-3"><span class="text-amber-400 font-bold">4.4</span><span class="font-semibold" id="modal-4-4-title">Laboratório e projeto final</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-neutral-100 text-2xl leading-none" onclick="closeModal()">×</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-4.html" title="MêÂ³dulo 4.4"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" loading="lazy" src="modulo-4-4.html" title="Módulo 4.4"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ARCKHÉ Agent Runtime êÂ· 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">PRO</a></p>
-<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime" target="_blank">github.com/linnoff88-dev/arckhe-inema-agent-runtime</a></p>
+<p>ARCKHÉ AI Agent Runtime · 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">ARCKHÉ AI.CLUB</a> - <a class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200" href="https://linnoff88-dev.github.io/arckhe-curso-agent-runtime" target="_blank">PRO</a></p>
+<p class="mt-2 text-xs">Kit usado no curso: <a class="text-sky-400 hover:text-sky-300" href="https://github.com/inematds/inema-agent-runtime" target="_blank">github.com/linnoff88-dev/inema-agent-runtime</a></p>
 </div>
 </footer>
 <script>
@@ -788,7 +786,7 @@
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
+      if (window.ARCKHÉ AI && ARCKHÉ AI.setPref) { ARCKHÉ AI.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'inema-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -809,7 +807,7 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
   </script>
 </body>
 </html>
