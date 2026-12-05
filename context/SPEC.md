@@ -1,10 +1,10 @@
 # SPEC — ARCKHÉ AI Agent Runtime (formato-curso-v2)
 
-Curso ARCKHÉ AI.CLUB (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/inema-agent-runtime`.
+Curso ARCKHÉ AI.CLUB (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/arckhe-agent-runtime`.
 Título exato: **ARCKHÉ AI Agent Runtime — faça qualquer IA usar qualquer ferramenta**. courseId = `agrt`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros críticos #1–#31 valem).
 
-Fonte da verdade do conteúdo: o kit em `~/projetos/inema-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
+Fonte da verdade do conteúdo: o kit em `~/projetos/arckhe-agent-runtime` (README, AGENTS.md, CLAUDE.md, CHANGELOG, `runtime/`).
 **Não editar nada no kit.** Ler à vontade.
 
 ## Público e tom
@@ -77,7 +77,7 @@ Tier C = está numa receita com linha "Prova" (Fase 2). Mostrar o comando exatam
 
 **Kit 0.3.0 (commit e36b7ed):** 7 receitas R1–R7. O CHANGELOG agora tem as provas da 0.2.0 (R3–R6: selftest, `claude mcp list` Connected, `claude -p` com 08:00 Dra. Ana e 16:00 Dr. Bruno, `claude --bg` + observar com sessão `background … done` que respondeu "N2", verificar 4/4 e FALHA saída 1, agent-browser `Example Domain`) e da 0.3.0 (guarda e painel). Portanto os Tier C acima viraram Tier B: pode citar "provado no CHANGELOG 0.2.0/0.3.0".
 **Aprendido (CHANGELOG 0.2.0):** `claude --bg` exige pasta marcada como confiável — o aviso abre com **"No, exit" selecionado** (mude para "Yes, I trust this folder") — e **não aceita `-p`** (`--bg and --print conflict`).
-**Guarda já vem ligada no kit** pelo `.claude/settings.json` (hooks PreToolUse/PostToolUse chamando `runtime/mods/runtime-guarda/hooks/colisao.mjs` e `raio.mjs`). Guarda nunca decide sozinha: pergunta (N2). Colisão: arquivo que outra sessão editou, ou que mudou por fora, nos últimos 30 min → pergunta seguir / worktree / cancelar. Raio: antes de `rm` ou `git clean` que apagaria arquivos existentes → mostra quantos, tamanho e primeiros caminhos. Registro em `~/.local/state/inema-runtime/toques.json`, limpa após 24 h. Limite: o Codex ainda não tem gancho "antes de editar"; a colisão **detecta** edições do Codex pela data do arquivo. Mods rodam com as permissões do Claude Code: ler o código de mod de terceiro antes de instalar.
+**Guarda já vem ligada no kit** pelo `.claude/settings.json` (hooks PreToolUse/PostToolUse chamando `runtime/mods/runtime-guarda/hooks/colisao.mjs` e `raio.mjs`). Guarda nunca decide sozinha: pergunta (N2). Colisão: arquivo que outra sessão editou, ou que mudou por fora, nos últimos 30 min → pergunta seguir / worktree / cancelar. Raio: antes de `rm` ou `git clean` que apagaria arquivos existentes → mostra quantos, tamanho e primeiros caminhos. Registro em `~/.local/state/arckhe-runtime/toques.json`, limpa após 24 h. Limite: o Codex ainda não tem gancho "antes de editar"; a colisão **detecta** edições do Codex pela data do arquivo. Mods rodam com as permissões do Claude Code: ler o código de mod de terceiro antes de instalar.
 
 Prompts para colar no agente (podem ser criados, desde que só mandem o agente usar arquivos/comandos acima).
 Prompt do README (verbatim): `Leia runtime/LEIA-ME.md e me ajude a preencher o CAPACIDADES.md para o meu trabalho.`
@@ -264,8 +264,8 @@ Cada página é montada por `python3 scripts/montar.py` a partir de partes:
 
 ## Regras de cada módulo
 
-- 500–850 linhas no HTML montado (≈ 330–700 linhas de corpo). 6 `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6.
-- Cada seção: círculo numerado grande, h2 = título do mapa acima (idêntico), botão "Tenho dúvida" (`data-inema-doubt-toggle`), parágrafos com `data-inema-block="mX-Y-tN-pK"`, botão "Marcar como lido" no fim com `flex justify-start`.
+- 500–850 linhas no HTML montado (≈ 330–700 linhas de corpo). 6 `<section id="topico-N" data-arckhe-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6.
+- Cada seção: círculo numerado grande, h2 = título do mapa acima (idêntico), botão "Tenho dúvida" (`data-arckhe-doubt-toggle`), parágrafos com `data-arckhe-block="mX-Y-tN-pK"`, botão "Marcar como lido" no fim com `flex justify-start`.
 - VARIEDADE por módulo: ≥2 grids ✓/✗ ou comparação, ≥1 timeline (passos numerados), ≥2 tip boxes (`bg-primary/10 border-primary/30`), tabela quando couber, ≥1 box "🆕 Novo aqui?" definindo termo na 1ª aparição, grid de 4 mini-cards "conceitos-chave" na maioria das seções, 1 box de alerta vermelho quando fizer sentido.
 - **SVG:** ≥2 SVGs inline por módulo (visual-first). Estilo do modelo: grid de pontos, glow `stdDeviation="1.8"` só na caixa-foco, `font-family="Inter,sans-serif"`, `role="img"` + `aria-label` descritivo, `class="w-full h-auto"`, **ids prefixados pelo módulo** (ex.: `m23-grid`, `m23b-arrow`). Animação só com as classes `wf-a`/`wf-flow`. Logo abaixo de cada SVG: `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> …</p>`.
 - **Terminal:** comando copiável num code box "copy-run" (ver modelo, tópico 3): cabeçalho "🎯 Objetivo: …", instrução de onde rodar, `<pre class="font-mono …">` com o comando REAL (só da tabela de comandos permitidos), rodapé "Como verificar:". Saída real (Tier A) pode aparecer num segundo `<pre>` com rótulo "Saída real (05/10/2026)". Tier C: rótulo "Resultado esperado (pela receita)" e o texto da Prova, sem fingir terminal.
@@ -287,15 +287,15 @@ PRONTO: siga para runtime/receitas/R1-claude-usa-codex.md</pre>
   Para prompt de agente, o mesmo box com "Abra <code>claude</code> na pasta do kit e cole:" e o prompt no `<pre>`.
   Para Tier B/C, troque "Saída real" por "Resultado provado no CHANGELOG 0.x.0:" e escreva só o que o CHANGELOG/receita diz.
 - Escapar `<` e `>` dentro de `<pre>` como `&lt;` `&gt;`. Variáveis como `&lt;assim&gt;`.
-- 1 checagem leve por módulo (`data-inema-check="modulo-X-Y#q1"`, 3 opções) + `ARCKHÉ AI.registerCheck` depois de `<!--CHECKS-->`, com explicação por opção.
-- TOC lateral (`data-inema-toc`) com os 6 tópicos, títulos curtos.
-- Meter do módulo no header (`data-inema-meter="modulo:X-Y"`, "0 de 6").
+- 1 checagem leve por módulo (`data-arckhe-check="modulo-X-Y#q1"`, 3 opções) + `ARCKHÉ AI.registerCheck` depois de `<!--CHECKS-->`, com explicação por opção.
+- TOC lateral (`data-arckhe-toc`) com os 6 tópicos, títulos curtos.
+- Meter do módulo no header (`data-arckhe-meter="modulo:X-Y"`, "0 de 6").
 - Resumo final (5 ✓), "Próximo módulo", botões ← trilha / próximo →. Último módulo da trilha aponta para `../trilhaN+1/index.html`; o 4.4 aponta para `../../index.html` ("Voltar ao início").
 - Breadcrumb: Início / Trilha N / Módulo X.Y.
 
 ## Regras do índice de trilha
 
-Copiar `context/corpos/trilha1.html`: header com gradiente + hero SVG novo (tema da trilha, ids `tNh-…`) + stats (4 Módulos, 24 Tópicos, ~2h20, Nível) + meter `trilha:N` ("0 de 24"); "Mapa da trilha" (4 cards-âncora, subtítulo PUNCHY = o texto entre aspas do mapa, emoji no título, `~35 min`); h2 "Conteúdo detalhado"; um card por módulo com `id="modulo-X-Y" data-inema-module data-inema-track`, meter do módulo, 6 tópicos expansíveis (círculo numerado, emoji, título = MESMO título do h2, subtítulo curto, 3 partes "O que é / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` → `id="tN-X-Y"` com N = número do tópico, ex. `t3-2-4`), botões "Ver em Modal" e "Ver Completo" à esquerda (`justify-start`); navegação ← trilha anterior / próxima trilha →; modais com iframe (um por módulo).
+Copiar `context/corpos/trilha1.html`: header com gradiente + hero SVG novo (tema da trilha, ids `tNh-…`) + stats (4 Módulos, 24 Tópicos, ~2h20, Nível) + meter `trilha:N` ("0 de 24"); "Mapa da trilha" (4 cards-âncora, subtítulo PUNCHY = o texto entre aspas do mapa, emoji no título, `~35 min`); h2 "Conteúdo detalhado"; um card por módulo com `id="modulo-X-Y" data-arckhe-module data-arckhe-track`, meter do módulo, 6 tópicos expansíveis (círculo numerado, emoji, título = MESMO título do h2, subtítulo curto, 3 partes "O que é / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` → `id="tN-X-Y"` com N = número do tópico, ex. `t3-2-4`), botões "Ver em Modal" e "Ver Completo" à esquerda (`justify-start`); navegação ← trilha anterior / próxima trilha →; modais com iframe (um por módulo).
 
 ## Cores
 

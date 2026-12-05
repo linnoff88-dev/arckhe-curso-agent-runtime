@@ -1,6 +1,6 @@
 # CLAUDE.md — curso-agent-runtime
 
-Curso "ARCKHÉ Agent Runtime — faça qualquer IA usar qualquer ferramenta" no formato `formato-curso-v2` (4 trilhas × 4 módulos × 6 tópicos). courseId `agrt`. Ensina a usar o kit `linnoff88-dev/arckhe-inema-agent-runtime`.
+Curso "ARCKHÉ Agent Runtime — faça qualquer IA usar qualquer ferramenta" no formato `formato-curso-v2` (4 trilhas × 4 módulos × 6 tópicos). courseId `agrt`. Ensina a usar o kit `linnoff88-dev/arckhe-arckhe-agent-runtime`.
 
 - Regras, mapa congelado e lista de comandos permitidos: `context/SPEC.md`. Todo comando do curso tem de existir no kit e ter prova (CHANGELOG do kit).
 - As páginas PT são **montadas**: edite `context/corpos/*.html` e rode `python3 scripts/montar.py` e `python3 scripts/lint.py` (precisa `LINT OK`). Não edite `curso/**/*.html` nem `index.html` à mão (são sobrescritos).
