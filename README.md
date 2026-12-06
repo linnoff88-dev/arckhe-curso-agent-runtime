@@ -2,7 +2,7 @@
 
 # ARCKHÉ AI Agent Runtime — faça qualquer IA usar qualquer ferramenta
 
-Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-agent-runtime) que ensina a usar o kit [arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-curso-agent-runtime): fazer o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável que existir e com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.
+Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/) que ensina a usar o kit [arckhe-agent-runtime](https://github.com/linnoff88-dev/arckhe-curso-agent-runtime): fazer o Claude Code e o Codex descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável que existir e com regras claras do que podem fazer sozinhos. Tudo pela assinatura, sem API paga.
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/ · [English](https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/es/)
 
