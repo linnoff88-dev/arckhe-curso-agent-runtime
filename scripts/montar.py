@@ -10,7 +10,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 PARTES = RAIZ / 'context' / 'partes'
 CORPOS = RAIZ / 'context' / 'corpos'
-NOME = 'ARCKHê Agent Runtime'
+NOME = 'ARCKHÉ Agent Runtime'
 
 TRILHAS = [
     ('1', 'Descobrir', 'emerald', [
@@ -27,18 +27,18 @@ TRILHAS = [
         ('4-3', 'Guarda e painel'), ('4-4', 'Laboratório e projeto final')]),
 ]
 
-DESC = ('Curso gratuito do ARCKHê AI: use o kit ARCKHê Agent Runtime para fazer Claude Code e Codex '
+DESC = ('Curso gratuito do ARCKHÉ AI: use o kit ARCKHÉ Agent Runtime para fazer Claude Code e Codex '
         'descobrirem, conectarem e usarem as ferramentas que você já tem, pela via mais estável e com regras claras.')
 
 
-BACKLINKS = ('<p class="mt-2"><a href="https://www.ARCKHê AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
-             ' · <a href="https://www.ARCKHê AI/cursos/" class="underline">Todos os cursos</a></p>\n      ')
+BACKLINKS = ('<p class="mt-2"><a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" class="underline">Guia: como aprender inteligência artificial</a>'
+             ' · <a href="https://www.ARCKHÉ AI/cursos/" class="underline">Todos os cursos</a></p>\n      ')
 
 CONTINUAR = '''  <script>
     // "Continuar de onde parei": lê o último módulo visitado (gravado pelo learn.js)
     (function () {
       try {
-        var meta = JSON.parse(localStorage.getItem('ARCKHê.agrt.meta') || '{}');
+        var meta = JSON.parse(localStorage.getItem('ARCKHÉ.agrt.meta') || '{}');
         var href = meta && meta.lastModuleHref;
         var m = href && String(href).match(/curso\\/trilha\\d+\\/modulo-\\d+-\\d+\\.html/);
         if (!m) return;
@@ -92,9 +92,9 @@ def nav(root, ativa):
             <span class="font-bold text-lg hidden lg:inline">Agent Runtime</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
 ''' + '\n'.join(links) + '\n' + (PARTES / 'nav-direita.html').read_text(encoding='utf-8')
@@ -104,8 +104,8 @@ def cauda(root, checks='', landing=False):
     footer = f'''
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>{NOME} · 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
-      {BACKLINKS if landing else ''}<p class="mt-2 text-xs">Kit usado no curso: <a href="https://github.com/linnoff88-dev/ARCKHê-agent-runtime" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/ARCKHê-agent-runtime</a></p>
+      <p>{NOME} · 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      {BACKLINKS if landing else ''}<p class="mt-2 text-xs">Kit usado no curso: <a href="https://github.com/linnoff88-dev/arckhe-curso-agent-runtime/" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/ARCKHÉ-agent-runtime</a></p>
     </div>
   </footer>
 
@@ -115,13 +115,13 @@ def cauda(root, checks='', landing=False):
         s += CONTINUAR
     s += f'''  <script src="{root}assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {{ window.ARCKHê.init(); }}
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {{ window.ARCKHÉ.init(); }}
   </script>
 '''
     if checks.strip():
         s += f'''  <script>
     window.addEventListener('DOMContentLoaded', function () {{
-      if (window.ARCKHê && ARCKHê.registerCheck) {{
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {{
 {checks.rstrip()}
       }}
     }});
@@ -166,6 +166,6 @@ def montar():
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'partes-landing':
         # imprime cabeça e nav da landing para colar ao escrever a landing à mão
-        print(head(f'{NOME} — faça qualquer IA usar qualquer ferramenta | ARCKHê AI', '') + nav('', None))
+        print(head(f'{NOME} — faça qualquer IA usar qualquer ferramenta | ARCKHÉ AI', '') + nav('', None))
     else:
         montar()

@@ -27,12 +27,12 @@ ref_manifest = None
 for p in paginas:
     txt = p.read_text(encoding='utf-8')
     rel = p.relative_to(RAIZ)
-    m = re.search(r'data-ARCKHê-manifest[^>]*>\s*(.*?)\s*</script>', txt, re.S)
+    m = re.search(r'data-ARCKHÉ-manifest[^>]*>\s*(.*?)\s*</script>', txt, re.S)
     if not m: falha(rel, 'sem manifesto'); continue
     ref_manifest = ref_manifest or m.group(1)
     if m.group(1) != ref_manifest: falha(rel, 'manifesto difere')
-    if 'https://ARCKHê.pro' not in txt: falha(rel, 'sem PRO')
-    if not re.search(r'<a [^>]*text-sky-400[^>]*>ARCKHê AI</a>', txt): falha(rel, 'sem ARCKHê AI')
+    if 'https://ARCKHÉ.pro' not in txt: falha(rel, 'sem PRO')
+    if not re.search(r'<a [^>]*text-sky-400[^>]*>ARCKHÉ AI</a>', txt): falha(rel, 'sem ARCKHÉ AI')
     if txt.find('ANTI-FOUC') > txt.find('cdn.tailwindcss.com'): falha(rel, 'anti-FOUC fora de ordem')
     if re.search(r'justify-center space-x', txt): falha(rel, 'justify-center em botões')
     ids = re.findall(r'<(?:pattern|filter|marker|linearGradient|radialGradient)[^>]*\sid="([^"]+)"', txt)
@@ -44,7 +44,7 @@ for p in paginas:
     mod = re.match(r'modulo-(\d-\d)\.html', p.name)
     if mod:
         mid = mod.group(1)
-        n = len(re.findall(rf'data-ARCKHê-topic="modulo-{mid}#topico-\d"', txt))
+        n = len(re.findall(rf'data-ARCKHÉ-topic="modulo-{mid}#topico-\d"', txt))
         linhas = txt.count('\n')
         svg = len(re.findall(r'<svg[^>]*role="img"', txt))
         h2 = re.findall(r'<h2 class="text-2xl font-bold flex-1">(.*?)</h2>', txt)
@@ -55,10 +55,10 @@ for p in paginas:
         if svg < 2: falha(rel, f'{svg} SVG (mínimo 2)')
         if [re.sub('<[^>]+>', '', x) for x in h2] != esperado: falha(rel, f'h2 ≠ SPEC: {h2}')
         if 'registerCheck(' not in txt: falha(rel, 'sem checagem')
-        if 'data-ARCKHê-toc' not in txt: falha(rel, 'sem TOC')
+        if 'data-ARCKHÉ-toc' not in txt: falha(rel, 'sem TOC')
     elif p.name == 'index.html' and 'trilha' in str(p.parent):
         tn = p.parent.name[-1]
-        mods = len([d for d in re.findall(r'<div [^>]*data-ARCKHê-module="\d-\d"[^>]*>', txt) if 'id="modulo-' in d])
+        mods = len([d for d in re.findall(r'<div [^>]*data-ARCKHÉ-module="\d-\d"[^>]*>', txt) if 'id="modulo-' in d])
         vc = txt.count('>Ver Completo<'); tp = txt.count('class="topic-item"')
         print(f'{str(rel):34} modulos={mods} ver_completo={vc} topicos={tp} svg={txt.count(chr(114)+"ole=\"img\"")}')
         if '>Mapa da trilha<' not in txt: falha(rel, 'sem Mapa da trilha')

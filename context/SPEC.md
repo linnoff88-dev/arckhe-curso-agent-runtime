@@ -1,6 +1,6 @@
 # SPEC — ARCKHÉ AI Agent Runtime (formato-curso-v2)
 
-Curso ARCKHÉ AI.CLUB (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/arckhe-agent-runtime`.
+Curso ARCKHÉ AI (aberto e gratuito) que **ensina a usar o kit** `linnoff88-dev/arckhe-agent-runtime`.
 Título exato: **ARCKHÉ AI Agent Runtime — faça qualquer IA usar qualquer ferramenta**. courseId = `agrt`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros críticos #1–#31 valem).
 
@@ -9,7 +9,7 @@ Fonte da verdade do conteúdo: o kit em `~/projetos/arckhe-agent-runtime` (READM
 
 ## Público e tom
 
-- Comunidade ARCKHÉ AI.CLUB, 30+, já usa chat de IA, ouviu falar em Claude Code/Codex, **não precisa ser programador**, mas vai usar o terminal: cada termo técnico é definido na 1ª vez (box "🆕 Novo aqui?").
+- Comunidade ARCKHÉ AI, 30+, já usa chat de IA, ouviu falar em Claude Code/Codex, **não precisa ser programador**, mas vai usar o terminal: cada termo técnico é definido na 1ª vez (box "🆕 Novo aqui?").
 - Personagens fixos (usar nos exemplos):
   - **Clara, 47, dona de clínica** com a agenda numa planilha. Profissionais da clínica: **Dra. Ana** e **Dr. Bruno** (são os do `runtime/exemplos/agenda.csv`).
   - **Sônia, 51, contadora**. O cliente dela é uma distribuidora cujo **ERP não tem API**, só exporta CSV de vendas (`runtime/exemplos/erp-vendas.csv`: clientes Mercado Sol, Padaria Lua, Empório Mar).
@@ -42,7 +42,7 @@ Tier C = está numa receita com linha "Prova" (Fase 2). Mostrar o comando exatam
 
 | Comando (verbatim) | Fonte | Tier | Saída/prova |
 |---|---|---|---|
-| `git clone https://github.com/inematds/inema-agent-runtime meu-projeto` / `cd meu-projeto` | README | — | — |
+| `git clone https://github.com/linnoff88-dev/arckhe-agent-runtime meu-projeto` / `cd meu-projeto` | README | — | — |
 | `node runtime/scripts/doctor.mjs` | README, LEIA-ME | A | ver bloco DOCTOR |
 | `npm i -g @anthropic-ai/claude-code` · `npm i -g @openai/codex` · `codex login` | doctor.mjs (dicas) | — | — |
 | `claude` / `codex` (abrir na pasta) | README | — | — |
@@ -127,7 +127,7 @@ Conta de conferência do `TOTAL: R$ 856.00`: 10×18,50 + 25×5,20 + 40×5,20 + 6
 
 `runtime/LEIA-ME.md` (ciclo e escada), `runtime/CAPACIDADES.md` (tabela + exemplos), `runtime/POLITICA.md` (N0–N4, teto por ação, Aprendizado), `runtime/ROTEAMENTO.md` (4 níveis + 4 regras), `runtime/FALHAS.md` (linha real: doctor lia só stdout), `runtime/LIMITES.md`, `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json` (deny `rm -rf`, `git push --force`, `git push -f`, `git reset --hard`; `enabledMcpjsonServers: ["ponte-modelo"]`), `.mcp.json`, `.claude/agents/{planejador,executor,revisor}.md`, `runtime/exemplos/*`, `runtime/exemplos/goal-exemplo.md`, receitas R1–R6.
 Mods: `runtime/mods/runtime-guarda` (colisão + raio, ligada no kit) e `runtime/mods/runtime-painel` (opcional, `/painel`) — receita `R7-guarda-e-painel.md`, provas no CHANGELOG 0.3.0.
-O execução-longa é citado como link `https://github.com/inematds/execucao-longa` (é o que o kit linka).
+O execução-longa é citado como link `https://github.com/linnoff88-dev/execucao-longa` (é o que o kit linka).
 
 ## Mapa do curso (CONGELADO — títulos h2 dos tópicos = títulos no índice da trilha)
 
